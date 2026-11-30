@@ -369,7 +369,7 @@ const FORTUNE_URL = "https://edchriswu.github.io/tarot-journey/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
 // 版本號：每次修正把小數點後的數字加一
-const VERSION = "v1.1";
+const VERSION = "v1.2";
 // ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
 // 回饋表單（和異塔共用同一份；玩家編號自動帶入）
@@ -936,7 +936,7 @@ DB_ADD.push(
 );
 DB_ADD.slice(-2).forEach(([c,sd,k,v])=>{ const o=(READ_DB[c]=READ_DB[c]||{}); o[sd]=o[sd]||{}; if(!o[sd][k]) o[sd][k]=v; });
 
-// ---- 個人解牌層：案例說法（占卜師模擬的 case-options.js，1,101 個案例去識別摘要）----
+// ---- 個人解牌層：補充說法（data/case-options.js，只收遊戲用得到的句子）----
 //   只在通用牌義串不起來時用：現況接不回主題、盲點的牌義偏正面（極性衝突）、建議的牌義講到別的主題
 const CASE_OPT = (typeof window !== "undefined" && window.SimCaseOptions) || {};
 const CASE_USE = {now:"nyp", blind:"beh", adv:"dcx"};    // 用途代號：同占卜師模擬的對照
@@ -947,7 +947,7 @@ const OFF = {感情:/工作|職場|主管|同事|老闆|薪水|升遷|面試|考
 function caseLine(card, rev, pos, landKey){
   const T = CASE_TOPIC[landKey];
   const pool = (CASE_OPT[(rev?"逆":"")+card] || []).filter(([g,u])=>CASE_USE[pos].includes(u) && !CASE_BAD.test(g) && g.length>=6 && g.length<=30 && !OFF[T].test(g));
-  const exact = pool.filter(x=>x[3]===T), loose = pool.filter(x=>x[3]==="整體"||x[3]==="其他");
+  const exact = pool.filter(x=>x[2]===T), loose = pool.filter(x=>x[2]==="整體"||x[2]==="其他");
   const p = exact.length ? exact : loose;
   return p.length ? pick(p)[0].replace(/妳/g,"你").replace(/[。．]+$/,"") + "。" : "";
 }
