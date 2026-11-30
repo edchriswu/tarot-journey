@@ -368,6 +368,64 @@ const STORY_URL = "https://edchriswu.github.io/tarot-journey/story/";
 const FORTUNE_URL = "https://edchriswu.github.io/tarot-journey/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
+// 版本號：每次修正把小數點後的數字加一
+const VERSION = "v1.1";
+// ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
+const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
+// 回饋表單（和異塔共用同一份；玩家編號自動帶入）
+const FEEDBACK_PAGE = "https://docs.google.com/forms/d/e/1FAIpQLScVEKyWkLRa3yTUaHmGSAKw3dO8Md3FdPD-kJATd9uHJkngVA/viewform";
+const FEEDBACK_ID_ENTRY = "entry.1558851972";
+const TRACK_SITE = "找塔GitHub版";
+const Track = (() => {
+  const KEY = "tarot-visitor", OFF = "tarot-notrack";
+  let vid = null, off = false;
+  try { vid = localStorage.getItem(KEY); off = localStorage.getItem(OFF) === "1"; } catch (e) {}
+  if (!vid) {
+    vid = "P" + Date.now().toString(36).slice(-4).toUpperCase() + Math.random().toString(36).slice(2, 6).toUpperCase();
+    try { localStorage.setItem(KEY, vid); } catch (e) {}
+  }
+  const sid = Math.random().toString(36).slice(2, 8);
+  let q = [], at = "首頁", n = 0, timer = null;
+  const local = /^(localhost|127\.|\[::1\]|$)/.test(location.hostname); // 本機預覽不送
+  const on = () => !!TRACK_URL && !off && !local;
+  function flush() {
+    clearTimeout(timer);
+    if (!on() || !q.length) return;
+    const body = JSON.stringify({ v: vid, s: sid, site: TRACK_SITE, ver: VERSION, ev: q });
+    q = [];
+    try {
+      if (!(navigator.sendBeacon && navigator.sendBeacon(TRACK_URL, body)))
+        fetch(TRACK_URL, { method: "POST", body, mode: "no-cors", keepalive: true }).catch(() => {});
+    } catch (e) {}
+  }
+  function log(type, detail) {
+    if (!on()) return;
+    q.push({ t: new Date().toISOString(), n: ++n, type, at, d: String(detail || "").replace(/\s+/g, " ").trim().slice(0, 120) });
+    if (q.length >= 20) flush();
+    else { clearTimeout(timer); timer = setTimeout(flush, 8000); }
+  }
+  return {
+    id: vid, log, flush, local,
+    place(p) { at = p; },
+    get off() { return off; },
+    setOff(v) { off = v; try { v ? localStorage.setItem(OFF, "1") : localStorage.removeItem(OFF); } catch (e) {} }
+  };
+})();
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("button, a, [role=button], .card, label");
+  if (!b) return;
+  let t = b.getAttribute("aria-label") || b.textContent || b.className;
+  // 玩家自己打的暱稱、心動對象、問題不要記進去
+  try { for (const [k, r] of [["nick", "〔暱稱〕"], ["him", "〔對象〕"], ["question", "〔問題〕"], ["warm", "〔暖身〕"]]) { const v = (PROFILE[k] || "").trim(); if (v.length > 0 && v !== "都可以") t = t.split(v).join(r); } } catch (e) {}
+  Track.log("點擊", t);
+}, true);
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") { Track.log("離開"); Track.flush(); }
+  else Track.log("回來");
+});
+window.addEventListener("pagehide", () => Track.flush());
+Track.log("進站", document.referrer ? "來源 " + (document.referrer.split("/")[2] || "") : "");
+const feedbackUrl = () => FEEDBACK_PAGE + (FEEDBACK_ID_ENTRY ? `?usp=pp_url&${FEEDBACK_ID_ENTRY}=${encodeURIComponent(Track.id)}` : "");
 const PORTAL = {
   title: "歡迎來到阿爾卡納",
   en: "Arcana Sky",
@@ -431,7 +489,9 @@ function showPortal(){
   g.appendChild(a); g.appendChild(b); s.appendChild(g);
   const f = el("div", "portal-foot");
   const pv = el("button", "", "隱私說明"); pv.type = "button"; pv.onclick = showPortalPrivacy;
-  f.appendChild(pv); s.appendChild(f);
+  const fb = el("a", "", "回饋與問題"); fb.href = feedbackUrl(); fb.target = "_blank"; fb.rel = "noopener";
+  f.appendChild(fb); f.appendChild(document.createTextNode("　·　")); f.appendChild(pv);
+  f.appendChild(el("div", "", `<span style="color:#5d6884;font-size:12px">${VERSION}</span>`)); s.appendChild(f);
 }
 function showPortalPrivacy(){
   let d = $("#privacy");
@@ -440,13 +500,24 @@ function showPortalPrivacy(){
     d.innerHTML = `<div class="pbox"><h3>隱私說明</h3><ul>
       <li>不用註冊、不用登入。</li>
       <li>你輸入的暱稱、問題和遊戲進度，只存在你這台裝置的瀏覽器裡，不會傳到任何伺服器。</li>
-      <li>字型和程式都放在這個網站裡，遊戲不會連到其他網站。網站放在 GitHub Pages 上，GitHub 會像一般網站一樣留下連線紀錄（例如 IP 位址）。</li>
+      <li>字型和程式都放在這個網站裡。網站放在 GitHub Pages 上，GitHub 會像一般網站一樣留下連線紀錄（例如 IP 位址）。</li>
+      <li>遊戲會匿名記錄你怎麼玩：瀏覽器會給你一個隨機的玩家編號，遊戲把這個編號、你按了哪些按鈕、看到哪一段、在哪裡離開，傳到作者自己的 Google 試算表，用來改進遊戲。紀錄裡沒有你的名字，也不包含你打的問題內容。</li>
+      <li>打開「回饋與問題」時，玩家編號會自動填進表單，作者就能把你的回饋和遊玩紀錄對起來；不想對起來，送出前把編號刪掉就好。</li>
       <li>想清除資料，刪除這個網站的瀏覽資料即可。</li></ul>
+      <p style="font-size:13px;color:#8f9bb6">你的玩家編號：<span id="pv-id"></span>　<button type="button" id="pv-off" class="btn ghost" style="font-size:12px;padding:2px 10px"></button></p>
       <div style="text-align:right"><button type="button" class="btn">知道了</button></div></div>`;
-    d.addEventListener("click", e => { if (e.target === d || e.target.tagName === "BUTTON") d.hidden = true; });
+    d.addEventListener("click", e => {
+      if (e.target.id === "pv-off") { Track.setOff(!Track.off); syncPv(); return; }
+      if (e.target === d || e.target.tagName === "BUTTON") d.hidden = true;
+    });
     document.body.appendChild(d);
   }
-  d.hidden = false;
+  syncPv(); d.hidden = false;
+}
+function syncPv(){
+  const i = $("#pv-id"), b = $("#pv-off"); if (!i || !b) return;
+  i.textContent = Track.id + (Track.off ? "（目前不傳送紀錄）" : "");
+  b.textContent = Track.off ? "恢復傳送遊玩紀錄" : "不要傳送我的遊玩紀錄";
 }
 
 // ================================================================
@@ -596,6 +667,7 @@ function showSeg(){
   const ev = S.route[S.ei];
   $("#where").textContent = `${S.land.land}・${S.land.topic}・${S.state}`;
   S.trace.push("\n## " + ev.title);
+  Track.place(`${S.land.land}｜${segName(ev.title)}`); Track.log("畫面", `${S.land.topic}・${S.state}・${S.ei+1}/${S.route.length}`);
   const s = stage();
   s.appendChild(el("div", "step-label", `${esc(S.land.land)}・${esc(segName(ev.title))}<span class="n">${S.ei+1} / ${S.route.length}</span>`));
   const box = el("div"); s.appendChild(box);
@@ -1121,6 +1193,7 @@ function cardFace(card, rev){
 function showHut(cards){
   theme("cliff"); fillJump();
   $("#where").textContent = `懸崖上的小木屋・${S.land.topic}・${S.state}`;
+  Track.place("小木屋解牌"); Track.log("畫面", `${S.land.topic}・${S.state}`);
   cards = cards || drawCards();
   const r = ayaRead(cards);
   const pair = S.state==="有伴侶" && S.land.key==="chenghu";
@@ -1187,7 +1260,8 @@ function showHut(cards){
     const links = el("div", "text-links");
     const again = el("button", "link", "再走一次"); again.onclick = () => arrive(S.land.key, S.state);
     const home = el("button", "link", "回到共同主頁"); home.onclick = () => go("");
-    links.appendChild(again); links.appendChild(home);
+    const fbk = el("a", "link", "回饋與問題"); fbk.href = feedbackUrl(); fbk.target = "_blank"; fbk.rel = "noopener";
+    links.appendChild(again); links.appendChild(home); links.appendChild(fbk);
     reading.appendChild(links);
     reading.scrollIntoView({behavior:"smooth", block:"start"});
   }
@@ -1338,7 +1412,7 @@ $("#copy").onclick = async () => {
 // 路由：#fortune＝占卜主頁，其餘＝共同主頁
 // ================================================================
 function go(h){ if(location.hash.slice(1) === h) route(); else location.hash = h; }
-function route(){ const h = location.hash.slice(1); if(h === "fortune") showFortuneHome(); else showPortal(); }
+function route(){ const h = location.hash.slice(1); Track.place(h === "fortune" ? "占卜首頁" : "首頁"); Track.log(h === "fortune" ? "畫面" : "首頁", h === "fortune" ? "占卜首頁" : ""); if(h === "fortune") showFortuneHome(); else showPortal(); }
 window.addEventListener("hashchange", route);
 route();
 </script>
