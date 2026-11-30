@@ -124,6 +124,10 @@ main{max-width:680px;margin:0 auto;padding:28px 18px 80px}
 .ending.awake{border-color:var(--gold);box-shadow:0 0 40px rgba(232,194,122,.2) inset}
 .ending-tag{margin-top:10px;font-size:14px;letter-spacing:.2em;color:var(--gold)}
 .ending.half .ending-tag{color:var(--muted)}
+.ending-relic{display:block;height:150px;width:auto;max-width:60%;object-fit:contain;margin:14px auto 0;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5)) grayscale(.35) brightness(.85)}
+.ending-relic.on{animation:relicPulse 2.8s ease-in-out infinite}
+@keyframes relicPulse{0%,100%{filter:drop-shadow(0 0 6px rgba(232,194,122,.35)) brightness(.9)}50%{filter:drop-shadow(0 0 22px rgba(255,214,140,.95)) drop-shadow(0 0 8px rgba(255,240,200,.8)) brightness(1.15)}}
+@media (prefers-reduced-motion:reduce){.ending-relic.on{animation:none;filter:drop-shadow(0 0 16px rgba(232,194,122,.7))}}
 .summary{display:flex;flex-direction:column;gap:6px}
 .sum-row{display:flex;gap:12px;align-items:center;padding:8px 12px;border-radius:8px;background:rgba(255,255,255,.03);font-size:15px}
 .sum-card{width:96px;flex:none;color:var(--ink)}
@@ -318,6 +322,13 @@ a.btn{text-decoration:none;display:inline-block}
 @media (max-width:560px){.zoom-box{flex-direction:column;align-items:center;padding:18px}}
 .zoom-x{position:absolute;top:6px;right:10px;background:none;border:none;color:var(--ink2);font-size:28px;line-height:1;cursor:pointer;padding:4px 8px}
 .zoom-portrait{flex:none;width:240px;aspect-ratio:1/1;object-fit:cover;border-radius:10px;border:1px solid #8a4a2a}
+.zoom-sprite{flex:none;width:200px;height:340px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 6px 12px rgba(0,0,0,.5))}
+.zoom-sprite.flip,.zoom-moods img.flip{scale:-1 1}
+.zoom-moods{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:4px 0 6px}
+.zoom-moods figure{margin:0;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.1));border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.zoom-moods img{display:block;width:100%;height:auto}
+.zoom-moods figcaption{font-size:13px;color:var(--muted);padding:2px 0 4px}
+@media (max-width:560px){.zoom-sprite{width:160px;height:260px}}
 .zoom-portrait.ph{display:grid;place-items:center;background:linear-gradient(180deg,#4a2615,#2b170d);font-size:22px}
 .zoom-card{flex:none;width:200px;aspect-ratio:3/5;border-radius:8px;overflow:hidden;border:2px solid #c9a774;background:#f4ecd8}
 .zoom-card img{width:100%;height:100%;object-fit:cover;display:block}
@@ -372,6 +383,7 @@ main{display:flex;flex-direction:column;min-height:calc(100svh - 52px)}
 /* ---------- V1.1 舞台：牌在左、人在右 ---------- */
 .vn-stage{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:12px;border:1px solid var(--line);background:#120d0a}
 @media (min-width:600px){.vn-stage{aspect-ratio:16/10}}
+.toolchip img{height:1.6em;width:auto;vertical-align:middle;margin-right:.3em}
 .vn-bg{position:absolute;inset:-2%;background:#2a1d14 center 55%/cover no-repeat;filter:brightness(.55) saturate(.8)}
 .vn-stage::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(0,0,0,0) 40%,rgba(8,6,10,.72) 100%)}
 .vn-stage[data-mood=dusk] .vn-bg{filter:brightness(.45) saturate(.7) sepia(.35) hue-rotate(-12deg)}
@@ -390,11 +402,15 @@ main{display:flex;flex-direction:column;min-height:calc(100svh - 52px)}
 .vn-stage.solo .card.vn-card,.vn-stage .card.vn-card.enter{left:50%;height:72%;bottom:13%;transform:translateX(-50%)}
 .vn-card .card-cap{bottom:-22px;color:#f3e6cf;text-shadow:0 1px 6px #000}
 .vn-stage .card.vn-card.lit{box-shadow:0 0 0 2px var(--gold),0 0 28px rgba(232,194,122,.65),0 6px 16px rgba(0,0,0,.45)}
-.vn-fig{position:absolute;z-index:2;bottom:0;right:3%;height:96%}
+.vn-fig{position:absolute;z-index:2;bottom:0;right:3%;height:calc(96% * var(--k,1))}
 .vn-fig .sp{display:block;height:100%;width:auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.55));transition:opacity 1s,transform 1s}
-.vn-fig.pos1{right:30%;height:86%;z-index:1}
+.vn-fig.pos1{right:30%;height:calc(86% * var(--k,1));z-index:1}
 .vn-fig.pos1 .sp{filter:brightness(.85) drop-shadow(0 8px 14px rgba(0,0,0,.55))}
-.vn-fig.wide{height:64%;right:2%}
+.vn-fig.wide{height:calc(64% * var(--k,1));right:2%}
+/* 有情緒的頁面改用半身表情圖；人物一律朝向畫面中央（左邊） */
+.vn-fig.bust{height:66%;right:0}
+.vn-fig.bust.pos1{height:60%;right:30%}
+.vn-fig.flip .sp{scale:-1 1}
 .vn-fig.pending .sp,.vn-fig.pending .vn-plate{opacity:0}
 .vn-fig.arrive .sp{animation:vnArrive 1.1s both}
 @keyframes vnArrive{from{opacity:0;transform:scale(.96);filter:brightness(2.2) drop-shadow(0 0 22px rgba(232,194,122,.9))}to{opacity:1;transform:none}}
@@ -440,7 +456,7 @@ main{display:flex;flex-direction:column;min-height:calc(100svh - 52px)}
 <script>
 // ================================================================
 // 版本開關：試玩版與正式版 V1.1 用同一份程式。
-const VERSION = "V1.1";
+const VERSION = "v1.56"; // 每次修正把小數點後的數字加一；同步正式版／GitHub 時一起帶過去
 // 正式版只改兩處：這一行改成 false，<title> 拿掉「試玩版：」。
 // 試玩版：章節選單一開始就開放、顯示測試工具；正式版：真結局後才開放章節選單。
 const DEMO = false;
@@ -448,6 +464,60 @@ const DEMO = false;
 const BETA = false;
 // 分享用的遊戲網址（正式版 v1.0）
 const SHARE_URL = "https://edchriswu.github.io/tarot-journey/story/";
+// ---------- 點擊追蹤：匿名玩家編號＋點了什麼、看到哪頁、在哪裡離開 ----------
+// TRACK_URL：Google Apps Script 網頁應用程式網址（設定方法見 tools/點擊追蹤/設定步驟.md）。留空＝完全不傳送。
+const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
+// 回饋表單「玩家編號」那一題的 entry 代號（例如 "entry.123456789"）。留空＝只在回饋頁顯示編號，不自動帶入。
+const FEEDBACK_ID_ENTRY = "entry.1558851972";
+const TRACK_SITE = DEMO ? "試玩版" : "GitHub版";
+const Track = (() => {
+  const KEY = "tarot-visitor", OFF = "tarot-notrack";
+  let vid = null, off = false;
+  try { vid = localStorage.getItem(KEY); off = localStorage.getItem(OFF) === "1"; } catch (e) {}
+  if (!vid) {
+    vid = "P" + Date.now().toString(36).slice(-4).toUpperCase() + Math.random().toString(36).slice(2, 6).toUpperCase();
+    try { localStorage.setItem(KEY, vid); } catch (e) {}
+  }
+  const sid = Math.random().toString(36).slice(2, 8);
+  let q = [], at = "首頁", n = 0, timer = null;
+  const local = /^(localhost|127\.|\[::1\]|$)/.test(location.hostname); // 本機預覽不送，免得混進正式統計
+  const on = () => !!TRACK_URL && !off && !local;
+  function flush() {
+    clearTimeout(timer);
+    if (!on() || !q.length) return;
+    const body = JSON.stringify({ v: vid, s: sid, site: TRACK_SITE, ver: VERSION, ev: q });
+    q = [];
+    try {
+      if (!(navigator.sendBeacon && navigator.sendBeacon(TRACK_URL, body)))
+        fetch(TRACK_URL, { method: "POST", body, mode: "no-cors", keepalive: true }).catch(() => {});
+    } catch (e) {}
+  }
+  function log(type, detail) {
+    if (!on()) return;
+    q.push({ t: new Date().toISOString(), n: ++n, type, at, d: String(detail || "").replace(/\s+/g, " ").trim().slice(0, 120) });
+    if (q.length >= 20) flush();
+    else { clearTimeout(timer); timer = setTimeout(flush, 8000); }
+  }
+  return {
+    id: vid, log, flush,
+    place(p) { at = p; },
+    get off() { return off; },
+    setOff(v) { off = v; try { v ? localStorage.setItem(OFF, "1") : localStorage.removeItem(OFF); } catch (e) {} }
+  };
+})();
+// 按鈕、選項、連結：記下按了什麼
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest("button, a, [role=button], .card");
+  if (!b) return;
+  Track.log("點擊", b.getAttribute("aria-label") || b.textContent || b.className);
+}, true);
+// 切到別的分頁或關掉：記下最後停在哪裡
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") { Track.log("離開"); Track.flush(); }
+  else Track.log("回來");
+});
+window.addEventListener("pagehide", () => Track.flush());
+Track.log("進站", document.referrer ? "來源 " + (document.referrer.split("/")[2] || "") : "");
 // ================================================================
 // 赤原試玩版事件資料（草稿）
 // 每個計分事件：id = 牌號 + U(正位)/R(逆位)
@@ -498,7 +568,7 @@ const EVENTS = {
       { act: "指著荒地問：「那裡如果要開墾，要多少人？多久？」", att: "把眼光放遠，開始規劃", s: 1,
         res: "赤城笑了，第一次正眼看她：「好問題。我想了三年。」", f: { 赤城: "good" } },
       { act: "說：「我想留下來。明年春天開荒，我可以先去找人、畫路。」", att: "急著一口氣把路全定死", s: 0,
-        res: "赤城的笑意淡了：「你連那片地長什麼樣，都還沒走過。」" }
+        res: "赤城的笑意淡了：「妳連那片地長什麼樣，都還沒走過。」" }
     ],
     dejavu: "綾隱約記得，城牆上的赤城想聽的，是她自己的看法。"
   },
@@ -512,7 +582,7 @@ const EVENTS = {
       { act: "說：「三年了，你們真的是在等時機嗎？」", att: "看見停滯背後的恐懼", s: 1,
         res: "城牆上安靜了很久。赤城突然大笑：「被一個小鬼說中了。」", f: { 赤城: "good" } },
       { act: "說：「我覺得現在就該動，我可以去試試看。」", att: "硬逼自己馬上出發，證明自己不怕", s: 0,
-        res: "赤城盯著她：「你不怕？」綾答不出來，手心全是汗。圖又被捲了起來。" }
+        res: "赤城盯著她：「妳不怕？」綾答不出來，手心全是汗。圖又被捲了起來。" }
     ],
     dejavu: "綾隱約記得，上次城牆上大家都在講理由，沒人講出真正卡住的東西。"
   },
@@ -666,7 +736,7 @@ const EVENTS = {
       烈風: { good: "對峙的第一個晚上，井邊的牧羊人燃起了營火。井的另一頭，烈風遠遠朝綾比了個大拇指。", bad: "對峙的第一個晚上，井邊的牧羊人燃起了營火。烈風冷冷地站在井另一頭的士兵中間。" }
     },
     options: [
-      { act: "接過烤餅舉起來，朝赤原那邊喊：「我們沒搶到水，可是我們做對了！」", att: "享受勝利，卻拿來壓自己人", s: 0,
+      { act: "接過烤餅回到隊伍，笑著對士兵說：「我們沒搶到水，但吃到好吃的！」", att: "享受勝利，卻拿來壓自己人", s: 0,
         res: "士兵們的臉更難看了，有人朝地上吐了口水。", f: { 烈風: "bad" } },
       { act: "一直說「我沒做什麼」，把烤餅推回給孩子。", att: "不敢接受肯定", s: 0,
         res: "孩子愣在原地，牧羊人有點尷尬地散開了。" },
@@ -682,7 +752,7 @@ const EVENTS = {
       烈風: { good: "對峙的第一個晚上，綾回到赤原的營地，士兵們罵她是叛徒，連一向欣賞她的烈風都沉默了。", bad: "對峙的第一個晚上，綾回到赤原的營地，士兵們罵她是叛徒，烈風罵得最大聲。" }
     },
     options: [
-      { act: "站上木箱，把那天的事從頭解釋一遍。", att: "急著要被理解", s: 0,
+      { act: "站上木箱，把今天的事從頭解釋一遍。", att: "急著要被理解", s: 0,
         res: "越解釋，噓聲越大。她從木箱上下來，臉燙得發疼。" },
       { act: "一個人坐到營地外，心想：他們早晚會懂的。", att: "用輕視保護自己", s: 0,
         res: "夜很冷。她越想越氣，也越想越孤單。" },
@@ -812,14 +882,14 @@ const CHIYUAN = {
     ["major", "M08"], ["slot", "C"], ["major", "M14"], ["ev", "W10", "終點"], ["end"]],
   slots: SLOTS, lastPrefix: W10_PREFIX, events: EVENTS, majors: MAJORS, people: PEOPLE,
   ending: {
-    awake: "她看著修好的水道，水正一路流進牧羊人的羊圈。她做的事很小，可是真的有用。綾的短魔杖再次亮了起來。這一次，光沒有消失。葵把一顆向日葵的種子放進她的包袱：「帶著吧，這是赤原的火。」",
+    awake: "她看著修好的水道，水正一路流進牧羊人的羊圈，也接上流往赤原的河流。她做的事很小，可是真的有用。綾的短魔杖再次亮了起來。這一次，光沒有消失。葵把一顆向日葵的種子放進她的包袱：「帶著吧，這是赤原的火。」",
     already: "短魔杖安靜地亮著，像是早就醒了。",
     half: "短魔杖閃了一下，又暗了下去。綾覺得，好像還差了一點什麼。"
   }
 };
 
 // 澄湖試玩版事件資料（第二版：牌義優先，不照搬牌面畫面）
-const LILY_LINE = "臨走前，百合對綾說：「你走過這條路，已經不只一次了。」";
+const LILY_LINE = "臨走前，百合對綾說：「你已經走這條路不只一次了。」";
 
 const CHENGHU = {
   id: "chenghu",
@@ -860,7 +930,7 @@ const CHENGHU = {
     half: "水袋裡的水晃了一下，又慢慢退了下去。綾覺得，好像還有什麼沒有流出來。"
   },
   people: [
-    { name: "蓮", tag: "會跟魚說話的少年，澄湖的導遊", card: "聖杯侍者", intro: "愛做夢、心思細膩的少年，說自己聽得懂湖裡的魚說話。澄湖的導遊，也是綾在這裡的第一個朋友。" },
+    { name: "蓮", tag: "會跟魚說話的少年，澄湖的導遊", card: "聖杯侍者", intro: "愛做夢、心思細膩的少年，聽得懂湖裡的魚說話。澄湖的導遊，也是綾在這裡的第一個朋友。" },
     { name: "羅蘭", tag: "村裡的漁夫，浪漫又溫柔", card: "聖杯騎士", intro: "浪漫又溫柔，總在追一個理想。為了替心愛的人求一個願望，駕船駛進了霧裡。" },
     { name: "百合", tag: "湖心島的守湖人", card: "聖杯王后", intro: "湖心島的守湖人，聽得見別人沒說出口的話。她知道綾失憶的一半真相。" },
     { name: "白浪", tag: "湖上的擺渡人", card: "聖杯國王", intro: "湖上的擺渡人，沉穩、話少，心裡有浪卻從不表現。上他的船，得把一樣東西留在岸上。" }
@@ -868,7 +938,7 @@ const CHENGHU = {
   majors: {
     M07: {
       text: "村裡的老人說，滿月起霧的夜裡，湖上會浮出一條石堤，一路通到湖心島；走到底的人，守湖人會替他實現一個願望。只是從來沒有人回來過。十年前大旱那年，村裡的大人都說湖會實現願望；霧季，也是從那年開始一年比一年長。霧季前夕，羅蘭說要去湖心島，替他喜歡的姑娘求一個願望。姑娘站在碼頭，沒有留他。羅蘭解開纜繩：「風往哪吹不重要，掌舵的人要往哪走才重要。」",
-      flagLine: { who: "羅蘭", good: "他回頭對綾說：「替我看著她。」", bad: "他頭也不回，連看都沒看岸上一眼。", other: "" },
+      flagLine: { who: "羅蘭", good: "他回頭對綾說：「替我看照她。」", bad: "他頭也不回，連看都沒看岸上一眼。", other: "" },
       reset: ["羅蘭", "姑娘"]
     },
     M18: {
@@ -978,8 +1048,8 @@ const CHENGHU = {
       options: [
         { act: "慢慢把湯喝完，跟蓮說：「很好喝。」", att: "收下善意，不強求記憶", s: 1,
           res: "那天晚上，綾夢見一雙很小的手，捧著一朵白花遞給她。醒來時，嘴裡好像還有湯的甜味。", f: { 蓮: "good" } },
-        { act: "放下碗追問蓮：這湯是誰教的？他們以前是不是見過？", att: "急著從善意裡挖答案", s: 0,
-          res: "蓮被問得手足無措：「我只是覺得你會喜歡。」", f: { 蓮: "bad" } },
+        { act: "放下碗追問蓮：這湯好熟悉啊，是誰煮的？", att: "急著從善意裡挖答案", s: 0,
+          res: "蓮被問得手足無措：「我奶奶要我端來的，我只是覺得你會喜歡。」", f: { 蓮: "bad" } },
         { act: "喝完把身上的銅板拿出來，想說至少要付點湯錢。", att: "不敢只是接受", s: 0,
           res: "蓮把錢推回來，笑得有點勉強。兩個人好像客氣了起來。" }
       ],
@@ -1018,7 +1088,7 @@ const CHENGHU = {
       bridges: { 姑娘: { good: "羅蘭走後，村子安靜了下來。大家都在等他回來，只有綾不知道自己在等誰。綾在湖邊的樹下坐了三天。第四天早上，姑娘端著飯蹲在她面前。", bad: "羅蘭走後，村子安靜了下來。大家都在等他回來，只有綾不知道自己在等誰。綾在湖邊的樹下坐了三天。第四天早上，她看見姑娘放下飯就走，眼睛紅紅的。" } },
       options: [
         { act: "跑去漁鋪，把三天的飯錢付給姑娘，再幫她把店掃一遍。", att: "急著把每份好意都還清", s: 0,
-          res: "姑娘看著那些錢，愣了一下：「我不是在跟你做生意。」" },
+          res: "姑娘看著那些錢，愣了一下：「我不是在跟妳做生意。」" },
         { act: "端著碗去漁鋪找姑娘，問她最近睡得好不好。", att: "從自己的空裡醒來，看見別人", s: 1,
           res: "姑娘愣了很久，眼淚掉了下來：「從來沒有人問過我。」", f: { 姑娘: "good" } },
         { act: "覺得給人家添麻煩了，以後換個地方坐。", att: "躲開別人的好意", s: 0,
@@ -1032,7 +1102,7 @@ const CHENGHU = {
       bridges: { 姑娘: { good: "漁鋪家的姑娘坐在碼頭邊哭。看到綾來，她把頭轉開，卻沒有叫她走。", bad: "漁鋪家的姑娘坐在碼頭邊哭。看到綾來，她吼著要她走開。" } },
       options: [
         { act: "輕聲說：「羅蘭那麼喜歡妳，一定會回來的。」", att: "急著要她看光明面", s: 0,
-          res: "姑娘哭得更大聲了：「你懂什麼！」", f: { 姑娘: "bad" } },
+          res: "姑娘哭得更大聲了：「妳懂什麼！」", f: { 姑娘: "bad" } },
         { act: "在她旁邊坐下，遞了一條手帕。", att: "陪著悲傷，不急著修好", s: 1,
           res: "姑娘哭到累了，靠著她的肩睡著了。", f: { 姑娘: "good" } },
         { act: "說：「我去碼頭問問，看有沒有人見過他。」轉身就跑。", att: "用行動逃開眼前的難受", s: 0,
@@ -1061,7 +1131,7 @@ const CHENGHU = {
         { act: "把大家送的東西一樣樣收進包袱，每一樣都是心意。", att: "什麼都捨不得放下", s: 0,
           res: "包袱重得走不動。白浪搖搖頭：「帶這麼多，霧會把你拖下去。」", f: { 白浪: "bad" } },
         { act: "把東西整齊放在床上，寫好一張留給大家的字條。", att: "帶著感謝離開", s: 1,
-          res: "白浪點點頭：「石堤浮起來那晚，我在路的那一頭等你。」", f: { 白浪: "good" } },
+          res: "白浪點點頭：「石堤浮起來的時候，我在路的那一頭等你。」", f: { 白浪: "good" } },
         { act: "去敲蓮的門，想說兩個人一起比較安全。", att: "不敢一個人走", s: 0,
           res: "蓮揉著眼睛跟出來，兩個人走到村口，看了一眼湖上的霧，蓮的腿就軟了。綾也不敢再往前。" }
       ],
@@ -1099,7 +1169,7 @@ const CHENGHU = {
       options: [
         { act: "停下腳步，想等自己弄清楚再走。", att: "被懷疑淹沒", s: 0,
           res: "霧從四面圍上來，她在原地坐了很久，霧一點也沒散。" },
-        { act: "對著霧喊：「你們到底是誰？」", att: "用憤怒蓋住不安", s: 0,
+        { act: "對著霧喊：「不要再說了！」", att: "用憤怒蓋住不安", s: 0,
           res: "喊聲在霧裡迴盪了很久，什麼也沒改變。" },
         { act: "深吸一口氣，摸著胸口，一步一步往前走。", att: "抓住真實的感受", s: 1,
           res: "心跳是真的，腳下的石頭也是真的。她繼續往前走。" }
@@ -1108,11 +1178,11 @@ const CHENGHU = {
     },
     C09U: {
       open: "霧裡出現一間溫暖的屋子。",
-      body: "屋裡的每個人都記得她，都叫得出她的名字，桌上擺滿她愛吃的菜。她只要坐下來，就什麼都有了。",
+      body: "屋裡的每個人都知道她，都親切的招待她，桌上擺滿她愛吃的菜。她只要坐下來，就什麼都有了。",
       options: [
         { act: "坐下來吃一點，吃完再走。", att: "被滿足留住", s: 0,
           res: "一下變成一天，一天變成一年。她猛然回過神，屋子不見了，她一個人坐在濕冷的石堤上，渾身都是霧水。" },
-        { act: "問屋子裡的人：「那你們說，我叫什麼名字？」", att: "用一個真問題戳破幻象", s: 1,
+        { act: "問屋子裡的人：「那你們說，我到底是誰？」", att: "用一個真問題戳破幻象", s: 1,
           res: "每個人都張開嘴，卻沒有一點聲音。屋子像墨水一樣化開了。" },
         { act: "把桌上的菜包一些起來，想說路上可以吃。", att: "想把滿足佔為己有", s: 0,
           res: "包袱越來越重，打開一看，裡面全是霧。" }
@@ -1139,7 +1209,7 @@ const CHENGHU = {
         { act: "說：「讓羅蘭回家。」", att: "把願望給真正需要的人", s: 1,
           res: "百合從霧裡帶回了迷路的羅蘭。回到村裡，姑娘抱住羅蘭哭了好久，全村替他們辦了一場婚宴。那天雨剛停，湖上掛著一道淡淡的彩虹，孩子們在碼頭上跳來跳去。綾知道這不是她的家，但她是真心為他們開心。" + LILY_LINE },
         { act: "想了很久：「這個願望很重要，我可以再想想嗎？」", att: "想來想去，願望一直沒說出口", s: 0,
-          res: "百合等了一整夜。天亮時霧散了，願望也跟著散了。羅蘭後來自己划著破船回來，全身是傷。" + LILY_LINE },
+          res: "百合等到了天亮。霧散了，願望也跟著散了。羅蘭後來自己划著破船回來，全身是傷。" + LILY_LINE },
         { act: "說：「讓這座湖不要再起霧了，就不會再有人迷路。」", att: "想一次抹掉所有人的痛", s: 0,
           res: "百合搖搖頭：「沒有霧，就沒有人會走這條路。」羅蘭還是回來了，只是村裡的人望著湖，都有點失落。" + LILY_LINE }
       ],
@@ -1305,7 +1375,7 @@ const FENGCHENG = {
         { act: "答應了，想這次把話說清楚，讓大家知道她不是探子。", att: "被報復心牽著走", s: 0,
           res: "綾又贏了。疾矢摔門而去，酒館裡沒有人笑。", f: { 疾矢: "bad" } },
         { act: "說：「辯論場上的事，我們可以私下談嗎？」", att: "結束爭執", s: 1,
-          res: "疾矢愣住了，半天說不出話。最後他坐了下來，雖然還是一句話也沒說。", f: { 疾矢: "good" } },
+          res: "疾矢愣住了，半天說不出話。最後他坐了下來，但還是一句話也沒說。", f: { 疾矢: "good" } },
         { act: "不想把事情鬧大，轉身走出酒館。", att: "用冷漠代替結束", s: 0,
           res: "身後傳來疾矢的笑聲：「看吧，懦夫。」" }
       ],
@@ -1319,7 +1389,7 @@ const FENGCHENG = {
           res: "第二天的辯論場一團亂，每個人都在猜是誰洩了密。綾心裡發虛。" },
         { act: "覺得這樣不公平，去提醒兩方的人。", att: "用揭發代替面對本人", s: 0,
           res: "青鳶被打了一頓，兩天沒出門。", f: { 青鳶: "bad" } },
-        { act: "等人散了，問青鳶：「你自己覺得，這樣好嗎？」", att: "把暗處的事攤到光下說", s: 1,
+        { act: "等人散了，問青鳶：「你自己覺得這樣好嗎？」", att: "把暗處的事攤到光下說", s: 1,
           res: "青鳶的笑僵在臉上。過了很久，他小聲說：「從來沒有人問過我想怎麼活。」", f: { 青鳶: "good" } }
       ],
       dejavu: "綾隱約記得，上次在巷子裡，她沒有直接開口問。"
@@ -1341,7 +1411,7 @@ const FENGCHENG = {
       open: "隔天，全城都在傳「赤原來的強盜」。",
       body: "綾被抓進了牢裡。那天下著大雨。傍晚，獄卒送來一封信，是丈寫的：赤原有人說綾在鄰谷選了外人，是叛徒。",
       options: [
-        { act: "讀完把信撕了：「我救的也是人啊！」", att: "用憤怒擋住心痛", s: 0,
+        { act: "讀完把信撕了：「我只是不想要有人受傷啊！」", att: "用憤怒擋住心痛", s: 0,
           res: "撕碎的信泡在牢房的積水裡。她罵完，胸口更痛了。" },
         { act: "抱著信坐在牆角，很久都沒動。", att: "承認被傷害的痛", s: 1,
           res: "她哭了很久。哭完以後，她把信又讀了一遍，這才看見最後一行丈寫的：「但我不信。」" },
@@ -1382,10 +1452,10 @@ const FENGCHENG = {
       options: [
         { act: "說：「傳消息也是一種本事，不丟臉。」", att: "認同他給自己的限制", s: 0,
           res: "青鳶點點頭走了，背影縮得很小。", f: { 青鳶: "bad" } },
-        { act: "問他：「是誰跟你說，你只會這個的？」", att: "讓他看見限制是自己設的", s: 1,
+        { act: "問他：「誰跟你說，你只會這個的？」", att: "讓他看見限制是自己設的", s: 1,
           res: "青鳶想了很久，答不出來。離開的時候，他的背挺直了一點。", f: { 青鳶: "good" } },
         { act: "拍拍他：「你那麼聰明，做什麼都會成功的。」", att: "用空話跳過他的困境", s: 0,
-          res: "青鳶苦笑：「你又不認識我。」" }
+          res: "青鳶苦笑：「妳又不認識我。」" }
       ],
       dejavu: "綾隱約記得，上次青鳶說自己走不了，她沒問那是誰說的。"
     },
@@ -1409,7 +1479,7 @@ const FENGCHENG = {
         { act: "說：「沒事，只是有點熱。」", att: "一個人扛著", s: 0,
           res: "那晚，她又夢見了。" },
         { act: "把夢裡的事說給老人聽。", att: "把恐懼說出來", s: 1,
-          res: "老人聽完笑了：「我年輕時也夢過。說出來，它就小了一半。」那晚綾睡得很沉。" },
+          res: "老人聽完笑了：「我以前也常做惡夢。說出來，它就小了一半。」那晚綾睡得很沉。" },
         { act: "跟獄卒要一點酒，想讓自己好睡一點。", att: "麻痺自己", s: 0,
           res: "酒沒有來，夢來了。" }
       ],
@@ -1438,7 +1508,7 @@ const FENGCHENG = {
         { act: "開門讓她進來：「我好像躺太久了。」", att: "承認該起身了", s: 1,
           res: "蝶笑了，把窗戶推開：「那就從曬太陽開始。」", f: { 蝶: "good" } },
         { act: "開門說：「我已經好了，正打算明天離開風城。」", att: "從一個極端跳到另一個極端", s: 0,
-          res: "蝶看了她很久：「你連鞋都沒穿。」" }
+          res: "蝶看了她很久：「妳連鞋都沒穿。」" }
       ],
       dejavu: "綾隱約記得，上次那扇門，她讓人敲了很久才開。"
     },
@@ -1490,7 +1560,7 @@ const FENGCHENG = {
         { act: "讓他揪著：「我知道。可是已經結束了，疾矢。」", att: "溫和而堅定地說出結束", s: 1,
           res: "疾矢的手慢慢鬆開。他蹲下來，第一次哭了。" },
         { act: "掏出一些錢給他：「先去吃點東西吧。」", att: "用東西打發別人的痛", s: 0,
-          res: "疾矢把錢摔在地上：「連你也看不起我。」" }
+          res: "疾矢把錢摔在地上：「我才不要妳的施捨。」" }
       ],
       dejavu: "綾隱約記得，上次疾矢揪住她的時候，她沒有說出那句「結束了」。"
     }
@@ -1583,7 +1653,7 @@ const JINSUI = {
     },
     P01R: {
       open: "綾走進金穗谷，口袋裡的古金幣冰冰涼涼的。",
-      body: "到處都在找人手，她卻覺得種田太慢、太累，不是她要做的事。一個繫著圍裙的婦人叫住她：「缺工嗎？」她叫桑娘。",
+      body: "到處都在找人手，她卻覺得種田太慢、太累，不是她要做的事。一個繫著圍裙的婦人叫住她：「找事做嗎？」她叫桑娘。",
       options: [
         { act: "說：「我只是路過，還想去前面看看。」", att: "說是路過，其實是不敢扎根", s: 0,
           res: "她走了一整天，沒有一個地方留她。天黑時，她又走回了桑娘的門口。" },
@@ -1615,7 +1685,7 @@ const JINSUI = {
         { act: "三邊都先做一點，至少每個人都有交代。", att: "怕拒絕，把自己撕成三片", s: 0,
           res: "三件事都只做了一半，三個人都不太高興。" },
         { act: "去跟其中兩邊說，今天只能先做一件。", att: "承認失衡，重新取捨", s: 1,
-          res: "巴農點點頭：「早說嘛。」大叔也只是聳聳肩。那天的籬笆修得特別好。", f: { 巴農: "good" } },
+          res: "巴農點點頭：「早說。」大叔也只是聳聳肩。那天的籬笆修得特別好。", f: { 巴農: "good" } },
         { act: "累得坐到穀倉後面，想說先休息一下再決定。", att: "逃避", s: 0,
           res: "醒來時天已經黑了，三個人都在找她。" }
       ],
@@ -1806,28 +1876,28 @@ const JINSUI = {
     },
     P10U: {
       open: "秋收那天，地主豐谷把全谷的人叫到曬穀場。",
-      body: "他把地契交給穗兒和村人共同經營。三代人圍著長桌吃飯，孩子跑來跑去。門邊坐著一個白髮旅人，摸著腳邊的兩隻灰狗，長得有點像老了的綾。豐谷舉起杯子，要綾也說幾句話。",
+      body: "他把地契交給穗兒和村人共同經營。三代人圍著長桌吃飯，孩子跑來跑去。門邊坐著一個白髮老婦人，摸著腳邊的兩隻灰狗，長得有點像老了的綾。豐谷舉起杯子，要綾也說幾句話。",
       bridges: { 豐谷: { good: "秋收那天，豐谷紅著眼眶，把全谷的人叫到曬穀場。", bad: "秋收那天，豐谷板著臉把全谷的人叫到曬穀場，像是下了很大的決心。" } },
       options: [
         { act: "說：「這片地是大家一起救回來的，我很榮幸能有一份。」", att: "把一點功勞往自己身上攬", s: 0,
           res: "大家鼓掌，有人說要把她的名字刻在穀倉上。綾心裡卻有一點不踏實。" },
         { act: "說：「這片地，要留給以後的孩子。」", att: "不佔有，讓豐足傳下去", s: 1,
-          res: "大家安靜了一下，然後一起舉杯。門邊的白髮旅人對她點了點頭，起身走了。" },
+          res: "大家安靜了一下，然後一起舉杯。門邊的白髮老婦人對她點了點頭，起身走了。" },
         { act: "笑著說自己不會講話，請豐谷繼續說。", att: "不敢站上屬於自己的位置", s: 0,
-          res: "豐谷嘆了口氣，自己把話說完。綾一直盯著門邊那個白髮旅人看。" }
+          res: "豐谷嘆了口氣，自己把話說完。綾一直盯著門邊那個白髮老婦人看。" }
       ],
       dejavu: "綾隱約記得，上次在曬穀場，她說的話好像不是自己真正想說的。"
     },
     P10R: {
       open: "秋收那天，地主豐谷把全谷的人叫到曬穀場。豐谷說要把地契交出去，全谷卻吵了起來。",
-      body: "幾個老佃農不肯，穗兒不敢收，村人各說各的。長桌邊，一個白髮旅人摸著腳邊的兩隻灰狗，靜靜看著。豐谷轉頭問綾：「你說，該怎麼辦？」",
+      body: "幾個老佃農不肯，穗兒不敢收，村人各說各的。長桌邊，一個白髮老婦人摸著腳邊的兩隻灰狗，靜靜看著。豐谷轉頭問綾：「你說，該怎麼辦？」",
       options: [
         { act: "說：「我覺得穗兒最認真，可以交給她。」", att: "替別人家做決定", s: 0,
           res: "幾個老佃農摔了杯子走了。" },
         { act: "說：「先讓每個人都把話說完吧。」", att: "讓傳承在對話裡完成", s: 1,
           res: "那頓飯吃到深夜。最後地契上簽了很多人的名字，連最不服氣的老佃農也簽了。" },
         { act: "說：「這是你們家的事，我不方便說。」起身離開。", att: "撇清自己", s: 0,
-          res: "身後的爭吵聲一直持續到很晚。門邊的白髮旅人也走了。" }
+          res: "身後的爭吵聲一直持續到很晚。門邊的白髮老婦人也走了。" }
       ],
       dejavu: "綾隱約記得，上次在曬穀場，她替別人做了不該她做的決定。"
     }
@@ -1860,7 +1930,7 @@ const FINALE = {
   wheel: {
     code: "M10",
     text: "四塊土地走完，綾又回到了懸崖旁的山中小屋。屋外那架老水車還在轉，吱呀、吱呀，和她第一次醒來時一模一樣。老人正在煮飯，連鍋裡的菜都一樣。綾把包袱裡的東西一樣一樣擺上桌：短魔杖、水袋、匕首、古金幣。",
-    all: "四樣東西同時亮了起來。老人放下鍋勺，看了很久，只說了兩個字：「千年了。」",
+    all: "四樣東西同時亮了起來。老人放下鍋勺，看了很久，只說了兩個字：「五百年了。」",
     some: "亮起來的只有{lit}。綾想把一路上的事說給他聽，說到{unlit}，卻只剩一片模糊，像被水沖淡的字。老人嘆了口氣，替她盛了一碗飯：「還不是這一次。」綾吃著吃著，睏得睜不開眼。睡著前，她不知道為什麼，拿匕首在門框上刻了一道。",
     none: "四樣東西都沒有亮。綾想把一路上的事說給他聽，開口卻只剩一片紅、一片水光，其他都模糊了。老人嘆了口氣，替她盛了一碗飯：「還不是這一次。」綾吃著吃著，睏得睜不開眼。睡著前，她不知道為什麼，拿匕首在門框上刻了一道。",
     loop: "醒來時，她躺在懸崖邊的小屋裡，什麼都不記得。一隻白色的小狗睡在她旁邊，她看了牠很久，想不起牠叫什麼。門框上，又多了一道新的刻痕。屋外的水車，又轉了一圈。"
@@ -1888,7 +1958,7 @@ const FINALE = {
     },
     {
       code: "M03",
-      text: "天亮後，老人和老婆婆用繩子把她拉了上來。回到小屋，老婆婆煮了一碗湯，一口一口吹涼了餵給她喝。那個味道一入口，一路上的記憶碎片突然拼在一起：很小的時候，也有一個人這樣一口一口吹涼了湯餵她。原本的世界裡，那個人是外婆。她在騎樓下擺攤賣花，教她翻第一副塔羅牌，常說：「牌是用來照路的，不是用來嚇人的。」"
+      text: "天亮後，老人和老婆婆用繩子把她拉了上來。回到小屋，老婆婆煮了一碗湯，一口一口吹涼了餵給她喝。那個味道一入口，一路上的記憶碎片突然拼在一起：很小的時候，也有一個人這樣一口一口吹涼了湯餵她。原本的世界裡，那個人是外婆。她在騎樓下擺攤賣花，教她認識塔羅牌，常說：「牌是用來照路的，不是用來嚇人的。」"
     },
     {
       code: "M19",
@@ -1900,14 +1970,14 @@ const FINALE = {
     open: "老婆婆帶綾走到懸崖邊。崖下的雲裡，傳來很遠很遠的水聲。「記憶就像是一條河，誰也留不住。」她看著綾，「可是你做過的事，會在河底留下石頭。水再怎麼流，石頭都還在。」",
     text: "老婆婆在懸崖邊吟唱一首古老的歌謠，是沒聽過的語言，綾聽不懂歌詞，可是那些她以為已經弄丟的東西，一件一件回來了：{forgotten}。不只是這一趟。每一次在懸崖邊醒來、每一碗喝過的湯、門框上的每一道刻痕，全都回來了。",
     prompt: "在每一塊土地，綾學會了什麼？",
-    reveal: ["四塊土地上那四句話，她每一句都聽過：別等水、湖會實現願望、出了事總有人該負責、糧在手裡才是糧。她學到的這四句，剛好都是另一半。四句話串成了一條線：牌不是用來替別人找答案的，是一個人把日子真正活過一遍的地圖。她想起了自己真正的名字，也想起了原本的世界：她在夜市騎樓下替人抽牌解牌，天天告訴別人該怎麼活，自己卻過得渾渾噩噩。她說話的口氣又快又篤定，不留一點餘地。那不是她自己的口氣，是當年教她牌的師傅的。她本來不是這樣說話的。她曾經真的相信，自己幫得上一點忙。後來試了太多次、跌了太多次，她慢慢忘了。不是忘了別人的事，是連自己做過的好事也忘了。",
+    reveal: ["四塊土地上那四句話，她每一句都聽過：別等水、湖會實現願望、出了事總有人該負責、糧在手裡才是糧。她學到的這四句，剛好都是另一半。四句話串成了一條線：牌不是用來替別人找答案的，是一個人把日子真正活過一遍的地圖。她想起了自己真正的名字，也想起了原本的世界：她在夜市騎樓下替人抽牌解牌，天天告訴別人該怎麼活，自己卻過得渾渾噩噩。她說話的口氣又快又篤定，不留一點餘地。那不是她自己的口氣，是當年她曾經拜師的師傅的。她本來不是這樣說話的。她曾經真的相信，自己幫得上一點忙。後來試了太多次、跌了太多次，她慢慢忘了。不是忘了別人的事，是連自己做過的好事也忘了。",
       "門框上那些刻痕，是她自己刻的，想告訴下一個醒來的自己：你來過。",
       "這一次，她沒有忘。河底那些石頭，一塊也沒有被沖走。毛球在她腳邊叫了一聲。綾蹲下來，摸著牠的頭：「毛球。」那不是她在懸崖邊隨口取的名字。很小的時候，她養過一隻白色的小狗，就叫毛球。後來的事太痛，她把這段記憶也一起埋到了深處。原來牠一直都在。從懸崖邊咬住她褲管的那一刻起，牠就跟所有的事一樣，一直守在她身邊。"]
   },
   world: {
     code: "M21",
-    text: "懸崖邊，老人和老婆婆並肩站著。老人說，今年春天澄湖的霧散得早，水從赤原新修的水道一路流進了金穗谷；風城的船，又開始往下游走了。綾把四樣東西交給他們：「留給下一個醒來的人吧。」老人笑了：「我們等的覺醒者，從來不是戴王冠的人，是願意空著手出發的人。」老婆婆向她笑著點了點頭，千年的等待，終於可以結束了。綾空著手，像跳舞一樣，踏出了懸崖。",
-    epilogue: "早晨的夜市騎樓還沒開張。她把攤子擺好，第一位客人坐下來：「你幫我看看，我該怎麼辦？」她把牌放到一邊，笑了笑：「我們先不抽牌，你先說說，你最近過得怎麼樣？」"
+    text: "懸崖邊，老人和老婆婆並肩站著。老人說，今年春天澄湖的霧散得早，水從赤原新修的水道一路流進了金穗谷；風城的船，又開始往下游走了。綾把四樣東西交給他們：「留給下一個醒來的人吧。」老人笑了：「我們等的覺醒者，從來不是戴王冠的人，是願意空著手出發的人。」老婆婆向她笑著點了點頭，五百年的等待，終於可以結束了。綾空著手，像跳舞一樣，踏出了懸崖。",
+    epilogue: "早晨的市集還沒開張。她把攤子擺好，第一位客人坐下來：「你幫我看看，我該怎麼辦？」她把牌放到一邊，笑了笑：「我們先不抽牌，你先說說，你最近過得怎麼樣？」"
   }
 };
 
@@ -1945,7 +2015,7 @@ const RUN2 = {
         old: { att: "只顧著被招待，沒看見撐場的人", res: "大家跳得很開心。綾回頭時，看見葵扶著桌子站了很久。" },
         keep: 0,
         add: { act: "把烤餅分一半給她：「主人家也該先吃一口。」", att: "被照顧的時候，也看見照顧人的人", f: { "葵": "good" }, past: "葵往事",
-          res: "葵愣了一下，接過餅坐了下來。「十年前開墾失敗，回來的人都是我在照顧。我燒到病倒，是這隻貓守著我。」她咬了一口餅：「後來我才學會，燃燒自己，不等於燒光自己。」" }
+          res: "葵愣了一下，接過餅坐了下來。「十年前開墾失敗，回來的人都是我在照顧。我累到病倒，是這隻貓守著我。」她咬了一口餅：「後來我才學會，燃燒自己，不等於燒光自己。」" }
       },
       W04R: {
         body: "綾站在廣場外面，沒人招呼她，她也不敢走進去。一隻黑貓蹭了蹭她的腳。",
@@ -1954,7 +2024,7 @@ const RUN2 = {
         old: { act: "沒管黑貓，自己走進廣場，對第一個看到的人說：「我可以加入嗎？」", att: "只顧著自己跨出那一步，沒看見貓要帶她去哪", res: "廣場上的人笑著拉她進去跳舞。整晚，她都沒看到主人家葵。" },
         keep: 2,
         add: { act: "跟著黑貓走進暗巷。", att: "跟著那個沒人注意到的訊號", f: { "葵": "good" }, past: "葵往事",
-          res: "巷底的台階上坐著葵，手裡的燈已經熄了，臉上都是淚。她看到綾，趕緊擦臉，笑得很用力：「你怎麼不去玩？」綾在她旁邊坐下，什麼也沒問。過了很久，葵才說：「每年豐收節，我都會想起十年前。那年開墾失敗，回來的人都是我在照顧，燒到病倒，是這隻貓守著我。」她把燈重新點起來：「燃燒自己，不等於燒光自己。這句話，我是說給自己聽的。」" }
+          res: "巷底的台階上坐著葵，手裡的燈已經熄了，臉上都是淚。她看到綾，趕緊擦臉，笑得很用力：「你怎麼不去玩？」綾在她旁邊坐下，什麼也沒問。過了很久，葵才說：「每年豐收節，我都會想起十年前。那年開墾失敗，回來的人都是我在照顧，當時累到病倒，是這隻貓守著我。」她把燈重新點起來：「燃燒自己，不等於要燒光自己。這句話，我是說給自己聽的。」" }
       }
     },
     lines: {
@@ -1969,7 +2039,7 @@ const RUN2 = {
         { past: "葵往事", text: "丈又說：「那年回來的人，都是葵大人一個人照顧的。她照顧到病倒，是那隻黑貓守著她。」" }
       ],
       M08: [{ past: "烈風往事", text: "到鄰谷的路上，一個老兵跟綾說：十年前那一夜，烈風衝在最前面，後隊走散了。從那以後，他再也不回頭。" }],
-      M14: [{ past: "丈往事", text: "對峙的最後一晚，丈對著火堆說了一句，像不是說給誰聽的：「我爹十年前開荒回來，就走了。」" }]
+      M14: [{ past: "丈往事", text: "對峙的最後一晚，丈對著火堆說了一句，像是說給誰聽：「我爹十年前開荒回來，就走了。」" }]
     }
   },
 
@@ -2129,12 +2199,12 @@ const LAYER3 = {
   "赤城": "綾想起城牆上不聽人說話的赤城。天天告訴別人該怎麼活的人，也是她自己。",
   "蓮": "綾想起跟魚說話的蓮。她翻牌，也是在跟牌說話，好不用說自己的話。",
   "羅蘭": "綾想起駛進霧裡的羅蘭。塔頂那頂王冠，就是她的霧：追一個名字，比回答一個人容易。",
-  "百合": "綾想起百合說「你走過這條路，已經不只一次了」。原來有些事，是她自己選擇忘記的。",
+  "百合": "綾想起百合說「你已經走這條路不只一次了」。原來有些事，是她自己選擇忘記的。",
   "白浪": "綾想起白浪的規矩：上船，得把一樣東西留在岸上。每一趟，她留在岸上的，都是「相信自己幫得上忙」。",
   "青鳶": "綾想起賣消息的青鳶。她解牌，何嘗不是在賣消息：給人一個答案，換來被需要。",
   "疾矢": "綾想起一直往前衝、不肯停下來的疾矢。不敢停下來想的人，也是她。",
   "蝶": "綾想起只說真話的蝶。她在騎樓下說的，多半是好聽的話。",
-  "衡主": "綾想起看著天平的衡主。先放下天平、先看人，原來她早就知道該怎麼做。",
+  "衡主": "綾想起看著天平的衡主。放下天平、先看人，原來她早就知道該怎麼做。",
   "穗兒": "綾想起一刀一刀刻花紋的穗兒。門框上的刻痕也是這樣，一次一道。",
   "巴農": "綾想起巴農教她的那個字：等。這趟旅程，本來就要走好幾次才走得到。",
   "桑娘": "綾想起收留她的桑娘，那雙沾著土的手。那雙手，跟外婆的很像。",
@@ -2214,13 +2284,13 @@ const PROLOGUE = {
   cardNames: { M00: "愚人", M01: "魔術師", M02: "女祭司" },
   people: [
     { name: "毛球", tag: "舔醒綾的白色小狗", card: "愚人（白狗）", intro: "一團白色的毛球，尾巴搖得像要飛起來。綾走到哪裡，牠就跟到哪裡；綾太靠近懸崖時，牠會咬住她的褲管。" },
-    { name: "老人", tag: "懸崖小屋裡煮湯的白髮老人", card: "魔術師", intro: "在懸崖上等了一千年的魔法師。手臂上有褪色的紋路，灶裡一小撮火就能把湯煮滾。負責讓看不見的東西變成看得見。" },
-    { name: "老婆婆", tag: "山路盡頭神廟裡的老婆婆", card: "女祭司", intro: "守著神廟和一卷地圖的老婆婆，也等了一千年。負責記住那些看不見的東西，說話總是只說一半。" }
+    { name: "老人", tag: "懸崖小屋裡煮湯的白髮老人", card: "魔術師", intro: "在懸崖上等了五百年的魔法師。手臂上有褪色的紋路，灶裡一小撮火就能把湯煮滾。負責讓看不見的東西變成看得見。" },
+    { name: "老婆婆", tag: "山路盡頭神廟裡的老婆婆", card: "女祭司", intro: "守著神廟和一卷地圖的老婆婆，也等了五百年。負責記住那些看不見的東西，說話總是只說一半。" }
   ],
   scenes: [
     {
       code: "M00",
-      text: ["先是有東西在舔她的臉。一團白色的毛球生物蹲在她胸口，尾巴搖得像要飛起來。",
+      text: ["先是有東西在舔她的臉。一團白色的毛球蹲在她胸口，尾巴搖得像要飛起來。",
         "她在懸崖邊的小屋醒來，窗外是雲海，屋外一架老水車吱呀、吱呀地轉。名字、家、昨天，什麼都想不起來；床尾的包袱打開來，空空的。奇怪的是，她一點也不怕，反而覺得肩上輕了。",
         "她走到懸崖最邊邊，雲在腳底下慢慢流。"],
       choice: [
@@ -2234,7 +2304,7 @@ const PROLOGUE = {
     {
       code: "M01",
       text: ["廚房裡，一個白髮老人在煮湯，灶裡的火只有一小撮，鍋子卻滾得很旺。桌上擺著四樣東西：短魔杖、水袋、匕首、古金幣。「這是你的，你帶來的。」老人把湯推給她，「先吃。肚子餓的人，什麼都想不起來。」",
-        "老人替她取了名字，叫「綾」：一種素素的、還沒繡上花樣的絲布。他緩緩地說：「我在這座懸崖上等了一千年，等一個能把它們喚醒的『覺醒者』。」",
+        "老人替她取了名字，叫「綾」：一種素素的、還沒繡上花樣的絲布。他緩緩地說：「我在這座懸崖上等了五百年，等一個能把它們喚醒的『覺醒者』。」",
         "洗碗聲裡，綾無意識地把四樣東西攤開、翻看、收起，熟練得讓她胃裡一陣不舒服。「我不知道這些東西有什麼關聯……」",
         "門框上有一排刀刻的短痕，舊的已經發黑，最新的一道還很白。綾沒有問，老人也沒有說。"],
       dejavu: "綾隱約覺得，這碗湯的味道，她喝過不只一次。"
@@ -2243,7 +2313,7 @@ const PROLOGUE = {
       code: "M02",
       text: ["第二天早上，毛球跳上床舔她的臉。綾看著牠愣了好一會兒：昨天替牠取的名字，怎麼也想不起來。窗外，水車吱呀一聲，又轉過了一圈。老人在灶邊頭也沒回：「毛球。你自己取的。」",
         "出了門，綾沿著山路往下走，走到路斷掉的地方，有一座小小的石頭神廟。門口立著兩根柱子，廟後連著一座高塔。",
-        "神廟中緩緩走出一位老婆婆，攤開一卷地圖：赤原、澄湖、風城、金穗谷，四塊土地繞著懸崖。「這是你要去的地方。去那裡生活，跟那裡的人一起笑、一起吵、一起受傷。時機到了，你會再回到這裡。走慢一點沒關係，只是別停太久。」",
+        "神廟中緩緩走出一位老婆婆，攤開一卷地圖：赤原、澄湖、風城、金穗谷，四塊土地繞著懸崖。「這是妳要去的地方。去那裡生活，跟那裡的人一起笑、一起吵、一起受傷。時機到了，妳會再回到這裡。走慢一點沒關係，只是別停太久。」",
         "「停下來的日子，這裡留不住。」"],
       hint: "臨走前，綾回頭問了一句。",
       choice: [
@@ -2257,10 +2327,10 @@ const PROLOGUE = {
   ],
   closing: "他們往紅色的那一邊走去。",
   wedge: [
-    "晚上十一點，夜市收得差不多了。騎樓下那張折疊桌還亮著一盞小燈，紫色桌巾的邊角磨出了毛，桌上壓著一張護貝過的價目表：「塔羅占卜　一問三百」。",
+    "晚上八點，市集收得差不多了。棚子裡那張占卜桌還亮著一盞小燈，紫色桌巾的邊角磨出了毛，桌上壓著一張護貝過的價目表：「塔羅占卜　一問三百」。",
     "最後一位客人是個哭花了妝的女孩，問前男友會不會回來。她洗牌、切牌、攤開三張，嘴巴比腦袋先動：「這張是聖杯五。妳現在只看得見打翻的杯子，可是妳身後還有兩個沒倒。」女孩點點頭，又哭了一陣，付了錢走了。",
     "她把三百塊折好，塞進鐵盒。鐵盒裡的錢不夠下個月的房租。盒底壓著一疊沒發完的傳單，是她剛出來擺攤時印的：「陪你把問題想清楚」。紙已經黃了。剛剛那句話說得真好聽，可是她自己，已經多久沒回頭看過身後那兩個杯子了？日子像一副洗了太多次的牌，邊角都軟了，翻開來永遠是同一張。",
-    "收攤的時候起了一陣怪風，一張牌從桌上被吹落，翻滾著飛進黑暗裡。她追過騎樓、追過紅綠燈，追上一段她不記得夜市附近有過的斜坡。那張牌停在坡頂，正面朝上：0 愚人。"
+    "收攤的時候起了一陣怪風，一張牌從桌上被吹落，翻滾著飛進黑暗裡。她追出攤位、追過公園的樹叢，追上一段她不記得之前有過的小徑。那張牌停在草地上，正面朝上：0 愚人。"
   ],
   wedgeEnd: "她蹲下去撿。後來的事，她就不記得了。"
 };
@@ -2348,12 +2418,13 @@ const INTRO = [
 
 function showHome() {
   run = null; queue = [];
+  Track.place("首頁"); Track.log("首頁");
   setChapter(null);
   updateHud();
   const s = stage();
   if (DEMO) s.appendChild(el("div", "chapter-kicker", "試玩版"));
   else if (BETA) s.appendChild(el("div", "chapter-kicker", "公開測試中"));
-  const hero = el("img", "home-hero"); hero.src = WEDGE_IMG; hero.alt = "夜市騎樓下的塔羅攤"; s.appendChild(hero);
+  const hero = el("img", "home-hero"); hero.src = WEDGE_IMG; hero.alt = "市集裡的塔羅攤"; s.appendChild(hero);
   s.appendChild(el("h1", "home-title", "我來異世界<br>可不想再成為塔羅師"));
   const unlocked = DEMO || hasCleared();
   const intro = el("div", "home-intro");
@@ -2672,6 +2743,12 @@ function showEnding() {
   saveProgress();
   const box = el("div", "ending " + cls);
   box.appendChild(el("p", "narr", text));
+  if (RELIC[C.tool]) {
+    const ri = el("img", "ending-relic" + (progress.awake ? " on" : ""));
+    ri.src = `img/relic/${RELIC[C.tool]}-${progress.awake ? "awake" : "rest"}.webp`;
+    ri.alt = `${C.tool}${progress.awake ? "（醒）" : "（沉睡）"}`;
+    box.appendChild(ri);
+  }
   box.appendChild(el("div", "ending-tag", wasAwake ? `${C.tool}：醒` : progress.awake ? `${C.tool}醒了` : `${C.tool}：半醒`));
   s.appendChild(box);
   s.appendChild(el("div", "btn-row")).appendChild(continueBtn("看這一輪的牌", showSummary));
@@ -2715,7 +2792,7 @@ function showCollection(back) {
 
 function portraitHtml(pp) {
   const f = PORTRAIT_FILE[pp.card];
-  return f ? `<div class="portrait has-img"><img src="img/v3/avatar_${f}.jpg" alt="${pp.name}" loading="lazy"></div>` : `<div class="portrait"><span>${pp.name}</span></div>`;
+  return f ? `<div class="portrait has-img"><img src="img/portrait/${f}.webp" alt="${pp.name}" loading="lazy"></div>` : `<div class="portrait"><span>${pp.name}</span></div>`;
 }
 
 // 一個章節的人物與事件；atlas = true 時多一行「還缺什麼」
@@ -2848,12 +2925,15 @@ function openZoom(inner) {
 }
 function zoomPerson(pp) {
   const f = PORTRAIT_FILE[pp.card];
-  const pic = f ? `<img class="zoom-portrait" src="img/v3/avatar_${f}.jpg" alt="${pp.name}">` : `<div class="zoom-portrait ph">${pp.name}</div>`;
+  // 圖鑑放大：全身立繪＋喜怒哀樂四張表情
+  const pic = f ? `<img class="zoom-sprite${FLIP.has(f) ? " flip" : ""}" src="${SPRITE_DIR}${f}.webp" alt="${pp.name}">` : `<div class="zoom-portrait ph">${pp.name}</div>`;
+  const moods = f ? `<div class="zoom-sec">喜怒哀樂</div><div class="zoom-moods">` + [["pleased", "喜"], ["angry", "怒"], ["sad", "哀"], ["laughing", "樂"]]
+    .map(([m, t]) => `<figure><img src="${EXPR_DIR}${f}-${m}.webp" alt="${pp.name}・${t}" loading="lazy"${FLIP.has(f) ? ' class="flip"' : ""}><figcaption>${t}</figcaption></figure>`).join("") + `</div>` : "";
   const cm = PERSON_CARD_MEANING[pp.card];
   openZoom(`${pic}<div class="zoom-body"><h3>${pp.name}</h3><div class="zoom-sub">${pp.card}</div>`
     + (pp.tag ? `<p class="zoom-tag">${pp.tag}</p>` : "")
     + `<p>${pp.intro}</p>`
-    + (cm ? `<div class="zoom-sec">這張牌</div><p>${cm}</p>` : "") + `</div>`);
+    + (cm ? `<div class="zoom-sec">這張牌</div><p>${cm}</p>` : "") + moods + `</div>`);
 }
 function zoomCard(ch, code, up, solved) {
   const id = code + (up ? "U" : "R");
@@ -2942,7 +3022,7 @@ function showFinaleTitle() {
   const st = toolStatus();
   const box = el("div", "panel");
   box.innerHTML = `<p>四樣工具目前的狀態：</p><p>` +
-    st.map(t => `<span class="toolchip ${t.awake ? "on" : ""}">${t.land}・${t.tool}${t.awake ? "：醒" : "：沉睡"}</span>`).join(" ") + `</p>
+    st.map(t => `<span class="toolchip ${t.awake ? "on" : ""}">${RELIC[t.tool] ? `<img src="img/relic/${RELIC[t.tool]}-${t.awake ? "awake" : "rest"}.webp" alt="">` : ""}${t.land}・${t.tool}${t.awake ? "：醒" : "：沉睡"}</span>`).join(" ") + `</p>
     <p>四樣都醒，才會走到真結局；沒全醒，就會在命運之輪輪迴。</p>`;
   s.appendChild(box);
   const row = el("div", "btn-row");
@@ -3057,7 +3137,7 @@ function showWedgeScroll() {
   document.body.classList.add("wedge-mode");
   const box = el("div", "ws");
   const top = el("div", "ws-top");
-  const img = el("img"); img.src = WEDGE_IMG; img.alt = "夜市騎樓下的塔羅攤";
+  const img = el("img"); img.src = WEDGE_IMG; img.alt = "市集裡的塔羅攤";
   top.appendChild(img);
   top.appendChild(el("div", "ws-fade"));
   top.appendChild(el("div", "ws-label", "楔子"));
@@ -3241,7 +3321,7 @@ const COVER_POS = { fengcheng: "18%", chiyuan: "42%", chenghu: "50%", jinsui: "3
 const COVER_FILE = { chiyuan: "chiyuan", chenghu: "chenghu", fengcheng: "fengcheng", jinsui: "jinsui", prologue: "cliff", finale: "cliff" };
 const COVER_IDS = ["chiyuan", "chenghu", "fengcheng", "jinsui"];
 const coverSrc = (ch) => ch && COVER_FILE[ch.id] ? `img/v3/cover_${COVER_FILE[ch.id]}.jpg` : null;
-const WEDGE_IMG = "img/v3/cover_nightmarket.jpg";
+const WEDGE_IMG = "img/bg/market.webp";
 // 地區封面：章節標在圖上方，地名與副標疊在圖裡
 function landHero(s, ch) {
   s.appendChild(el("div", "chapter-kicker", ch.kicker));
@@ -3921,7 +4001,7 @@ async function drawCourtCard(rec) {
   const accent = EL_COLOR[{ W: "fire", C: "water", S: "air", P: "earth" }[code[0]]];
   const trap = trapLines(rec.tilt);
   await cardFonts("我來異世界可不想再成為塔羅師第趟旅程真結局輪迴這一，你抽到的人物牌是和最合拍：「」・—你也來走一趟看看誰最常掉進給下自己剛好地方幾乎都在" + P.name + P.land + P.quote + P.tags.join("") + COURT[P.match].name + courtName(P.match) + P.why + cn + rec.date + rec.n + (trap ? trap.mode + trap.tip : "") + SHARE_URL);
-  const [face, lib] = await Promise.all([loadImg(`img/v3/avatar_${PORTRAIT_FILE[cn]}.jpg`), qrLib()]);
+  const [face, lib] = await Promise.all([loadImg(`img/portrait/${PORTRAIT_FILE[cn]}.webp`), qrLib()]);
   const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
   const g = cv.getContext("2d");
   cardFrame(g, W, H, accent, rec, F);
@@ -4022,14 +4102,16 @@ function showFeedback(back, rec) {
   const s = stage();
   s.appendChild(el("div", "chapter-kicker", "回饋與問題"));
   s.appendChild(el("p", "lead", BETA ? "遊戲還在公開測試。心得、建議、看不懂的地方、遇到的錯誤，都可以告訴作者。" : "心得、建議、遇到的錯誤，都可以告訴作者。"));
-  const url = FEEDBACK_PAGE;
+  const url = FEEDBACK_PAGE + (FEEDBACK_ID_ENTRY ? `?usp=pp_url&${FEEDBACK_ID_ENTRY}=${encodeURIComponent(Track.id)}` : "");
+  Track.place("回饋頁");
   const a = el("a", "btn primary", "打開回饋表單");
   a.href = url; a.target = "_blank"; a.rel = "noopener";
   const row = el("div", "btn-row");
   row.appendChild(a);
   row.appendChild(btnGhost("返回", back || showHome));
   s.appendChild(row);
-  s.appendChild(el("p", "hint", "表單會在新分頁打開。"));
+  s.appendChild(el("p", "hint", "表單會在新分頁打開。" + (FEEDBACK_ID_ENTRY ? "你的玩家編號會自動填進表單，作者就能對照你玩到哪裡、在哪裡卡住。" : "")));
+  if (TRACK_URL) s.appendChild(el("p", "hint", "你的玩家編號：" + Track.id));
 }
 
 // ---------- 隱私說明 ----------
@@ -4042,11 +4124,13 @@ function showPrivacy(back) {
     <p><b>不用註冊。</b>這個遊戲不會要你提供姓名、電話或 Email。</p>
     <p><b>進度只存在你的瀏覽器。</b>各章進度、圖鑑、輪數、回憶牆和紀念卡，都存在你這台裝置的瀏覽器裡（localStorage），不會上傳。換裝置、用無痕視窗，或清除瀏覽器資料，這些紀錄就會消失。</p>
     <p><b>你寫下的感悟只屬於你。</b>在審判牌自己寫的那句話，只存在你的瀏覽器裡，也只會出現在你自己的紀念卡上；要不要分享，由你決定。</p>
-    <p><b>遊戲本身不傳送資料。</b>只有在你打開「回饋表單」並按下「送出」時，你填的內容才會傳給作者；表單收集哪些內容，表單頁面上有說明。請不要在留言裡寫個人資料。</p>
+    ${TRACK_URL ? `<p><b>遊戲會匿名記錄你怎麼玩。</b>第一次打開時，瀏覽器會給你一個隨機的玩家編號。遊戲會把這個編號、你按了哪些按鈕和選項、看到哪一頁、在哪一頁離開，傳給作者，用來改進遊戲。紀錄裡沒有你的名字或聯絡方式。</p>
+    <p><b>回饋表單會帶著玩家編號。</b>你打開回饋表單時，玩家編號會自動填進表單，作者就能把你的回饋和遊玩紀錄對起來；不想對起來，送出前把編號刪掉就好。表單收集哪些內容，表單頁面上有說明。請不要在留言裡寫個人資料。</p>` : `<p><b>遊戲本身不傳送資料。</b>只有在你打開「回饋表單」並按下「送出」時，你填的內容才會傳給作者；表單收集哪些內容，表單頁面上有說明。請不要在留言裡寫個人資料。</p>`}
     <p><b>字型由 Google 提供。</b>頁面字型來自 Google Fonts，載入時你的瀏覽器會連到 Google 的伺服器，Google 因此會看到你的 IP 位址。</p>
-    <p><b>沒有廣告，也沒有追蹤或分析工具。</b></p>
+    ${TRACK_URL ? `<p><b>沒有廣告，也不使用第三方分析工具。</b>遊玩紀錄存在作者自己的 Google 試算表裡。不想被記錄，可以按下面的「不要傳送我的遊玩紀錄」。</p>
+    <p class="hint">你的玩家編號：${Track.id}${Track.off ? "（目前不傳送紀錄）" : ""}</p>` : `<p><b>沒有廣告，也沒有追蹤或分析工具。</b></p>`}
     <p><b>放遊戲的網站有自己的紀錄。</b>遊戲放在哪個網站上，那個網站本身可能留有連線紀錄，以該網站的隱私政策為準。</p>
-    <p class="hint">最後更新：2026 年 11 月 17 日</p>`;
+    <p class="hint">最後更新：2026 年 11 月 30 日</p>`;
   s.appendChild(p);
   const row = el("div", "btn-row");
   row.appendChild(continueBtn("返回", back || showHome));
@@ -4061,6 +4145,9 @@ function showPrivacy(back) {
     showHome();
   };
   row.appendChild(clr);
+  const tr = TRACK_URL && el("button", "btn ghost", Track.off ? "恢復傳送遊玩紀錄" : "不要傳送我的遊玩紀錄");
+  tr.onclick = () => { Track.setOff(!Track.off); toast(Track.off ? "之後不會再傳送遊玩紀錄" : "已恢復傳送遊玩紀錄"); showPrivacy(back); };
+  if (tr) row.appendChild(tr);
   s.appendChild(row);
 }
 
@@ -4226,7 +4313,41 @@ const CAST = {
   "finale:wheel": ["老人"], "finale:M03": ["老婆婆"], "finale:M19": ["毛球"],
   "finale:M20": ["老婆婆"], "finale:M21": ["老婆婆", "老人"]
 };
-// 背景：同一張地區封面，依段落換色調
+// 背景（2026-11-29 新美術）：每一頁用哪張背景。沒列到的頁用該章預設 LAND_BG。
+// 圖在 img/bg/（空景）與 img/story/（劇情圖）；換圖只要覆蓋同名檔。
+const LAND_BG = { chiyuan: "bg/red", chenghu: "bg/lake", fengcheng: "bg/wind", jinsui: "bg/grain", prologue: "bg/cliff", finale: "bg/cliff" };
+const BG = {
+  // 赤原
+  W02U: "bg/wall", W02R: "bg/wall", W03U: "bg/wall", W03R: "bg/wall", W04U: "bg/oven", W04R: "bg/oven",
+  W05U: "bg/yard", W05R: "bg/yard", W06U: "bg/well", W06R: "bg/well", W07U: "bg/well", W07R: "bg/well",
+  W08U: "story/convoy", W08R: "story/convoy", W09U: "bg/well", W09R: "bg/well",
+  "chiyuan:M08": "bg/well", "chiyuan:M14": "bg/well",
+  // 澄湖
+  C02U: "bg/fish", C02R: "bg/fish", C04R: "bg/fish", C06U: "story/soup-place", C06R: "story/soup-place",
+  C07U: "story/lake-fog", C07R: "story/lake-fog", C09U: "story/lake-fog", C09R: "story/lake-fog",
+  C10U: "bg/island", C10R: "bg/island", "chenghu:M07": "story/lake-path", "chenghu:M18": "story/lake-fog",
+  // 風城
+  S02U: "bg/debate", S02R: "bg/debate", S05U: "bg/debate", S07U: "bg/scribe", S07R: "bg/debate",
+  S03U: "bg/cell", S03R: "bg/cell", S08U: "bg/cell", S08R: "bg/cell", S09U: "bg/cell", S09R: "bg/cell",
+  S04U: "bg/scribe", S04R: "bg/scribe", S06U: "story/ferry", S06R: "story/ferry",
+  "fengcheng:M11": "story/trial",
+  // 金穗谷
+  P03U: "story/arch", P03R: "story/arch", P08U: "story/practice", P08R: "story/practice",
+  P04U: "bg/snow", P04R: "bg/snow", P05U: "bg/snow", P05R: "bg/snow", P06U: "bg/snow", P06R: "bg/snow",
+  "jinsui:M05": "bg/shop", "jinsui:M15": "story/granary", "jinsui:M09": "bg/snow",
+  // 序章、終章
+  "prologue:M00": "bg/cliff", "prologue:M01": "bg/hut", "prologue:M02": "bg/shrine",
+  "finale:wheel": "story/table", "finale:loop": "story/door-new", "finale:M16": "story/tower-top",
+  "finale:M12": "story/tower-fall", "finale:M03": "bg/hut", "finale:M19": "story/reunion",
+  "finale:M20": "story/river", "finale:M21": "bg/shrine"
+};
+const bgSrc = (key) => { const f = BG[key] || (C && LAND_BG[C.id]); return f ? `img/${f}.webp` : coverSrc(C); };
+// 終章面板的四樣工具小圖（img/relic/）
+const RELIC = { "短魔杖": "wand", "水袋": "waterskin", "匕首": "dagger", "古金幣": "coin" };
+// 立繪顯示高度（美術給的 displayHeight ÷ 700；沒列＝1）
+const NPC_BUST = new Set(["npc_auntie","npc_elder","npc_grainwoman","npc_guniang","npc_jailer","npc_sheepwoman"]); // 有半身裁圖的配角（img/expr-npc/）
+const SPRITE_K = {"W11_zhang": 0.889, "W13_kui": 0.919, "C12_luolan": 0.95, "S11_qingyuan": 0.813, "S13_die": 0.87, "S14_hengzhu": 0.85, "M01_laoren": 0.95, "M02_popo": 0.857, "npc_grainwoman": 0.774, "npc_maoqiu": 0.6};
+// 背景：依段落換色調
 const MOOD = {
   "出征路上": "dusk", "對峙之後": "dusk", "等待": "dusk", "霧中": "fog", "牢裡": "cell",
   "入冬": "snow", "雪停之後": "snow",
@@ -4237,14 +4358,34 @@ const MOOD = {
 let curStage = null;
 const wait = (ms) => new Promise(r => setTimeout(r, matchMedia("(prefers-reduced-motion: reduce)").matches ? 20 : ms));
 
+// 每一頁人物的情緒（pleased 喜、angry 怒、sad 哀、laughing 樂）。沒列的人用 pleased。
+const EXPR = {
+  W02R: { "赤城": "angry" }, W03R: { "赤城": "angry" }, W04U: { "葵": "laughing" },
+  W05U: { "丈": "laughing" }, W05R: { "烈風": "sad" }, W06R: { "烈風": "angry" },
+  W08R: { "丈": "angry", "烈風": "angry" }, W09R: { "丈": "sad" },
+  "chiyuan:M04": { "赤城": "angry" }, "chiyuan:M08": { "赤城": "angry" },
+  C01R: { "蓮": "sad" }, C02R: { "羅蘭": "sad" }, C03U: { "蓮": "laughing" }, C03R: { "蓮": "sad" },
+  C06R: { "蓮": "sad" }, C10R: { "羅蘭": "sad" }, "chenghu:M07": { "羅蘭": "sad" },
+  S01R: { "青鳶": "laughing" }, S02R: { "青鳶": "angry" }, S05U: { "疾矢": "angry" }, S05R: { "疾矢": "angry" },
+  S07U: { "青鳶": "sad" }, S07R: { "青鳶": "laughing" }, S08R: { "青鳶": "sad" }, S04R: { "蝶": "pleased" },
+  S06U: { "青鳶": "sad" }, S06R: { "青鳶": "sad" }, S10U: { "疾矢": "sad" }, S10R: { "疾矢": "angry" },
+  "fengcheng:M06": { "疾矢": "angry", "青鳶": "sad" }, "fengcheng:M11": { "蝶": "sad" },
+  P01U: { "桑娘": "laughing" }, P01R: { "桑娘": "laughing" }, P02R: { "桑娘": "angry", "巴農": "angry" }, P03U: { "穗兒": "sad" }, P09U: { "豐谷": "sad" },
+  P10U: { "豐谷": "laughing", "穗兒": "laughing" }, P10R: { "豐谷": "sad", "穗兒": "sad" },
+  "jinsui:M15": { "豐谷": "sad" }, "finale:M21": { "老婆婆": "pleased", "老人": "pleased" }
+};
+const EXPR_DIR = "img/expr/";
+// 原圖面向或動作朝右（畫面外）的人，左右翻轉
+const FLIP = new Set(["W11_zhang", "P11_suier", "npc_sheepwoman", "npc_elder"]);
 function sceneStage(s, opt) {
   const { code, up, label, castKey, major, mood } = opt;
+  Track.place(castKey || label || code); Track.log("畫面", label);
   s.appendChild(el("div", "step-label" + (major ? " major-label" : ""), label));
   const names = (CAST[castKey] || []).filter(n => personInfo(n));
   const st = el("div", "vn-stage" + (names.length ? "" : " solo") + (names.length > 1 ? " duo" : ""));
   st.dataset.mood = mood || "";
   const bg = el("div", "vn-bg");
-  const src = coverSrc(C);
+  const src = bgSrc(castKey);
   if (src) bg.style.backgroundImage = `url(${src})`;
   st.appendChild(bg);
   const card = cardFace(code, up);
@@ -4253,13 +4394,21 @@ function sceneStage(s, opt) {
   card.setAttribute("aria-label", "放大這張牌");
   st.appendChild(card);
   const figs = {};
-  names.slice(0, 2).forEach((n, i) => {
+  // 第一次出場用全身立繪；之後都用半身表情圖。這頁有指定情緒（不是 pleased）時，第一次出場也用表情圖。
+  // 配角（有半身裁圖的）跟著同台的人：同台的人是全身才用全身，其餘用半身，免得高矮不一。
+  const plan = names.slice(0, 2).map(n => {
     const info = personInfo(n);
-    const fig = el("div", "vn-fig pos" + i + (info.wide ? " wide" : ""));
-    fig.innerHTML = `<img class="sp" src="${SPRITE_DIR}${info.file}.webp" alt="${info.name}" draggable="false">`;
-    const plate = el("div", "vn-plate", `<b>${info.name}</b>${info.code ? info.card : info.tag}`);
-    fig.appendChild(plate);
     const pending = !!(info.ch && info.ch === C && C.people.some(p => p.name === n) && !progress.met[n]);
+    const mood = (EXPR[castKey] || {})[n] || "pleased";
+    const main = /^[WCSPM]\d\d_/.test(info.file);
+    return { n, info, pending, mood, main, bust: main && (!pending || mood !== "pleased") };
+  });
+  plan.forEach(p => { if (!p.main && NPC_BUST.has(p.info.file)) p.bust = !plan.some(q => q !== p && !q.bust && q.main); });
+  plan.forEach(({ n, info, pending, mood, main, bust }, i) => {
+    const fig = el("div", "vn-fig pos" + i + (info.wide ? " wide" : "") + (bust ? " bust" : "") + (FLIP.has(info.file) ? " flip" : ""));
+    if (!bust && SPRITE_K[info.file]) fig.style.setProperty("--k", SPRITE_K[info.file]);
+    const pic = bust ? (main ? `${EXPR_DIR}${info.file}-${mood}.webp` : `img/expr-npc/${info.file}.webp`) : `${SPRITE_DIR}${info.file}.webp`;
+    fig.innerHTML = `<img class="sp" src="${pic}" alt="${info.name}" draggable="false">`;
     if (pending) fig.classList.add("pending");
     st.appendChild(fig);
     figs[n] = { fig, info, pending };
