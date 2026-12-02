@@ -70,6 +70,7 @@ a.btn{text-decoration:none;display:inline-block}
 .say.has-bust{align-items:flex-end;gap:6px;margin:4px 0 16px}
 .say.has-bust>div:last-child{flex:1;padding:8px 14px 10px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.04);margin-bottom:6px}
 .say .bust{flex:none;width:120px;height:160px;overflow:hidden;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5));
+.say .bust.ling img{transform:none;object-position:50% 0}
   -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent);mask-image:linear-gradient(180deg,#000 78%,transparent)}
 .say .bust img{width:100%;height:auto;min-height:100%;object-fit:cover;object-position:50% 0;display:block;transform:scale(1.35);transform-origin:50% 0}
 @media (max-width:520px){.say .bust{width:92px;height:124px}}
@@ -192,7 +193,8 @@ body.test .btn.testonly{display:inline-block}
 .portal-head h1{font-family:var(--hand);font-weight:400;font-size:clamp(34px,7vw,52px);letter-spacing:.12em;margin:0;color:#fff8ec}
 .portal-head p{color:var(--ink2);margin:2px 0 0;font-size:16px;letter-spacing:.3em}
 body[data-theme="portal"]{--bg:#070b1c;--bg2:#0f1630;--ink:#f1e6d6;--ink2:#c9d6ee;--muted:#8f9bb6;--ember:#b8913f;--ember2:#e3c172;--gold:#e8c27a;--line:rgba(232,194,122,.45);
-  background:#070b1c url(img/portal_sky.jpg) center bottom/cover no-repeat fixed}
+  background:#070b1c url(img/portal_sky_d.webp) center bottom/cover no-repeat fixed}
+@media (max-aspect-ratio:3/4){body[data-theme="portal"]{background-image:url(img/portal_sky_m.webp)}}
 body[data-theme="portal"] header{background:rgba(7,11,28,.85)}
 .portal-head h1{text-shadow:0 2px 24px rgba(80,140,255,.45)}
 .doors{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
@@ -369,7 +371,7 @@ const FORTUNE_URL = "https://edchriswu.github.io/tarot-journey/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
 // 版本號：每次修正把小數點後的數字加一
-const VERSION = "v1.2";
+const VERSION = "v1.3";
 // ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
 // 回饋表單（和異塔共用同一份；玩家編號自動帶入）
@@ -443,7 +445,12 @@ const LAND = {
 const AVATAR = { 丈:"W11_zhang", 烈風:"W12_liefeng", 葵:"W13_kui", 赤城:"W14_chicheng",
   蓮:"C11_lian", 羅蘭:"C12_luolan", 百合:"C13_baihe", 白浪:"C14_bailang",
   青鳶:"S11_qingyuan", 疾矢:"S12_jishi", 蝶:"S13_die", 衡主:"S14_hengzhu",
-  穗兒:"P11_suier", 巴農:"P12_banong", 桑娘:"P13_sangniang", 豐谷:"P14_fenggu" };
+  穗兒:"P11_suier", 巴農:"P12_banong", 桑娘:"P13_sangniang", 豐谷:"P14_fenggu",
+  // 找塔自己的配角（2026-12-02 新美術）；汐等青青確認後再加
+  大嬸:"zt_chiyuan_auntie", 鐵匠:"zt_blacksmith", 小芷:"zt_xiaozhi", 旅人:"zt_traveler", 商人:"zt_merchant",
+  守衛:"zt_guard", 雲雀:"zt_yunque", 隼:"zt_sun", 鶴伯:"zt_hebo" };
+// 心動對象、伴侶：長相是玩家想像的，只放背影剪影（依這次對象的性別）
+const LOVE_AV = () => LOVE && LOVE.pron === "她" ? "zt_silhouette_f" : "zt_silhouette_m";
 // ================================================================
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -587,7 +594,7 @@ function showFortuneHome(){
 // ================================================================
 function landHero(s, d){
   const L = LAND[d.key];
-  const box = el("div", "cover-hero", `<img src="img/v3/cover_${L.cover}.jpg" alt="${esc(d.land)}"><div class="cover-ov"><h1 class="cover-title">${esc(d.land)}</h1><p class="cover-lead">${esc(L.lead)}</p></div>`);
+  const box = el("div", "cover-hero", `<img src="img/v4/cover_${L.cover}.webp" alt="${esc(d.land)}"><div class="cover-ov"><h1 class="cover-title">${esc(d.land)}</h1><p class="cover-lead">${esc(L.lead)}</p></div>`);
   s.appendChild(box);
 }
 const WARM = {q:"來到異世界的第一個晚上，你最想做什麼？", opts:["找個地方好好睡一覺","到處走走看看","找人聊聊天","坐著看星星發呆"]};
@@ -642,7 +649,7 @@ $("#jump").onchange = e => { if(!S) return; const v = e.target.value; if(v==="en
 
 function segName(t){ return t.replace(/^[0-9a-z]+｜/i, ""); }
 function lineHTML(who, how, text){
-  const f = AVATAR[who];
+  const f = AVATAR[who] || (who === "【心動對象】" || who === "你的伴侶" ? LOVE_AV() : null);
   const av = f ? `<div class="bust"><img src="img/sprite/${f}.webp" alt="${esc(who)}"></div>` : `<div class="av">${esc(fill(who)).slice(0,1)}</div>`;
   return `<div class="say${f?" has-bust":""}">${av}<div><div class="who">${esc(fill(who))}${how?`<span class="how">${esc(fill(how))}</span>`:""}</div><p>${esc(fill(text))}</p></div></div>`;
 }
@@ -1199,7 +1206,7 @@ function showHut(cards){
   const pair = S.state==="有伴侶" && S.land.key==="chenghu";
   const s = stage();
   s.appendChild(el("div", "chapter-kicker", "旅程的終點"));
-  s.appendChild(el("div", "cover-hero", `<img src="img/v3/cover_cliff.jpg" alt="懸崖上的小木屋"><div class="cover-ov"><h1 class="cover-title">小木屋</h1><p class="cover-lead">懸崖上，燈還亮著</p></div>`));
+  s.appendChild(el("div", "cover-hero", `<img src="img/v4/hut_reading.webp" alt="綾坐在小木屋的圓桌後"><div class="cover-ov"><h1 class="cover-title">小木屋</h1><p class="cover-lead">懸崖上，燈還亮著</p></div>`));
   const scene = `${pair?"你們":"你"}照著${QUEEN[S.land.key]}說的，往那座山走。懸崖邊的木屋亮著燈，門沒關。一個女人坐在桌子後面，手邊放著一副牌。她抬頭看了${pair?"你們":"你"}一眼：「坐吧。我是綾。」${pair?"你的伴侶在你旁邊坐下。綾把牌推到你面前：「問題是你帶來的，牌你來抽。」你抽了三張。":"她洗了牌，攤開，讓你抽了三張。"}`;
   s.appendChild(el("p", "narr", esc(scene)));
   const hintEl = el("p", "hint center", "點牌背，一張一張翻開。"); s.appendChild(hintEl);
@@ -1221,7 +1228,7 @@ function showHut(cards){
   s.appendChild(reading);
   function showReading(){
     hintEl.remove();
-    reading.innerHTML = `<div class="ending-box"><div class="say"><div class="av">綾</div><div><div class="who">綾</div>${r.lines.map(l=>`<p>${esc(l)}</p>`).join("")}</div></div><div class="dbg">${esc(r.dbg)}</div></div>`;
+    reading.innerHTML = `<div class="ending-box"><div class="say has-bust"><div class="bust ling"><img src="img/ling/ling_bust_${r.lines.length > 3 ? "focus" : "smile"}.webp" alt="綾"></div><div><div class="who">綾</div>${r.lines.map(l=>`<p>${esc(l)}</p>`).join("")}</div></div><div class="dbg">${esc(r.dbg)}</div></div>`;
     S.trace.push("\n## 懸崖上的小木屋", scene);
     if(PROFILE.question) S.trace.push("帶來的問題："+PROFILE.question);
     S.trace.push("抽到："+cards.map(([c,rv],i)=>pos[i]+" "+dn(c)+(rv?"（逆）":"（正）")).join("／"));
@@ -1314,15 +1321,23 @@ async function drawReadingCard(d){
   const g = cv.getContext("2d");
   const txt = "來異世界找塔羅師懸崖上的小木屋你帶來的問題綾為抽三張牌正逆位說也帶個讓幫「」：・" + d.topic + d.state + d.date + d.say + d.cards.map(c => c.pos + c.name + c.word).join("") + FORTUNE_URL;
   try{ if(document.fonts){ await document.fonts.load(`40px "Iansui"`, txt); await document.fonts.load(`bold 40px "Noto Serif TC"`, txt); await document.fonts.ready; } }catch(e){}
-  const [cover, lib, ...imgs] = await Promise.all([loadImg("img/v3/cover_cliff.jpg"), qrLib(), ...d.cards.map(c => loadImg(c.img))]);
+  const ICON = { chiyuan: "work", chenghu: "love", jinsuigu: "money", fengcheng: "people" };
+  const [cover, lib, bgArt, frame, icon, ...imgs] = await Promise.all([loadImg("img/v4/cover_cliff.webp"), qrLib(),
+    loadImg("img/keep/keep_bg.webp"), loadImg("img/keep/keep_frame.webp"), loadImg(`img/keep/icon_${ICON[d.land] || "love"}.webp`), ...d.cards.map(c => loadImg(c.img))]);
   // 底色＋紙紋
   g.fillStyle = KS.bg; g.fillRect(0, 0, W, H);
   const rg = g.createRadialGradient(W / 2, 640, 60, W / 2, 640, 900); rg.addColorStop(0, "#9b86c940"); rg.addColorStop(1, "#9b86c900");
   g.fillStyle = rg; g.fillRect(0, 0, W, H);
   let sd = 11; const rnd = () => (sd = (sd * 9301 + 49297) % 233280) / 233280;
   for(let i = 0; i < 2600; i++){ g.fillStyle = rnd() < .5 ? "rgba(255,235,200,.035)" : "rgba(0,0,0,.08)"; g.fillRect(rnd() * W, rnd() * H, 2, 2); }
-  // 上方：懸崖小木屋，淡進底色
-  if(cover){
+  // 上方：懸崖小木屋（2026-12-02 改用專屬底圖；載不到才退回封面淡入）
+  if(bgArt){
+    g.drawImage(bgArt, 0, 0, W, H);
+    const band = g.createLinearGradient(0, 330, 0, 660); band.addColorStop(0, "rgba(28,20,16,0)"); band.addColorStop(.35, "rgba(28,20,16,.72)"); band.addColorStop(.7, "rgba(28,20,16,.5)"); band.addColorStop(1, "rgba(28,20,16,0)");
+    g.fillStyle = band; g.fillRect(0, 330, W, 330);
+    const tb = g.createLinearGradient(0, 60, 0, 200); tb.addColorStop(0, "rgba(28,20,16,.55)"); tb.addColorStop(1, "rgba(28,20,16,0)");
+    g.fillStyle = tb; g.fillRect(0, 60, W, 140);
+  } else if(cover){
     const h = 560;
     g.save(); g.globalAlpha = .55; g.drawImage(cover, 0, 120, W, cover.height * W / cover.width); g.restore();
     const fade = g.createLinearGradient(0, 120, 0, 120 + h);
@@ -1335,7 +1350,10 @@ async function drawReadingCard(d){
   g.textAlign = "center";
   g.fillStyle = KS.gold; g.font = `34px ${KF}`; g.fillText("來異世界找塔羅師", W / 2, 112);
   g.fillStyle = KS.muted; g.font = `28px ${KF}`; g.fillText(`懸崖上的小木屋・${d.date}`, W / 2, 160);
-  g.fillStyle = KS.gold; g.font = `34px ${KF}`; g.fillText(`你帶來的問題：${d.topic}・${d.state}`, W / 2, 420);
+  g.fillStyle = KS.gold; g.font = `34px ${KF}`;
+  const tt = `你帶來的問題：${d.topic}・${d.state}`, tw = g.measureText(tt).width;
+  if(icon){ const iz = 64; g.drawImage(icon, W / 2 - tw / 2 - iz - 14, 420 - iz + 14, iz, iz); g.fillText(tt, W / 2 + (iz + 14) / 2, 420); }
+  else g.fillText(tt, W / 2, 420);
   g.fillStyle = KS.ink; g.font = `bold 64px ${KF}`; g.fillText("綾為你抽的三張牌", W / 2, 510);
   const cw = 280, ch = 470, gap = 40, x0 = (W - (cw * 3 + gap * 2)) / 2, cy = 620;
   d.cards.forEach((c, i) => {
@@ -1347,23 +1365,32 @@ async function drawReadingCard(d){
     g.fillStyle = KS.ink2; g.font = `30px ${KF}`;
     wrapZh(g, c.word, cw).slice(0, 2).forEach((l, k) => g.fillText(l, x + cw / 2, cy + ch + 152 + k * 42));
   });
-  let y = 1440;
+  let y = frame ? 1400 : 1440;
   g.strokeStyle = KS.line; g.lineWidth = 1.5; g.beginPath(); g.moveTo(90, y - 60); g.lineTo(W - 90, y - 60); g.stroke();
   g.fillStyle = KS.muted; g.font = `30px ${KF}`; g.textAlign = "center"; g.fillText("綾說", W / 2, y);
   y += 70; g.fillStyle = KS.ink; g.font = `44px ${KF}`;
   const say = wrapZh(g, d.say, W - 220).slice(0, 3);
   say.forEach((l, i) => { g.fillText((i === 0 ? "「" : "") + l + (i === say.length - 1 ? "」" : ""), W / 2, y); y += 62; });
-  // 頁尾
-  const fy = H - 210;
-  g.strokeStyle = KS.line; g.beginPath(); g.moveTo(90, fy); g.lineTo(W - 90, fy); g.stroke();
-  g.textAlign = "left"; g.fillStyle = KS.ink; g.font = `40px ${KF}`; g.fillText("你也帶一個問題來，讓綾幫你抽", 90, fy + 92);
-  g.fillStyle = KS.muted; g.font = `26px ${KF}`; g.fillText(FORTUNE_URL.replace(/^https?:\/\//, ""), 90, fy + 140);
+  // 頁尾（有花框時：內容收在兩個下角花紋之間，x 300–780）
+  const fy = frame ? H - 280 : H - 210;
+  const fx = frame ? 300 : 90;
+  g.strokeStyle = KS.line; g.beginPath(); g.moveTo(frame ? 300 : 90, fy); g.lineTo(W - (frame ? 300 : 90), fy); g.stroke();
+  const qs = frame ? 120 : 140, qx = frame ? W - 300 - qs : W - 90 - qs, qy = fy + (frame ? 18 : 32);
+  g.textAlign = "left"; g.fillStyle = KS.ink;
+  if(frame){
+    g.font = `36px ${KF}`; g.fillText("你也帶一個問題來，", fx, fy + 62); g.fillText("讓綾幫你抽", fx, fy + 110);
+    g.textAlign = "center"; g.fillStyle = KS.muted; g.font = `22px ${KF}`; g.fillText(FORTUNE_URL.replace(/^https?:\/\//, ""), W / 2, fy + 166);
+  } else {
+    g.font = `40px ${KF}`; g.fillText("你也帶一個問題來，讓綾幫你抽", fx, fy + 92);
+    g.fillStyle = KS.muted; g.font = `26px ${KF}`; g.fillText(FORTUNE_URL.replace(/^https?:\/\//, ""), fx, fy + 140);
+  }
   if(lib){ try{
     const q = lib(0, "M"); q.addData(FORTUNE_URL); q.make();
-    const n = q.getModuleCount(), size = 140, x = W - 90 - size, qy = fy + 32, cell = size / (n + 4);
+    const n = q.getModuleCount(), size = qs, x = qx, cell = size / (n + 4);
     g.fillStyle = KS.paper; rrect(g, x, qy, size, size, 12); g.fill(); g.fillStyle = KS.paperInk;
     for(let r = 0; r < n; r++) for(let c = 0; c < n; c++) if(q.isDark(r, c)) g.fillRect(x + (c + 2) * cell, qy + (r + 2) * cell, Math.ceil(cell), Math.ceil(cell));
   }catch(e){} }
+  if(frame) g.drawImage(frame, 0, 0, W, H);
   return cv;
 }
 let _dl;
@@ -1384,7 +1411,7 @@ async function showKeepCard(cards, r, box, btn){
   const now = new Date(), date = `${now.getFullYear()}.${String(now.getMonth() + 1).padStart(2, "0")}.${String(now.getDate()).padStart(2, "0")}`;
   const pos = ["現況", "盲點", "建議"];
   const lines = r.lines.filter(l => l && l.length < 80);
-  const d = { date, topic: S.land.topic, state: S.state,
+  const d = { date, topic: S.land.topic, state: S.state, land: S.land.key,
     say: (lines[lines.length - 1] || r.lines[r.lines.length - 1] || "").replace(/^「|」$/g, ""),
     cards: cards.map(([c, rv], i) => ({ pos: pos[i], name: dn(c), rev: !!rv, img: `img/cards/${MEANINGS[c].id}.jpg`, word: r.facets[i].name })) };
   try{
