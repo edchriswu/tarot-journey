@@ -223,7 +223,12 @@ body[data-theme="portal"] header{background:rgba(7,11,28,.85)}
 @media (max-width:420px){.door{gap:14px;padding:18px}.door .d-art{width:88px;height:148px}.door .d-fan{transform:scale(.85);transform-origin:0 50%}}
 body[data-theme="portal"] main{max-width:1120px;min-height:100vh;min-height:100svh;box-sizing:border-box;display:flex;flex-direction:column;padding-top:clamp(36px,9vh,100px);padding-bottom:22px}
 body[data-theme="portal"] #stage{flex:1;display:flex;flex-direction:column}
-body[data-theme="portal"] .doors{margin-top:auto;grid-template-columns:repeat(2,minmax(0,500px));justify-content:center;gap:40px;padding-top:40px}
+body[data-theme="portal"] .doors{margin-top:auto;grid-template-columns:repeat(3,minmax(0,1fr));justify-content:center;gap:24px;padding-top:40px}
+@media (max-width:1040px) and (min-width:721px){body[data-theme="portal"] .doors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.door .d-sim{border-radius:8px;overflow:hidden;transform:rotate(4deg);box-shadow:0 10px 24px rgba(0,0,0,.55);border:2px solid #e8c27a;box-sizing:border-box;transition:transform .3s;
+  background:radial-gradient(circle at 72% 22%,rgba(255,236,170,.9) 0 7px,transparent 8px),radial-gradient(circle at 24% 30%,#fff3c4 0 1.5px,transparent 2px),radial-gradient(circle at 58% 44%,#fff3c4 0 1px,transparent 2px),linear-gradient(#1c1640,#2c1f55 60%,#3a2a60)}
+.door .d-sim img{position:absolute;left:0;bottom:0;width:100%;height:auto;image-rendering:pixelated}
+.door:hover .d-sim{transform:rotate(1deg) translateY(-3px)}
 @media (max-width:720px){body[data-theme="portal"] .doors{grid-template-columns:1fr;gap:16px;padding-top:28px}}
 body[data-theme="portal"] .portal-foot{margin-top:56px}
 @media (max-width:720px){body[data-theme="portal"] .portal-foot{margin-top:28px}}
@@ -366,12 +371,13 @@ body[data-theme="mystic"] .pill[aria-pressed="true"]{background:rgba(184,145,63,
 // ================================================================
 // 「故事前傳」連到的遊戲主頁（要改成 GitHub 版時，換成 https://edchriswu.github.io/tarot-journey/）
 const STORY_URL = "https://edchriswu.github.io/tarot-journey/story/";
+const SIM_URL = "https://fortune-teller-sim.vercel.app/";   // 占卜師模擬（Vercel）
 // 紀念卡上的 QR 與網址（這個占卜頁自己的連結；之後放到 GitHub 時換掉）
 const FORTUNE_URL = "https://edchriswu.github.io/tarot-journey/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
 // 版本號：每次修正把小數點後的數字加一
-const VERSION = "v1.3";
+const VERSION = "v1.4";
 // ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
 // 回饋表單（和異塔共用同一份；玩家編號自動帶入）
@@ -433,7 +439,8 @@ const PORTAL = {
   en: "Arcana Sky",
   lead: "塔羅異世界",
   story: { kick: "視覺小說遊戲", title: "我來異世界<br>可不想再成為塔羅師", sub: "跟著綾走一趟愚人之旅<br>約 30 分鐘，可以分次走完" },
-  fortune: { kick: "大眾占卜", title: "來異世界找塔羅師", sub: "帶一個問題來<br>讓綾為你抽三張牌" }   // title/sub 可含 <br>
+  fortune: { kick: "大眾占卜", title: "來異世界找塔羅師", sub: "帶一個問題來<br>讓綾為你抽三張牌" },   // title/sub 可含 <br>
+  sim: { kick: "經營模擬", title: "占卜師模擬", sub: "接手師父的占卜屋<br>一天一天看客人、解牌" }
 };
 const LAND = {
   chiyuan:  { theme: "fire",  cover: "chiyuan",   lead: "常年吹著熱風的紅色草原" },
@@ -493,7 +500,10 @@ function showPortal(){
   a.href = STORY_URL; a.target = "_blank"; a.rel = "noopener";
   const b = el("button", "door", `<span class="d-art d-fan" aria-hidden="true"><i></i><i></i><i></i></span><span class="d-txt"><span class="d-kick">${P2.kick}</span><span class="d-title">${P2.title}</span><span class="d-sub">${P2.sub}</span></span>`);
   b.type = "button"; b.onclick = () => go("fortune");
-  g.appendChild(a); g.appendChild(b); s.appendChild(g);
+  const P3 = PORTAL.sim;
+  const c = el("a", "door", `<span class="d-art d-sim"><img src="img/sim_cover.png" alt="綾在占卜桌前抽三張牌"></span><span class="d-txt"><span class="d-kick">${P3.kick}</span><span class="d-title">${P3.title}</span><span class="d-sub">${P3.sub}</span></span>`);
+  c.href = SIM_URL; c.target = "_blank"; c.rel = "noopener";
+  g.appendChild(a); g.appendChild(b); g.appendChild(c); s.appendChild(g);
   const f = el("div", "portal-foot");
   const pv = el("button", "", "隱私說明"); pv.type = "button"; pv.onclick = showPortalPrivacy;
   const fb = el("a", "", "回饋與問題"); fb.href = feedbackUrl(); fb.target = "_blank"; fb.rel = "noopener";
