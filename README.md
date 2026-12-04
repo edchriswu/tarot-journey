@@ -2,12 +2,12 @@
 
 塔羅異世界的瀏覽器小遊戲。不用註冊、不用安裝，打開就能玩。
 
-**從共同首頁進入：https://edchriswu.github.io/tarot-journey/**
+**從共同首頁進入：https://arcana.jbtarot.com/**（GitHub 鏡像：https://edchriswu.github.io/tarot-journey/）
 
 | 遊戲 | 網址 | 說明 |
 |---|---|---|
-| 我來異世界可不想再成為塔羅師 | https://edchriswu.github.io/tarot-journey/story/ | 視覺小說遊戲。跟著綾走過赤原、澄湖、風城、金穗谷，踏上愚人之旅；約 30 分鐘，可以分次走完。 |
-| 來異世界找塔羅師 | https://edchriswu.github.io/tarot-journey/ （共同首頁的「大眾占卜」） | 帶一個問題來，讓綾為你抽三張牌。 |
+| 我來異世界可不想再成為塔羅師 | https://arcana.jbtarot.com/story/ | 視覺小說遊戲。跟著綾走過赤原、澄湖、風城、金穗谷，踏上愚人之旅；約 30 分鐘，可以分次走完。 |
+| 來異世界找塔羅師 | https://arcana.jbtarot.com/ （共同首頁的「大眾占卜」） | 帶一個問題來，讓綾為你抽三張牌。 |
 
 - 進度、暱稱、問題和心得只存在你自己的瀏覽器裡，不會傳到任何伺服器。
 - 為了改進遊戲，遊戲會匿名記錄你怎麼玩：一個隨機的玩家編號、按了哪些按鈕、看到哪一頁、在哪裡離開，傳到作者自己的 Google 試算表。紀錄裡沒有名字、聯絡方式，也沒有你打的暱稱或問題。不想被記錄，可以在遊戲的「隱私說明」按「不要傳送我的遊玩紀錄」。

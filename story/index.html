@@ -456,15 +456,15 @@ main{display:flex;flex-direction:column;min-height:calc(100svh - 52px)}
 <script>
 // ================================================================
 // 版本開關：試玩版與正式版 V1.1 用同一份程式。
-const AUTHOR_URL = "https://chingtarot.vercel.app/"; // 「認識作者」連到的個人網站（買好網域後換掉）
-const VERSION = "v1.60"; // 每次修正把小數點後的數字加一；同步正式版／GitHub 時一起帶過去
+const AUTHOR_URL = "https://jbtarot.com/"; // 「認識作者」連到的個人網站
+const VERSION = "v1.61"; // 每次修正把小數點後的數字加一；同步正式版／GitHub 時一起帶過去
 // 正式版只改兩處：這一行改成 false，<title> 拿掉「試玩版：」。
 // 試玩版：章節選單一開始就開放、顯示測試工具；正式版：真結局後才開放章節選單。
 const DEMO = false;
 // 公開測試（Beta）開關：首頁顯示「公開測試中」，回饋按鈕一開始就出現
 const BETA = false;
 // 分享用的遊戲網址（正式版 v1.0）
-const SHARE_URL = "https://edchriswu.github.io/tarot-journey/story/";
+const SHARE_URL = "https://arcana.jbtarot.com/story/";
 // ---------- 點擊追蹤：匿名玩家編號＋點了什麼、看到哪頁、在哪裡離開 ----------
 // TRACK_URL：Google Apps Script 網頁應用程式網址（設定方法見 tools/點擊追蹤/設定步驟.md）。留空＝完全不傳送。
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
@@ -3655,7 +3655,7 @@ async function showKeepsake(rec, fromJourney) {
     row2.appendChild(btnGhost("回到回憶牆", showWall));
   }
   const by = el("p", "hint center", "");
-  const byA = authorLink("這個遊戲的作者：青嶼塔羅 →", "keepsake"); byA.className = "";
+  const byA = authorLink("這個遊戲的作者：角爸塔羅 →", "keepsake"); byA.className = "";
   byA.style.color = "inherit"; by.appendChild(byA); s.appendChild(by);
   const cp = el("button", "btn ghost", "複製分享文字");
   cp.onclick = async () => {

@@ -8,7 +8,7 @@
 <meta property="og:title" content="歡迎來到阿爾卡納">
 <meta property="og:description" content="塔羅異世界 Arcana Sky">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://edchriswu.github.io/tarot-journey/">
+<meta property="og:url" content="https://arcana.jbtarot.com/">
 <link rel="stylesheet" href="fonts/fonts.css">
 <style>
 /* ===== 與《我來異世界可不想再成為塔羅師》同一套外觀 ===== */
@@ -369,17 +369,17 @@ body[data-theme="mystic"] .pill[aria-pressed="true"]{background:rgba(184,145,63,
 // ================================================================
 // 可以自行改寫的文字與連結
 // ================================================================
-// 「故事前傳」連到的遊戲主頁（要改成 GitHub 版時，換成 https://edchriswu.github.io/tarot-journey/）
-const STORY_URL = "https://edchriswu.github.io/tarot-journey/story/";
-const SIM_URL = "https://fortune-teller-sim-yoiy.vercel.app/";   // 占卜師模擬（Vercel）
+// 「故事前傳」連到的遊戲主頁（GitHub 鏡像：https://edchriswu.github.io/tarot-journey/story/）
+const STORY_URL = "https://arcana.jbtarot.com/story/";
+const SIM_URL = "https://sim.jbtarot.com/";   // 占卜師模擬（Cloudflare）
 // 「認識作者」連到的個人網站（買好網域後換掉）
-const AUTHOR_URL = "https://chingtarot.vercel.app/";
+const AUTHOR_URL = "https://jbtarot.com/";
 // 紀念卡上的 QR 與網址（這個占卜頁自己的連結；之後放到 GitHub 時換掉）
-const FORTUNE_URL = "https://edchriswu.github.io/tarot-journey/";
+const FORTUNE_URL = "https://arcana.jbtarot.com/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
 // 版本號：每次修正把小數點後的數字加一
-const VERSION = "v1.5";
+const VERSION = "v1.6";
 // ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
 // 回饋表單（和異塔共用同一份；玩家編號自動帶入）
@@ -509,7 +509,7 @@ function showPortal(){
   const f = el("div", "portal-foot");
   const pv = el("button", "", "隱私說明"); pv.type = "button"; pv.onclick = showPortalPrivacy;
   const fb = el("a", "", "回饋與問題"); fb.href = feedbackUrl(); fb.target = "_blank"; fb.rel = "noopener";
-  const au = el("a", "", "認識作者：青嶼塔羅"); au.href = AUTHOR_URL + "?from=arcana"; au.target = "_blank"; au.rel = "noopener";
+  const au = el("a", "", "認識作者：角爸塔羅"); au.href = AUTHOR_URL + "?from=arcana"; au.target = "_blank"; au.rel = "noopener";
   f.appendChild(au); f.appendChild(document.createTextNode("　·　"));
   f.appendChild(fb); f.appendChild(document.createTextNode("　·　")); f.appendChild(pv);
   f.appendChild(el("div", "", `<span style="color:#5d6884;font-size:12px">${VERSION}</span>`)); s.appendChild(f);
