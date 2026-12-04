@@ -456,7 +456,8 @@ main{display:flex;flex-direction:column;min-height:calc(100svh - 52px)}
 <script>
 // ================================================================
 // 版本開關：試玩版與正式版 V1.1 用同一份程式。
-const VERSION = "v1.59"; // 每次修正把小數點後的數字加一；同步正式版／GitHub 時一起帶過去
+const AUTHOR_URL = "https://chingtarot.vercel.app/"; // 「認識作者」連到的個人網站（買好網域後換掉）
+const VERSION = "v1.60"; // 每次修正把小數點後的數字加一；同步正式版／GitHub 時一起帶過去
 // 正式版只改兩處：這一行改成 false，<title> 拿掉「試玩版：」。
 // 試玩版：章節選單一開始就開放、顯示測試工具；正式版：真結局後才開放章節選單。
 const DEMO = false;
@@ -2443,6 +2444,7 @@ function showHome() {
     if (hasEnded()) foot0.appendChild(btnGhost("回憶牆", showWall, "small"));
     if ((hasEnded() || BETA) && FEEDBACK_PAGE) foot0.appendChild(btnGhost("給作者回饋", () => showFeedback(showHome), "small"));
     foot0.appendChild(btnGhost("隱私說明", () => showPrivacy(showHome), "small"));
+    foot0.appendChild(authorLink());
     foot0.appendChild(el("span", "ver", VERSION));
     s.appendChild(foot0);
     return;
@@ -2467,6 +2469,7 @@ function showHome() {
   if (hasEnded()) foot.appendChild(btnGhost("回憶牆", showWall, "small"));
   if ((hasEnded() || BETA) && FEEDBACK_PAGE) foot.appendChild(btnGhost("給作者回饋", () => showFeedback(showHome), "small"));
   foot.appendChild(btnGhost("隱私說明", () => showPrivacy(showHome), "small"));
+  foot.appendChild(authorLink());
   foot.appendChild(el("span", "ver", VERSION));
   s.appendChild(foot);
 }
@@ -3350,6 +3353,11 @@ function miniCard_unused(code, up) {
   return el("div", "mini" + (major ? " major" : "") + (up ? "" : " rev"), `<b>${parseInt(code.slice(1), 10)}</b>${nameOf(code)}`);
 }
 // ---------- 共用小工具 ----------
+function authorLink(text, from) {
+  const a = el("a", "btn ghost small", text || "認識作者");
+  a.href = AUTHOR_URL + "?from=story-" + (from || "home"); a.target = "_blank"; a.rel = "noopener";
+  a.style.textDecoration = "none"; return a;
+}
 function btnGhost(text, fn, extra) { const b = el("button", "btn ghost" + (extra ? " " + extra : ""), text); b.onclick = fn; return b; }
 function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.remove("show"); void t.offsetWidth; t.classList.add("show"); }
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -3646,6 +3654,9 @@ async function showKeepsake(rec, fromJourney) {
   } else {
     row2.appendChild(btnGhost("回到回憶牆", showWall));
   }
+  const by = el("p", "hint center", "");
+  const byA = authorLink("這個遊戲的作者：青嶼塔羅 →", "keepsake"); byA.className = "";
+  byA.style.color = "inherit"; by.appendChild(byA); s.appendChild(by);
   const cp = el("button", "btn ghost", "複製分享文字");
   cp.onclick = async () => {
     try { await navigator.clipboard.writeText(shareText(rec)); toast("已複製，貼到想分享的地方"); }
