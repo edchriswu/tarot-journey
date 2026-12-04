@@ -1,0 +1,7 @@
+{
+  // Cloudflare 部署設定：阿爾卡納（三款遊戲共同首頁＋找塔＋異塔），網址 arcana.jbtarot.com
+  // 純靜態網站，沒有伺服器程式；GitHub Pages 版照常運作
+  "name": "arcana",
+  "compatibility_date": "2026-11-29",
+  "assets": { "directory": "." }
+}
