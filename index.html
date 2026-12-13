@@ -558,7 +558,7 @@ function showPortal(){
     z.appendChild(el("div", "pz-head", `<span class="d-kick">${kick}</span><h2>${title}</h2>`));
     const gg = el("div", "tiles"); list.forEach(t => gg.appendChild(tile(t))); z.appendChild(gg); if (extra) z.appendChild(extra); s.appendChild(z); };
   zone("tools", "TOOLS", "塔羅工具", TAROT.tools);
-  const cx = el("div", "pz-more"); cx.innerHTML = `<a href="/course">看課程內容</a><a href="${TAROT.line}" target="_blank" rel="noopener">LINE 詢問報名</a>`;
+  const cx = el("div", "pz-more"); cx.innerHTML = `<a href="${TAROT.line}" target="_blank" rel="noopener">LINE 詢問報名</a>`;
   zone("course", "COURSE", "塔羅課程", TAROT.course, cx);
   const ps = el("section", "pzone"); ps.id = "posts";
   ps.appendChild(el("div", "pz-head", `<span class="d-kick">NOTES</span><h2>塔羅文章</h2>`));
