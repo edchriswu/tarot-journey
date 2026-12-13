@@ -254,7 +254,8 @@ body[data-theme="portal"] .portal-hero{min-height:calc(100svh - clamp(36px,9vh,1
 .plist{list-style:none;margin:0 auto;padding:0;max-width:640px;display:flex;flex-direction:column;gap:10px}
 .plist a{display:block;padding:14px 18px;border-radius:12px;background:rgba(6,10,26,.72);border:1px solid rgba(232,194,122,.25);color:#fff8ec;text-decoration:none}
 .plist a:hover{border-color:#e8c27a}
-.pz-contact{margin-top:56px}
+.pz-contact{margin-top:56px;text-align:center}
+.pz-mascot{display:block;width:min(360px,80vw);height:auto;margin:0 auto 4px;filter:drop-shadow(0 10px 30px rgba(232,194,122,.25))}
 @media (max-width:720px){.pzone{margin-top:52px}}
 @media (max-width:720px){body[data-theme="portal"] .portal-foot{margin-top:28px}}
 #privacy{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:18px}
@@ -404,7 +405,7 @@ const FORTUNE_URL = "https://arcana.jbtarot.com/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
 // 版本號：每次修正把小數點後的數字加一
-const VERSION = "v1.7";
+const VERSION = "v1.71";
 // ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
 // 回饋表單（和異塔共用同一份；玩家編號自動帶入）
@@ -464,7 +465,7 @@ const feedbackUrl = () => FEEDBACK_PAGE + (FEEDBACK_ID_ENTRY ? `?usp=pp_url&${FE
 const PORTAL = {
   title: "歡迎來到<br>角爸塔羅遊戲網站",   // 可含 <br>
   en: "Arcana Sky",
-  lead: "塔羅異世界",
+  lead: "",   // 英文標題下的小字，留空就不顯示
   story: { kick: "視覺小說遊戲", title: "我來異世界<br>可不想再成為塔羅師", sub: "跟著綾走一趟愚人之旅<br>約 30 分鐘，可以分次走完" },
   fortune: { kick: "大眾占卜", title: "來異世界找塔羅師", sub: "帶一個問題來<br>讓綾為你抽三張牌" },   // title/sub 可含 <br>
   sim: { kick: "經營模擬", title: "占卜師模擬", sub: "接手師父的占卜屋<br>一天一天看客人、解牌" }
@@ -540,7 +541,7 @@ function showPortal(){
   S = null; theme("portal"); $("#hud").hidden = true; $("#main").classList.add("wide");
   const s = stage();
   const hero = el("div", "portal-hero"); s.appendChild(hero);
-  hero.appendChild(el("div", "portal-head", `<h1>${PORTAL.title.split("<br>").map(t => `<span>${esc(t)}</span>`).join("")}</h1><div class="arc-wrap"><div class="arc-en" lang="en"><span class="arc-a">${esc(PORTAL.en.slice(0,1))}</span>${esc(PORTAL.en.slice(1))}</div>${ARC_STREAK}</div><p>${esc(PORTAL.lead)}</p>`));
+  hero.appendChild(el("div", "portal-head", `<h1>${PORTAL.title.split("<br>").map(t => `<span>${esc(t)}</span>`).join("")}</h1><div class="arc-wrap"><div class="arc-en" lang="en"><span class="arc-a">${esc(PORTAL.en.slice(0,1))}</span>${esc(PORTAL.en.slice(1))}</div>${ARC_STREAK}</div>${PORTAL.lead ? `<p>${esc(PORTAL.lead)}</p>` : ""}`));
   const g = el("div", "doors");
   const P1 = PORTAL.story, P2 = PORTAL.fortune;
   const a = el("a", "door", `<span class="d-art"><span class="d-fool"><img src="img/cards/M00.jpg" alt="愚人牌"></span></span><span class="d-txt"><span class="d-kick">${P1.kick}</span><span class="d-title">${P1.title}</span><span class="d-sub">${P1.sub}</span></span>`);
@@ -565,7 +566,7 @@ function showPortal(){
   const ul = el("ul", "plist"); TAROT.posts.forEach(p => { const li = el("li"); const x = el("a", "", esc(p.title)); x.href = p.url; li.appendChild(x); ul.appendChild(li); });
   ps.appendChild(ul); ps.appendChild(el("div", "pz-more", `<a href="/posts">全部文章</a>`)); s.appendChild(ps);
   const ct = el("section", "pzone pz-contact"); ct.id = "contact";
-  ct.innerHTML = `<div class="pz-more"><a href="${TAROT.fb}" target="_blank" rel="noopener">FB 粉專</a><a href="${TAROT.line}" target="_blank" rel="noopener">LINE 官方帳號</a><a href="/community">社群</a><a href="/about">關於角爸</a></div>`;
+  ct.innerHTML = `<img class="pz-mascot" src="/images/mascot-reading.webp" alt="角爸塔羅的吉祥物：閉著眼睛的小占卜師，坐在書和熱茶旁邊翻牌" width="900" height="675" loading="lazy"><div class="pz-more"><a href="${TAROT.fb}" target="_blank" rel="noopener">FB 粉專</a><a href="${TAROT.line}" target="_blank" rel="noopener">LINE 官方帳號</a><a href="/community">社群</a><a href="/about">關於角爸</a></div>`;
   s.appendChild(ct);
   const f = el("div", "portal-foot");
   const pv = el("button", "", "隱私說明"); pv.type = "button"; pv.onclick = showPortalPrivacy;
