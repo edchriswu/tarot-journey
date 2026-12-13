@@ -1,0 +1,2737 @@
+{
+ "terms": {
+  "占星": "as_sign",
+  "字母": "ka_letter",
+  "路徑": "ka_path",
+  "花色": "st_suit",
+  "世界": "ka_world",
+  "旬": "as_decan",
+  "質點": "ka_sephira",
+  "頭銜": "sc_gd",
+  "編號": "st_major"
+ },
+ "tree": {
+  "id": "root",
+  "title": "塔羅宇宙",
+  "short": "從古到今的塔羅地圖",
+  "body": [
+   "這是一張塔羅知識的全景地圖，整理塔羅從古到今的歷史、流派、傳承，以及牌與牌之間的各種對應。",
+   "地圖分成兩大塊：「思想星系」講人和書，塔羅怎麼一路走來；「牌卡星系」講牌本身，一副牌裡藏了哪些結構。",
+   "第一次來，建議從歷史開始。每個名詞都會告訴你它是什麼、哪個流派提出的、根據在哪裡。看懂了再走進宇宙。"
+  ],
+  "links": [
+   "history"
+  ],
+  "children": [
+   {
+    "id": "g_thought",
+    "title": "思想星系",
+    "short": "塔羅這六百年怎麼走來",
+    "side": "left",
+    "body": [
+     "這裡的主角是人和書。塔羅怎麼從宮廷裡的紙牌遊戲，變成占卜與神祕學的工具，又是誰把想法傳給了誰。"
+    ],
+    "children": [
+     {
+      "id": "history",
+      "title": "歷史",
+      "short": "從紙牌遊戲到全球文化",
+      "flag": "從這裡開始",
+      "body": [
+       "塔羅最早是義大利貴族的紙牌遊戲，當了三百多年的遊戲，才在 18 世紀末被法國學者說成古埃及智慧，從此走上神祕學的路。",
+       "我把這段歷史分成七段，依序往下走就能看完。分段是為了好讀，不是學界的正式分期。"
+      ],
+      "origin": {
+       "who": "分段依《塔羅著作與人物索引》的總年表",
+       "source": [
+        "bibliography_v1"
+       ],
+       "confidence": "consensus"
+      },
+      "enter": {
+       "mode": "lineage",
+       "label": "看完整時間軸",
+       "see": "全部人物和牌組排在時間軸上，上下分成不同地區。"
+      },
+      "children": [
+       {
+        "id": "era_game",
+        "title": "遊戲牌時代",
+        "short": "1420 年代–1600 年代・義大利",
+        "body": [
+         "塔羅誕生在 15 世紀的義大利北部，當時叫 trionfi（凱旋牌），是貴族玩的紙牌遊戲，沒有占卜的用途。",
+         "目前已知最早的文字紀錄，是 1440 年佛羅倫斯一位公證人 Giusto Giusti 的日記；1442 年費拉拉宮廷也有訂製紀錄。到底誰發明的，沒有文件留下來。「tarocchi」這個名字要到 1500 年代初才出現。",
+         "再往前，1420 年代的馬爾齊亞諾已經設計過結構相同的牌。1565 年皮希納寫了第一本印刷出版的塔羅專論，談的也是道德寓意，不是占卜。"
+        ],
+        "origin": {
+         "who": "紙牌史研究者（Depaulis、Pratesi 等）",
+         "when": "1980 年代起的檔案研究",
+         "source": [
+          "wiki_trionfi",
+          "tarot_heritage",
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_game"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走進這一段",
+         "see": "六件早期人物與史料，從馬爾齊亞諾到波隆那。",
+         "ids": [
+          "marziano",
+          "w_visconti",
+          "piscina",
+          "w_anon",
+          "w_mitelli",
+          "w_bologna"
+         ]
+        }
+       },
+       {
+        "id": "era_marseille",
+        "title": "馬賽牌時代",
+        "short": "1700 年代・法國",
+        "body": [
+         "到了 17、18 世紀，馬賽一帶成為塔羅的印製中心。1701 年的 Dodal 和 1760 年的 Conver 是這時期最重要的兩副牌，Conver 版後來成了馬賽牌的標準樣式。",
+         "這時的塔羅大多還是遊戲。不過義大利波隆那留下一張占卜牌義單，顯示占卜可能已經開始出現；這張單子的年代還有爭議。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus",
+         "note": "波隆那牌義單的年代三說並存：館方定 1730–40 年代，Pratesi 推 1650–1750，另有研究者認為 1760–1783。"
+        },
+        "links": [
+         "sc_marseille"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走進這一段",
+         "see": "馬賽牌的兩位牌匠，以及同期的波隆那史料。",
+         "ids": [
+          "w_mitelli",
+          "w_bologna",
+          "dodal",
+          "conver"
+         ]
+        }
+       },
+       {
+        "id": "era_occult",
+        "title": "神祕學轉向",
+        "short": "1770–1880・法國",
+        "body": [
+         "這是塔羅命運的轉折點。1781 年，熱伯蘭宣稱大牌是埃及象形文字。這個說法沒有任何史料證據，卻開啟了整個神祕學塔羅傳統。同一卷書裡，德・梅萊第一次把 22 張大牌對應到 22 個希伯來字母。",
+         "同時期的埃特拉是第一位以占卜為業的塔羅師，他把占卜牌義系統化，也最早把塔羅和占星接起來。",
+         "到了 1850 年代，萊維把塔羅和卡巴拉、魔法正式綁在一起。後面所有神祕學派都站在這個基礎上。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_french",
+         "ka_letter"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走進這一段",
+         "see": "從孔韋爾的牌，到熱伯蘭、埃特拉、萊維。",
+         "ids": [
+          "conver",
+          "etteilla",
+          "gebelin",
+          "mellet",
+          "levi",
+          "christian"
+         ]
+        }
+       },
+       {
+        "id": "era_gd",
+        "title": "黃金黎明與偉特",
+        "short": "1888–1944・英國與法國",
+        "body": [
+         "1888 年前後，黃金黎明在倫敦成立。它的內部文件《Book T》把大牌、小牌和字母、占星全部對應起來，成為現代塔羅對應體系的源頭。",
+         "1909 年，曾是成員的偉特請畫家史密斯畫出偉特牌，40 張數字牌全都畫上場景。今天大多數人認識的塔羅，就是這副牌的樣子。",
+         "幾乎同時，法國的維爾特和帕普斯在 1889 年走出自己的神祕學塔羅。克勞利則在 1944 年完成另一個重要分支：托特牌。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1",
+          "book_t",
+          "pkt1911"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_gd",
+         "sc_rws",
+         "sc_thoth",
+         "astro"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走進這一段",
+         "see": "黃金黎明一系與法國神祕學派，兩條路同時發展。",
+         "ids": [
+          "levi",
+          "wirth",
+          "papus",
+          "mathers",
+          "waite",
+          "smith",
+          "crowley",
+          "case",
+          "ouspensky",
+          "regardie"
+         ]
+        }
+       },
+       {
+        "id": "era_revival",
+        "title": "塔羅復興與史學",
+        "short": "1970 年代起",
+        "body": [
+         "1970 年代起，塔羅走向大眾。葛雷把偉特牌普及開來，卡普蘭編出百科，波拉克的《78 度的智慧》把塔羅從算命帶往心理與自我探索。",
+         "同一時期，塔羅研究也開始學術化。1980 年達米特的《塔羅遊戲》用檔案證明塔羅先是遊戲，才被神祕學挪用。普拉特西等人陸續挖出關鍵史料。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_psych",
+         "sc_hist"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走進這一段",
+         "see": "普及者、心理學派與歷史研究者，同一時期的兩條路。",
+         "ids": [
+          "gray",
+          "kaplan",
+          "pollack",
+          "greer",
+          "arrien",
+          "greene",
+          "shephard",
+          "ziegler",
+          "banzhaf",
+          "dummett",
+          "depaulis",
+          "pratesi",
+          "vitali",
+          "berti",
+          "revak",
+          "huson",
+          "wen",
+          "chang",
+          "duquette"
+         ]
+        }
+       },
+       {
+        "id": "era_marseille2",
+        "title": "馬賽牌復興",
+        "short": "1990 年代起",
+        "body": [
+         "偉特牌盛行之後，馬賽牌在 1990 年代重新受到注意。尤杜洛斯基 1997 年和 Camoin 用電腦比對古版做出「重建」版，掀起復興。不過「還原原貌」的說法受到歷史研究者質疑。",
+         "他的學生班多夫依 1760 年 Conver 版重繪 CBD 馬賽塔羅，並以開放授權釋出。也有人走另一條路，把馬賽牌當成詩和圖像語言來讀。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_marseille"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走進這一段",
+         "see": "從 Grimaud 版到 CBD，馬賽牌在現代的幾個版本與讀法。",
+         "ids": [
+          "conver",
+          "marteau",
+          "tomberg",
+          "jodorowsky",
+          "bendov",
+          "enriquez",
+          "elias"
+         ]
+        }
+       },
+       {
+        "id": "era_asia",
+        "title": "東亞與華語",
+        "short": "日本與台灣",
+        "body": [
+         "日本是亞洲塔羅出版最成熟的市場，翻譯了大量歐美經典，也有鏡龍司、伊泉龍一這樣結合歷史與圖像研究的作者。",
+         "華語市場有不少入門書與偉特牌解析，但義大利早期史料、法國神祕學原典、學術塔羅史這條脈絡，目前還沒找到系統性的中文整理。這也是這個資料庫想補上的位置。",
+         "這裡只做中立的書目式介紹，特色描述來自出版社，不做評比。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "publisher",
+         "note": "華語作者的特色描述是出版社文案，未獨立查證。"
+        },
+        "enter": {
+         "mode": "lineage",
+         "label": "走進這一段",
+         "see": "日本與台灣的作者和著作。",
+         "ids": [
+          "kagami",
+          "izumi",
+          "xingxiu",
+          "sunflower",
+          "meng",
+          "wang"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "school",
+      "title": "流派",
+      "short": "同一副牌，不同的讀法",
+      "body": [
+       "流派的差別，在於把塔羅當成什麼：是遊戲、是道德寓言、是宇宙對應表，還是心理的鏡子。",
+       "這裡的分類是為了方便理解，同一個人可能橫跨兩派。圖譜上看到的「黃金黎明」「現代」等標籤，都能在這裡找到來由。"
+      ],
+      "origin": {
+       "who": "分類依索引的「流派」欄位整理",
+       "source": [
+        "bibliography_v1"
+       ],
+       "confidence": "modern"
+      },
+      "children": [
+       {
+        "id": "sc_game",
+        "title": "遊戲與寓意",
+        "short": "最早的塔羅",
+        "body": [
+         "最早的塔羅就是遊戲牌。少數文字討論它的人，也是把大牌順序讀成道德寓言。這一派提醒我們：占卜不是塔羅一開始就有的用途。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "牌是遊戲；圖像是道德寓意"
+         ],
+         [
+          "代表牌組",
+          "Visconti-Sforza 手繪牌"
+         ],
+         [
+          "代表文獻",
+          "皮希納《塔羅牌圖像順序論》1565"
+         ]
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "era_game"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "遊戲時代的文獻和後來研究它們的學者。",
+         "ids": [
+          "marziano",
+          "w_visconti",
+          "piscina",
+          "w_anon",
+          "w_mitelli",
+          "pratesi",
+          "berti",
+          "vitali"
+         ]
+        }
+       },
+       {
+        "id": "sc_marseille",
+        "title": "馬賽系",
+        "short": "看圖像本身",
+        "body": [
+         "以馬賽牌為底本。40 張數字牌只畫花色符號，沒有場景，所以讀牌靠的是數字、顏色、手勢和圖像之間的呼應。現代馬賽派常把重點放在直接閱讀圖像，少談占星和卡巴拉的對應。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "牌面本身就是語言"
+         ],
+         [
+          "代表牌組",
+          "Conver 1760、Grimaud 版、CBD 馬賽塔羅"
+         ],
+         [
+          "代表人物",
+          "馬爾托、尤杜洛斯基、班多夫"
+         ]
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "era_marseille2",
+         "nu_swap"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "馬賽牌從牌匠到現代讀法的發展。",
+         "ids": [
+          "dodal",
+          "conver",
+          "marteau",
+          "tomberg",
+          "jodorowsky",
+          "bendov",
+          "enriquez",
+          "elias"
+         ]
+        }
+       },
+       {
+        "id": "sc_french",
+        "title": "法國神祕學派",
+        "short": "埃及、字母與數字",
+        "body": [
+         "認為塔羅藏著古老智慧。從熱伯蘭的埃及說開始，經過萊維接上卡巴拉，到帕普斯和維爾特建立自己的字母與數字體系。埃及起源的說法今天已被史學否定，但這一派的體系影響很大。它的字母對法和黃金黎明不同。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "塔羅是古代智慧的密碼"
+         ],
+         [
+          "代表牌組",
+          "維爾特 1889 的 22 張大牌"
+         ],
+         [
+          "代表人物",
+          "熱伯蘭、萊維、帕普斯、維爾特"
+         ]
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus",
+         "note": "「字母對法不同」目前依通說，尚未逐條比對法國派原典。"
+        },
+        "links": [
+         "era_occult",
+         "ka_letter"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "法國神祕學從 1781 到 20 世紀的主要人物。",
+         "ids": [
+          "gebelin",
+          "mellet",
+          "etteilla",
+          "levi",
+          "christian",
+          "wirth",
+          "papus"
+         ]
+        }
+       },
+       {
+        "id": "sc_gd",
+        "title": "黃金黎明",
+        "short": "塔羅的對應總表",
+        "body": [
+         "1888 年前後成立於倫敦的神祕學社團。它把塔羅變成一張對應總表：每張大牌配一個希伯來字母和一個占星符號，每張小牌配一段星空和生命之樹上的位置。",
+         "你在這個資料庫看到的「旬」「質點」「路徑」，幾乎都來自這一派。後來的偉特牌和托特牌都承接自這裡。所以這些對應是「黃金黎明的說法」，不是所有塔羅的共同規則。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "塔羅、占星、卡巴拉是同一張地圖"
+         ],
+         [
+          "代表文獻",
+          "Book T（約 1888，內部文件）"
+         ],
+         [
+          "代表人物",
+          "馬瑟斯；後由克勞利、雷加迪公開"
+         ]
+        ],
+        "origin": {
+         "who": "S. L. MacGregor Mathers 等",
+         "when": "約 1888",
+         "source": [
+          "book_t",
+          "bibliography_v1"
+         ],
+         "confidence": "primary"
+        },
+        "links": [
+         "astro",
+         "kabbalah",
+         "era_gd"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "馬瑟斯和把教材公開、傳下去的人。",
+         "ids": [
+          "levi",
+          "mathers",
+          "waite",
+          "crowley",
+          "regardie",
+          "case",
+          "chang",
+          "coppock"
+         ]
+        }
+       },
+       {
+        "id": "sc_rws",
+        "title": "偉特系",
+        "short": "今天最常見的塔羅",
+        "body": [
+         "以 1909 年的偉特牌為底本。偉特和史密斯讓每張數字牌都有場景，看圖就能讀，這是它流行的主要原因。今天的入門書大多屬於這一系。偉特的占卜牌義相當一部分承自埃特拉一系，並不是憑空而來。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "牌面場景是讀牌的入口"
+         ],
+         [
+          "代表牌組",
+          "偉特牌（本資料庫的牌圖）"
+         ],
+         [
+          "代表文獻",
+          "偉特《塔羅圖解之鑰》1910–11"
+         ]
+        ],
+        "origin": {
+         "who": "A. E. Waite、Pamela Colman Smith",
+         "when": "1909–1911",
+         "source": [
+          "pkt1911",
+          "rws1909"
+         ],
+         "confidence": "primary"
+        },
+        "links": [
+         "ln_meaning",
+         "st_minor"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "從偉特與史密斯，到把這副牌普及開來的作者。",
+         "ids": [
+          "mathers",
+          "waite",
+          "smith",
+          "gray",
+          "kaplan",
+          "pollack",
+          "banzhaf",
+          "xingxiu"
+         ]
+        }
+       },
+       {
+        "id": "sc_thoth",
+        "title": "托特系",
+        "short": "克勞利的分支",
+        "body": [
+         "克勞利出身黃金黎明，1944 年和畫家 Frieda Harris 完成托特牌與《托特之書》。它繼承黃金黎明的對應體系，再加入克勞利自己的改動，難度較高，後來有不少入門解說書。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "承接黃金黎明，加入克勞利自己的體系"
+         ],
+         [
+          "代表牌組",
+          "托特牌（受保護，本資料庫不放圖）"
+         ],
+         [
+          "代表人物",
+          "克勞利；解說者阿瑞恩、杜奎特、齊格勒"
+         ]
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "ln_thoth"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "克勞利和托特牌的幾位主要解說者。",
+         "ids": [
+          "mathers",
+          "crowley",
+          "ziegler",
+          "arrien",
+          "duquette",
+          "banzhaf"
+         ]
+        }
+       },
+       {
+        "id": "sc_psych",
+        "title": "心理與現代詮釋",
+        "short": "塔羅是一面鏡子",
+        "body": [
+         "20 世紀後期興起。把塔羅看成理解自己的工具，而不是預言未來，常結合榮格心理學、神話與原型。「數字化約」「對偶互補」這類讀法，多半也是這個時期的現代教學作法，不是古典傳統。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "牌是自我覺察的工具"
+         ],
+         [
+          "代表文獻",
+          "波拉克《78 度的智慧》、葛瑞爾《為自己讀塔羅》"
+         ],
+         [
+          "代表人物",
+          "波拉克、葛瑞爾、葛林、阿瑞恩"
+         ]
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sy_polar",
+         "era_revival"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "心理學取向的主要作者與他們的著作。",
+         "ids": [
+          "waite",
+          "case",
+          "pollack",
+          "greer",
+          "greene",
+          "arrien",
+          "wen",
+          "shephard"
+         ]
+        }
+       },
+       {
+        "id": "sc_hist",
+        "title": "歷史考證",
+        "short": "回到檔案查證",
+        "body": [
+         "這一派不談牌怎麼讀，而是回到檔案查證史實。埃及起源說被否定，塔羅先是遊戲的事實被確立，都是他們的成果。這個資料庫標「還沒查證」「普遍說法」的判斷，也常要回到這些研究核對。"
+        ],
+        "facts": [
+         [
+          "核心想法",
+          "用史料說話"
+         ],
+         [
+          "代表文獻",
+          "達米特《塔羅遊戲》1980、《邪惡的一副牌》1996"
+         ],
+         [
+          "代表人物",
+          "達米特、德波利、普拉特西、維塔利"
+         ]
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "ln_scholar"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看這一派的人與書",
+         "see": "研究者，以及他們研究的史料。",
+         "ids": [
+          "gebelin",
+          "piscina",
+          "w_bologna",
+          "dummett",
+          "depaulis",
+          "pratesi",
+          "vitali",
+          "berti",
+          "revak",
+          "huson",
+          "place",
+          "izumi"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "lineage",
+      "title": "傳承",
+      "short": "誰的想法傳給了誰",
+      "body": [
+       "傳承線是一條條可以走的路。進去之後按「下一站」，一站一站看想法怎麼傳下去。",
+       "目前的線大多來自索引的第一版主幹。標「待查證」的是還沒確認的關係，畫面上用虛線表示。"
+      ],
+      "origin": {
+       "source": [
+        "bibliography_v1"
+       ],
+       "confidence": "to_verify",
+       "note": "傳承線尚未逐條回原始資料核對。"
+      },
+      "children": [
+       {
+        "id": "ln_meaning",
+        "title": "牌義怎麼傳下來",
+        "short": "埃特拉 → 馬瑟斯 → 偉特",
+        "body": [
+         "今天書上寫的牌義，很多不是偉特自己想的。雷瓦克逐條比對後估算，偉特的占卜牌義約 49% 源自埃特拉一系，中間經過馬瑟斯 1888 年的小冊。"
+        ],
+        "origin": {
+         "who": "James W. Revak（Tarot Heritage 引述）",
+         "when": "2000",
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "modern"
+        },
+        "links": [
+         "sc_rws"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走這條線",
+         "see": "四站：埃特拉、馬瑟斯、偉特、波拉克。",
+         "route": [
+          "etteilla",
+          "mathers",
+          "waite",
+          "pollack"
+         ],
+         "ids": [
+          "etteilla",
+          "mathers",
+          "waite",
+          "pollack",
+          "revak",
+          "huson",
+          "gray"
+         ]
+        }
+       },
+       {
+        "id": "ln_corr",
+        "title": "對應體系怎麼來",
+        "short": "德・梅萊 → 萊維 → 黃金黎明",
+        "body": [
+         "把大牌對應到希伯來字母的想法始於德・梅萊，經萊維接上卡巴拉，到黃金黎明發展成完整的對應總表，再由凱斯等人公開。第一段影響是否直接還待查證。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "to_verify"
+        },
+        "links": [
+         "ka_letter",
+         "sc_gd"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走這條線",
+         "see": "四站：德・梅萊、萊維、馬瑟斯、凱斯。",
+         "route": [
+          "mellet",
+          "levi",
+          "mathers",
+          "case"
+         ],
+         "ids": [
+          "mellet",
+          "levi",
+          "mathers",
+          "case",
+          "gebelin",
+          "crowley",
+          "regardie",
+          "chang",
+          "coppock"
+         ]
+        }
+       },
+       {
+        "id": "ln_french",
+        "title": "法國神祕學主幹",
+        "short": "熱伯蘭 → 埃特拉 → 萊維 → 帕普斯",
+        "body": [
+         "這是索引裡的主幹。要注意埃特拉和萊維之間比較像對立與回應，不是單純的師承，所以這段標成待查證。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "to_verify"
+        },
+        "links": [
+         "sc_french"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走這條線",
+         "see": "五站：熱伯蘭、埃特拉、萊維、克里斯蒂安、帕普斯。",
+         "route": [
+          "gebelin",
+          "etteilla",
+          "levi",
+          "christian",
+          "papus"
+         ],
+         "ids": [
+          "gebelin",
+          "etteilla",
+          "levi",
+          "christian",
+          "papus",
+          "mellet",
+          "wirth"
+         ]
+        }
+       },
+       {
+        "id": "ln_marseille",
+        "title": "馬賽牌一路到現代",
+        "short": "皮希納 → 孔韋爾 → 尤杜洛斯基",
+        "body": [
+         "皮希納使用的大牌順序是後來馬賽牌的前身。孔韋爾 1760 年的版本成為底本，20 世紀尤杜洛斯基據以重建，他的學生班多夫再重繪成開放授權的版本。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_marseille"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走這條線",
+         "see": "四站：皮希納、孔韋爾、尤杜洛斯基、班多夫。",
+         "route": [
+          "piscina",
+          "conver",
+          "jodorowsky",
+          "bendov"
+         ],
+         "ids": [
+          "piscina",
+          "conver",
+          "jodorowsky",
+          "bendov",
+          "dodal",
+          "marteau",
+          "tomberg"
+         ]
+        }
+       },
+       {
+        "id": "ln_thoth",
+        "title": "托特牌這一支",
+        "short": "馬瑟斯 → 克勞利 → 解說者",
+        "body": [
+         "克勞利從黃金黎明出來，公開了它的塔羅內容，再做出托特牌。後來的作者多半是在解說他。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_thoth"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走這條線",
+         "see": "三站：馬瑟斯、克勞利、阿瑞恩。旁邊是其他解說者。",
+         "route": [
+          "mathers",
+          "crowley",
+          "arrien"
+         ],
+         "ids": [
+          "mathers",
+          "crowley",
+          "arrien",
+          "ziegler",
+          "duquette",
+          "banzhaf"
+         ]
+        }
+       },
+       {
+        "id": "ln_scholar",
+        "title": "學者怎麼查證",
+        "short": "從熱伯蘭到達米特",
+        "body": [
+         "這條線不是師承，而是研究的對象：達米特研究神祕學塔羅怎麼出現，並和德波利合著相關專書。旁邊是其他史料與發現它們的研究者。"
+        ],
+        "origin": {
+         "source": [
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_hist"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "走這條線",
+         "see": "三站：熱伯蘭、達米特、德波利。",
+         "route": [
+          "gebelin",
+          "dummett",
+          "depaulis"
+         ],
+         "ids": [
+          "gebelin",
+          "dummett",
+          "depaulis",
+          "piscina",
+          "w_bologna",
+          "pratesi",
+          "berti",
+          "marziano"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "works",
+      "title": "著作與牌組",
+      "short": "這些說法寫在哪裡",
+      "body": [
+       "所有說法最後都要回到書和牌。這裡依類型分開，並標明著作權等級：L1 是公有領域，可以放原文和翻譯；L2 是開放授權或待確認；L3 受保護，只做簡短介紹。"
+      ],
+      "origin": {
+       "source": [
+        "bibliography_v1"
+       ],
+       "confidence": "consensus"
+      },
+      "children": [
+       {
+        "id": "wk_primary",
+        "title": "原典",
+        "short": "最早的第一手文獻",
+        "body": [
+         "寫下原始說法的文獻。大多已進入公有領域，是之後翻譯和整理最有份量的部分。"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看原典和作者",
+         "see": "這些原典的作者，排在時間軸上。",
+         "work_types": [
+          "原典"
+         ],
+         "list": [
+          "w_marziano",
+          "w_piscina",
+          "w_anon",
+          "w_bologna",
+          "w_gebelin",
+          "w_mellet",
+          "w_etteilla",
+          "w_levi",
+          "w_christian",
+          "w_papus",
+          "w_papus2",
+          "w_mathers",
+          "w_bookt",
+          "w_key",
+          "w_pkt",
+          "w_777",
+          "w_equinox"
+         ],
+         "ids": [
+          "marziano",
+          "piscina",
+          "w_anon",
+          "w_bologna",
+          "gebelin",
+          "mellet",
+          "etteilla",
+          "levi",
+          "christian",
+          "papus",
+          "mathers",
+          "waite",
+          "smith",
+          "crowley"
+         ]
+        }
+       },
+       {
+        "id": "wk_decks",
+        "title": "牌組",
+        "short": "代表性的幾副牌",
+        "body": [
+         "塔羅的歷史也是牌組的歷史。這裡是各時期有代表性的牌。本資料庫的牌圖只用 1909 原版偉特牌，其他牌組只做介紹。"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看牌組和製作者",
+         "see": "從手繪牌到現代開放授權版本。",
+         "work_types": [
+          "牌組"
+         ],
+         "list": [
+          "w_visconti",
+          "w_mitelli",
+          "w_dodal",
+          "w_conver",
+          "w_wirth89",
+          "w_jodo1",
+          "w_rws",
+          "w_mythic",
+          "w_cbd"
+         ],
+         "ids": [
+          "w_visconti",
+          "w_mitelli",
+          "dodal",
+          "conver",
+          "wirth",
+          "jodorowsky",
+          "smith",
+          "waite",
+          "greene",
+          "bendov"
+         ]
+        }
+       },
+       {
+        "id": "wk_history",
+        "title": "歷史研究",
+        "short": "學者的考證",
+        "body": [
+         "查證塔羅歷史的主要著作，多受著作權保護，這裡只做介紹。"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看研究著作和作者",
+         "see": "主要研究者的時間分布。",
+         "work_types": [
+          "歷史研究"
+         ],
+         "list": [
+          "w_gameoftarot",
+          "w_wicked",
+          "w_occulthist",
+          "w_kaplan",
+          "w_huson",
+          "w_revak",
+          "w_coppock",
+          "w_izumi"
+         ],
+         "ids": [
+          "dummett",
+          "depaulis",
+          "kaplan",
+          "huson",
+          "revak",
+          "coppock",
+          "izumi"
+         ]
+        }
+       },
+       {
+        "id": "wk_teach",
+        "title": "教學與評論",
+        "short": "怎麼讀牌的書",
+        "body": [
+         "教人讀牌或闡述塔羅思想的書，從 20 世紀初到現在。多受著作權保護，這裡只做介紹。"
+        ],
+        "enter": {
+         "mode": "lineage",
+         "label": "看教學書和作者",
+         "see": "各地教學書作者的時間分布。",
+         "work_types": [
+          "教學書",
+          "評論"
+         ],
+         "list": [
+          "w_wirth27",
+          "w_marteau",
+          "w_tomberg",
+          "w_jodo2",
+          "w_thoth",
+          "w_regardie",
+          "w_shephard",
+          "w_case20",
+          "w_case47",
+          "w_gray",
+          "w_pollack",
+          "w_greer",
+          "w_arrien",
+          "w_duquette",
+          "w_wen",
+          "w_chang",
+          "w_banzhaf",
+          "w_ziegler",
+          "w_ouspensky",
+          "w_shmakov",
+          "w_bendov",
+          "w_elias",
+          "w_kagami",
+          "w_xingxiu",
+          "w_meng",
+          "w_wang",
+          "w_sunflower"
+         ],
+         "ids": [
+          "wirth",
+          "marteau",
+          "tomberg",
+          "jodorowsky",
+          "crowley",
+          "regardie",
+          "shephard",
+          "case",
+          "gray",
+          "pollack",
+          "greer",
+          "arrien",
+          "duquette",
+          "wen",
+          "chang",
+          "banzhaf",
+          "ziegler",
+          "ouspensky",
+          "shmakov",
+          "bendov",
+          "elias",
+          "kagami",
+          "xingxiu",
+          "meng",
+          "wang",
+          "sunflower"
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "g_cards",
+    "title": "牌卡星系",
+    "short": "一副牌裡藏了哪些結構",
+    "side": "right",
+    "body": [
+     "這裡的主角是 78 張牌。先認識牌的基本結構，再看後人替它加上的對應：占星、卡巴拉、數字與象徵。每一種都會標明是哪個流派的說法。"
+    ],
+    "children": [
+     {
+      "id": "structure",
+      "title": "牌的結構",
+      "short": "78 張怎麼組成",
+      "body": [
+       "一副塔羅 78 張：22 張大牌，加上 56 張小牌。小牌分四個花色，每個花色有 1 到 10 的數字牌和 4 張宮廷牌。這是牌組本身的事實，任何流派都一樣，只是名稱和順序略有不同。"
+      ],
+      "origin": {
+       "who": "牌組本身的結構",
+       "source": [
+        "structure"
+       ],
+       "confidence": "primary"
+      },
+      "enter": {
+       "mode": "grid",
+       "label": "看 78 張全貌",
+       "see": "78 張牌排成六列：上兩列是 22 張大牌，下面四列各是一個花色的 1–10 和四張宮廷牌。點一張，看它在結構裡的位置。",
+       "rows": [
+        {
+         "label": "大牌 0–10",
+         "ids": [
+          "ar00",
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar10"
+         ]
+        },
+        {
+         "label": "大牌 11–21",
+         "ids": [
+          "ar11",
+          "ar12",
+          "ar13",
+          "ar14",
+          "ar15",
+          "ar16",
+          "ar17",
+          "ar18",
+          "ar19",
+          "ar20",
+          "ar21"
+         ]
+        },
+        {
+         "label": "權杖",
+         "ids": [
+          "wa01",
+          "wa02",
+          "wa03",
+          "wa04",
+          "wa05",
+          "wa06",
+          "wa07",
+          "wa08",
+          "wa09",
+          "wa10",
+          "wapa",
+          "wakn",
+          "waqu",
+          "waki"
+         ]
+        },
+        {
+         "label": "聖杯",
+         "ids": [
+          "cu01",
+          "cu02",
+          "cu03",
+          "cu04",
+          "cu05",
+          "cu06",
+          "cu07",
+          "cu08",
+          "cu09",
+          "cu10",
+          "cupa",
+          "cukn",
+          "cuqu",
+          "cuki"
+         ]
+        },
+        {
+         "label": "寶劍",
+         "ids": [
+          "sw01",
+          "sw02",
+          "sw03",
+          "sw04",
+          "sw05",
+          "sw06",
+          "sw07",
+          "sw08",
+          "sw09",
+          "sw10",
+          "swpa",
+          "swkn",
+          "swqu",
+          "swki"
+         ]
+        },
+        {
+         "label": "錢幣",
+         "ids": [
+          "pe01",
+          "pe02",
+          "pe03",
+          "pe04",
+          "pe05",
+          "pe06",
+          "pe07",
+          "pe08",
+          "pe09",
+          "pe10",
+          "pepa",
+          "pekn",
+          "pequ",
+          "peki"
+         ]
+        }
+       ],
+       "ids": [
+        "ar00",
+        "ar01",
+        "ar02",
+        "ar03",
+        "ar04",
+        "ar05",
+        "ar06",
+        "ar07",
+        "ar08",
+        "ar09",
+        "ar10",
+        "ar11",
+        "ar12",
+        "ar13",
+        "ar14",
+        "ar15",
+        "ar16",
+        "ar17",
+        "ar18",
+        "ar19",
+        "ar20",
+        "ar21",
+        "wa01",
+        "wa02",
+        "wa03",
+        "wa04",
+        "wa05",
+        "wa06",
+        "wa07",
+        "wa08",
+        "wa09",
+        "wa10",
+        "wapa",
+        "wakn",
+        "waqu",
+        "waki",
+        "cu01",
+        "cu02",
+        "cu03",
+        "cu04",
+        "cu05",
+        "cu06",
+        "cu07",
+        "cu08",
+        "cu09",
+        "cu10",
+        "cupa",
+        "cukn",
+        "cuqu",
+        "cuki",
+        "sw01",
+        "sw02",
+        "sw03",
+        "sw04",
+        "sw05",
+        "sw06",
+        "sw07",
+        "sw08",
+        "sw09",
+        "sw10",
+        "swpa",
+        "swkn",
+        "swqu",
+        "swki",
+        "pe01",
+        "pe02",
+        "pe03",
+        "pe04",
+        "pe05",
+        "pe06",
+        "pe07",
+        "pe08",
+        "pe09",
+        "pe10",
+        "pepa",
+        "pekn",
+        "pequ",
+        "peki"
+       ]
+      },
+      "children": [
+       {
+        "id": "st_major",
+        "title": "大牌",
+        "aka": "大阿爾克那 Major Arcana",
+        "short": "22 張，從愚人到世界",
+        "body": [
+         "22 張有專屬名字和圖像的牌，編號 0 到 21。一開始它們是遊戲裡的王牌，「秘儀」（arcana）這個叫法要到 19 世紀才由克里斯蒂安帶進來。各版本的順序不完全一樣。"
+        ],
+        "origin": {
+         "who": "牌組結構；「秘儀」一詞來自 Paul Christian",
+         "when": "1870",
+         "source": [
+          "structure",
+          "bibliography_v1"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "nu_swap"
+        ],
+        "enter": {
+         "mode": "grid",
+         "label": "看 22 張大牌",
+         "see": "依編號排成兩列。點一張，看它的前後站。",
+         "rows": [
+          {
+           "label": "0–10",
+           "ids": [
+            "ar00",
+            "ar01",
+            "ar02",
+            "ar03",
+            "ar04",
+            "ar05",
+            "ar06",
+            "ar07",
+            "ar08",
+            "ar09",
+            "ar10"
+           ]
+          },
+          {
+           "label": "11–21",
+           "ids": [
+            "ar11",
+            "ar12",
+            "ar13",
+            "ar14",
+            "ar15",
+            "ar16",
+            "ar17",
+            "ar18",
+            "ar19",
+            "ar20",
+            "ar21"
+           ]
+          }
+         ],
+         "ids": [
+          "ar00",
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar10",
+          "ar11",
+          "ar12",
+          "ar13",
+          "ar14",
+          "ar15",
+          "ar16",
+          "ar17",
+          "ar18",
+          "ar19",
+          "ar20",
+          "ar21"
+         ]
+        }
+       },
+       {
+        "id": "st_minor",
+        "title": "數字牌",
+        "aka": "小牌、小阿爾克那 Minor Arcana、王牌 Ace",
+        "short": "40 張，四花色各 1–10",
+        "body": [
+         "每個花色有 1 到 10，共 40 張，其中的 1 也叫王牌。同一個數字在四個花色會有不同面貌，這是最基本的比較方法。古老牌組的數字牌只畫花色符號，偉特牌才讓每張都有場景。"
+        ],
+        "origin": {
+         "who": "牌組結構",
+         "source": [
+          "structure",
+          "rws1909"
+         ],
+         "confidence": "primary"
+        },
+        "enter": {
+         "mode": "grid",
+         "label": "看 40 張數字牌",
+         "see": "每一列一個花色，每一欄一個數字。上下對照就是同數字跨花色。",
+         "rows": [
+          {
+           "label": "權杖",
+           "ids": [
+            "wa01",
+            "wa02",
+            "wa03",
+            "wa04",
+            "wa05",
+            "wa06",
+            "wa07",
+            "wa08",
+            "wa09",
+            "wa10"
+           ]
+          },
+          {
+           "label": "聖杯",
+           "ids": [
+            "cu01",
+            "cu02",
+            "cu03",
+            "cu04",
+            "cu05",
+            "cu06",
+            "cu07",
+            "cu08",
+            "cu09",
+            "cu10"
+           ]
+          },
+          {
+           "label": "寶劍",
+           "ids": [
+            "sw01",
+            "sw02",
+            "sw03",
+            "sw04",
+            "sw05",
+            "sw06",
+            "sw07",
+            "sw08",
+            "sw09",
+            "sw10"
+           ]
+          },
+          {
+           "label": "錢幣",
+           "ids": [
+            "pe01",
+            "pe02",
+            "pe03",
+            "pe04",
+            "pe05",
+            "pe06",
+            "pe07",
+            "pe08",
+            "pe09",
+            "pe10"
+           ]
+          }
+         ],
+         "ids": [
+          "wa01",
+          "wa02",
+          "wa03",
+          "wa04",
+          "wa05",
+          "wa06",
+          "wa07",
+          "wa08",
+          "wa09",
+          "wa10",
+          "cu01",
+          "cu02",
+          "cu03",
+          "cu04",
+          "cu05",
+          "cu06",
+          "cu07",
+          "cu08",
+          "cu09",
+          "cu10",
+          "sw01",
+          "sw02",
+          "sw03",
+          "sw04",
+          "sw05",
+          "sw06",
+          "sw07",
+          "sw08",
+          "sw09",
+          "sw10",
+          "pe01",
+          "pe02",
+          "pe03",
+          "pe04",
+          "pe05",
+          "pe06",
+          "pe07",
+          "pe08",
+          "pe09",
+          "pe10"
+         ]
+        }
+       },
+       {
+        "id": "st_court",
+        "title": "宮廷牌",
+        "aka": "人物牌 Court Cards",
+        "short": "16 張人物牌",
+        "body": [
+         "每個花色四個人物：侍者、騎士、皇后、國王。各流派的對應差異很大，黃金黎明用的階級名稱和偉特牌也不同。所以這個資料庫先不把宮廷牌接到占星上，等查清楚各家對法再做。"
+        ],
+        "origin": {
+         "who": "牌組結構",
+         "source": [
+          "structure",
+          "book_t"
+         ],
+         "confidence": "primary",
+         "note": "這版 Book T 把 Knight 寫成「King of the Spirits」、King 寫成「Prince」。"
+        },
+        "enter": {
+         "mode": "grid",
+         "label": "看 16 張宮廷牌",
+         "see": "每一列一個花色，每一欄一個階級。",
+         "rows": [
+          {
+           "label": "權杖",
+           "ids": [
+            "wapa",
+            "wakn",
+            "waqu",
+            "waki"
+           ]
+          },
+          {
+           "label": "聖杯",
+           "ids": [
+            "cupa",
+            "cukn",
+            "cuqu",
+            "cuki"
+           ]
+          },
+          {
+           "label": "寶劍",
+           "ids": [
+            "swpa",
+            "swkn",
+            "swqu",
+            "swki"
+           ]
+          },
+          {
+           "label": "錢幣",
+           "ids": [
+            "pepa",
+            "pekn",
+            "pequ",
+            "peki"
+           ]
+          }
+         ],
+         "ids": [
+          "wapa",
+          "wakn",
+          "waqu",
+          "waki",
+          "cupa",
+          "cukn",
+          "cuqu",
+          "cuki",
+          "swpa",
+          "swkn",
+          "swqu",
+          "swki",
+          "pepa",
+          "pekn",
+          "pequ",
+          "peki"
+         ]
+        }
+       },
+       {
+        "id": "st_suit",
+        "title": "花色與元素",
+        "aka": "四元素",
+        "short": "火、水、風、土",
+        "body": [
+         "四個花色各配一種元素：權杖是火、聖杯是水、寶劍是風、錢幣是土。花色是牌組本來就有的，配元素則是後人加上的詮釋，這個配法是黃金黎明與偉特系的通說。也有少數牌組把權杖和寶劍對調。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "source": [
+          "reference_doc",
+          "book_t"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "ka_world",
+         "as_element"
+        ],
+        "enter": {
+         "mode": "spiral",
+         "label": "看四條花色線",
+         "see": "進階看法：四個花色各是一條往上繞的線，數字越大越高，顏色代表元素；22 張大牌排在中間的軸上。拖曳可以轉動。",
+         "ids": [
+          "wa01",
+          "wa02",
+          "wa03",
+          "wa04",
+          "wa05",
+          "wa06",
+          "wa07",
+          "wa08",
+          "wa09",
+          "wa10",
+          "cu01",
+          "cu02",
+          "cu03",
+          "cu04",
+          "cu05",
+          "cu06",
+          "cu07",
+          "cu08",
+          "cu09",
+          "cu10",
+          "sw01",
+          "sw02",
+          "sw03",
+          "sw04",
+          "sw05",
+          "sw06",
+          "sw07",
+          "sw08",
+          "sw09",
+          "sw10",
+          "pe01",
+          "pe02",
+          "pe03",
+          "pe04",
+          "pe05",
+          "pe06",
+          "pe07",
+          "pe08",
+          "pe09",
+          "pe10",
+          "wapa",
+          "wakn",
+          "waqu",
+          "waki",
+          "cupa",
+          "cukn",
+          "cuqu",
+          "cuki",
+          "swpa",
+          "swkn",
+          "swqu",
+          "swki",
+          "pepa",
+          "pekn",
+          "pequ",
+          "peki"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "astro",
+      "title": "占星對應",
+      "short": "把牌和星空接起來",
+      "body": [
+       "黃金黎明把每張大牌配一個占星符號，再把數字牌配到黃道上的一段。這樣一來，大牌和小牌就被星空串在一起。",
+       "占星不是塔羅原本就有的部分。最早把兩者系統化結合的是 1780 年代的埃特拉，今天通行的是黃金黎明的版本，這裡收的也是這個版本。"
+      ],
+      "origin": {
+       "school": "黃金黎明",
+       "school_id": "sc_gd",
+       "who": "《Book T》",
+       "when": "約 1888",
+       "source": [
+        "book_t",
+        "reference_doc"
+       ],
+       "confidence": "primary"
+      },
+      "enter": {
+       "mode": "wheel",
+       "label": "看完整黃道輪",
+       "see": "外圈星座、中圈旬、內圈行星，加上中軸的元素牌、王牌與宮廷牌。"
+      },
+      "children": [
+       {
+        "id": "as_sign",
+        "title": "星座",
+        "aka": "黃道十二宮",
+        "short": "12 張大牌對應 12 星座",
+        "body": [
+         "黃道是太陽一年在天上走過的路，分成 12 等分，就是 12 個星座。黃金黎明讓 12 張大牌各配一個星座，例如皇帝是牡羊座、力量是獅子座。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "《Book T》",
+         "when": "約 1888",
+         "source": [
+          "book_t"
+         ],
+         "confidence": "primary"
+        },
+        "links": [
+         "nu_swap",
+         "as_decan"
+        ],
+        "enter": {
+         "mode": "wheel",
+         "label": "看 12 星座牌",
+         "see": "12 張大牌排成一圈，就是黃道。",
+         "ids": [
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar11",
+          "ar13",
+          "ar14",
+          "ar15",
+          "ar17",
+          "ar18"
+         ]
+        }
+       },
+       {
+        "id": "as_planet",
+        "title": "行星",
+        "aka": "七古典行星",
+        "short": "7 張大牌對應 7 顆行星",
+        "body": [
+         "古典占星只算肉眼看得到的 7 顆：太陽、月亮、水星、金星、火星、木星、土星。黃金黎明讓 7 張大牌各配一顆，例如魔術師是水星、高塔是火星。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "《Book T》",
+         "when": "約 1888",
+         "source": [
+          "book_t"
+         ],
+         "confidence": "primary"
+        },
+        "links": [
+         "as_decan"
+        ],
+        "enter": {
+         "mode": "wheel",
+         "label": "看 7 行星牌",
+         "see": "7 張大牌，分別對應 7 顆古典行星。",
+         "ids": [
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar10",
+          "ar16",
+          "ar19",
+          "ar21"
+         ]
+        }
+       },
+       {
+        "id": "as_element",
+        "title": "元素大牌",
+        "short": "3 張大牌對應風水火",
+        "body": [
+         "22 張大牌扣掉星座的 12 張和行星的 7 張，剩下 3 張配元素：愚人是風、吊人是水、審判是火。土元素沒有獨立一張，由世界牌兼任（世界同時對應土星與土）。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "《Book T》",
+         "when": "約 1888",
+         "source": [
+          "book_t"
+         ],
+         "confidence": "primary"
+        },
+        "links": [
+         "st_suit",
+         "ka_letter"
+        ],
+        "enter": {
+         "mode": "grid",
+         "caps": "astro",
+         "label": "看 3 張元素牌",
+         "see": "愚人、吊人、審判，以及兼任土元素的世界。",
+         "rows": [
+          {
+           "label": "風・水・火",
+           "ids": [
+            "ar00",
+            "ar12",
+            "ar20"
+           ]
+          },
+          {
+           "label": "土",
+           "ids": [
+            "ar21"
+           ]
+          }
+         ],
+         "ids": [
+          "ar00",
+          "ar12",
+          "ar20",
+          "ar21"
+         ]
+        }
+       },
+       {
+        "id": "as_decan",
+        "title": "旬",
+        "aka": "decan、十度區間",
+        "short": "每張數字牌是星空的一段",
+        "body": [
+         "黃道一圈 360 度，分給 12 個星座，每座 30 度。把每座再切成 3 段，每段 10 度，就是「旬」。一圈共 36 旬，太陽每走完一旬大約 10 天。",
+         "黃金黎明把 36 旬配給 36 張數字牌（四花色的 2 到 10）。每一旬有自己的星座和主管行星，所以每張數字牌同時連到兩張大牌：一張星座牌、一張行星牌。",
+         "例如權杖二是「火星在牡羊座第一旬」，所以它連到皇帝（牡羊座）和高塔（火星）。圖譜裡「旬・星座」「旬・行星」兩種線就是這樣來的。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "配牌出自《Book T》；旬本身源自古埃及，以 36 組星星計時，希臘化時代併入黃道占星",
+         "when": "配牌約 1888；旬的源頭約公元前 2100 年",
+         "source": [
+          "book_t",
+          "wiki_decan"
+         ],
+         "confidence": "primary",
+         "note": "36 旬與牌的對應已用程式比對 Book T PDF 文字，全部一致。"
+        },
+        "examples": [
+         "wa02",
+         "pe10"
+        ],
+        "links": [
+         "as_sign",
+         "as_planet"
+        ],
+        "enter": {
+         "mode": "wheel",
+         "label": "走進 36 旬",
+         "see": "外圈星座牌、中圈 36 張數字牌、內圈行星牌。點一張數字牌，再打開右邊的「關聯」，就能看它連到哪兩張大牌。",
+         "ids": [
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar11",
+          "ar13",
+          "ar14",
+          "ar15",
+          "ar17",
+          "ar18",
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar10",
+          "ar16",
+          "ar19",
+          "ar21",
+          "wa02",
+          "wa03",
+          "wa04",
+          "pe05",
+          "pe06",
+          "pe07",
+          "sw08",
+          "sw09",
+          "sw10",
+          "cu02",
+          "cu03",
+          "cu04",
+          "wa05",
+          "wa06",
+          "wa07",
+          "pe08",
+          "pe09",
+          "pe10",
+          "sw02",
+          "sw03",
+          "sw04",
+          "cu05",
+          "cu06",
+          "cu07",
+          "wa08",
+          "wa09",
+          "wa10",
+          "pe02",
+          "pe03",
+          "pe04",
+          "sw05",
+          "sw06",
+          "sw07",
+          "cu08",
+          "cu09",
+          "cu10"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "kabbalah",
+      "title": "卡巴拉",
+      "short": "把牌放上生命之樹",
+      "body": [
+       "卡巴拉是猶太神祕傳統，塔羅用的是後來西方神祕學改造過的版本。生命之樹是它的核心圖形：10 個圓點用 22 條線連起來。",
+       "塔羅剛好有 10 個數字和 22 張大牌，神祕學家就把兩者疊在一起。這個對應是 19 世紀才加上去的，不是塔羅原本的設計。"
+      ],
+      "origin": {
+       "school": "黃金黎明",
+       "school_id": "sc_gd",
+       "who": "萊維奠基，黃金黎明完成",
+       "when": "1854–約 1888",
+       "source": [
+        "bibliography_v1",
+        "wiki_tree"
+       ],
+       "confidence": "consensus"
+      },
+      "enter": {
+       "mode": "tree",
+       "label": "看完整生命之樹",
+       "see": "最前面一層是大牌，後面四層是四個花色。可以拖曳轉動。"
+      },
+      "children": [
+       {
+        "id": "ka_sephira",
+        "title": "質點",
+        "aka": "sephira、輝耀",
+        "short": "樹上的 10 個圓點",
+        "body": [
+         "質點是生命之樹上的 10 個圓點，從最高的王冠到最低的王國，代表神聖力量逐步落到現實世界。黃金黎明讓數字 1 到 10 的牌各落在同號的質點上，所以四張數字 6 都在第 6 個質點「美」。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "配牌出自黃金黎明；質點本身來自卡巴拉傳統",
+         "source": [
+          "liber777",
+          "reference_doc"
+         ],
+         "confidence": "primary"
+        },
+        "links": [
+         "ka_path"
+        ],
+        "enter": {
+         "mode": "tree",
+         "label": "看 10 個質點",
+         "see": "生命之樹的骨架。點一個質點，看哪四張牌落在這裡。",
+         "view": {
+          "yaw": 0,
+          "pitch": 0
+         },
+         "ids": [
+          "se01",
+          "se02",
+          "se03",
+          "se04",
+          "se05",
+          "se06",
+          "se07",
+          "se08",
+          "se09",
+          "se10"
+         ]
+        }
+       },
+       {
+        "id": "ka_path",
+        "title": "路徑",
+        "short": "22 張大牌是 22 條線",
+        "body": [
+         "生命之樹上連接質點的 22 條線叫路徑。黃金黎明讓每張大牌對應一條路徑，所以每張大牌都連接兩個質點。例如愚人是第 11 條路徑，連接王冠和智慧。編號從 11 開始，因為 1 到 10 是質點本身。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "圖形沿用 Kircher 1652–54 的版本並略作調整",
+         "source": [
+          "liber777",
+          "wiki_tree"
+         ],
+         "confidence": "primary",
+         "note": "22 條路徑已和 Open 777 比對，全部一致。"
+        },
+        "links": [
+         "ka_sephira",
+         "ka_letter"
+        ],
+        "enter": {
+         "mode": "tree",
+         "label": "走進 22 條路徑",
+         "see": "22 張大牌排在樹的路徑上。點一張，它和兩端連接的質點會一起被拉出來。",
+         "view": {
+          "yaw": 0,
+          "pitch": 0
+         },
+         "ids": [
+          "se01",
+          "se02",
+          "se03",
+          "se04",
+          "se05",
+          "se06",
+          "se07",
+          "se08",
+          "se09",
+          "se10",
+          "ar00",
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar10",
+          "ar11",
+          "ar12",
+          "ar13",
+          "ar14",
+          "ar15",
+          "ar16",
+          "ar17",
+          "ar18",
+          "ar19",
+          "ar20",
+          "ar21"
+         ]
+        }
+       },
+       {
+        "id": "ka_letter",
+        "title": "希伯來字母",
+        "short": "22 個字母配 22 張大牌",
+        "body": [
+         "希伯來字母剛好 22 個，分成 3 個母字母、7 個雙音字母、12 個單音字母。這和大牌的三群對得起來：3 張元素、7 張行星、12 張星座。",
+         "最早把大牌和字母對應起來的是 1781 年的德・梅萊。後來各家對法不同，這裡收的是黃金黎明版本，它把愚人放在第一個字母 Aleph。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "想法始於德・梅萊；此處對法出自《Book T》",
+         "when": "1781；約 1888",
+         "source": [
+          "book_t",
+          "bibliography_v1"
+         ],
+         "confidence": "primary",
+         "note": "3＋7＋12 的字母分類源於猶太神祕學古籍《創造之書》，這點尚未回原典查證。"
+        },
+        "links": [
+         "as_element",
+         "as_planet",
+         "as_sign",
+         "ln_corr"
+        ],
+        "enter": {
+         "mode": "grid",
+         "label": "看字母的三群",
+         "see": "22 張大牌依字母分成三列。",
+         "rows": [
+          {
+           "label": "母字母",
+           "ids": [
+            "ar00",
+            "ar12",
+            "ar20"
+           ]
+          },
+          {
+           "label": "雙音字母",
+           "ids": [
+            "ar01",
+            "ar02",
+            "ar03",
+            "ar10",
+            "ar16",
+            "ar19",
+            "ar21"
+           ]
+          },
+          {
+           "label": "單音字母",
+           "ids": [
+            "ar04",
+            "ar05",
+            "ar06",
+            "ar07",
+            "ar08",
+            "ar09",
+            "ar11",
+            "ar13",
+            "ar14",
+            "ar15",
+            "ar17",
+            "ar18"
+           ]
+          }
+         ],
+         "ids": [
+          "ar00",
+          "ar12",
+          "ar20",
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar10",
+          "ar16",
+          "ar19",
+          "ar21",
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar11",
+          "ar13",
+          "ar14",
+          "ar15",
+          "ar17",
+          "ar18"
+         ]
+        }
+       },
+       {
+        "id": "ka_world",
+        "title": "四世界",
+        "short": "四花色是四層世界",
+        "body": [
+         "卡巴拉把存在分成四個層次：原型界、創造界、形成界、物質界。塔羅的四個花色各配一層，權杖最高、錢幣最接近現實。把四層樹疊起來，就是一個天然的立體結構。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "who": "四世界之名首見於卡巴拉文獻《Masseket Azilut》；配花色屬神祕學塔羅的通行作法",
+         "source": [
+          "wiki_atziluth",
+          "reference_doc"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "st_suit",
+         "ka_sephira"
+        ],
+        "enter": {
+         "mode": "tree",
+         "label": "看四層世界",
+         "see": "四個花色疊成四層樹。拖曳轉動，就能看出層次。",
+         "ids": [
+          "wa01",
+          "wa02",
+          "wa03",
+          "wa04",
+          "wa05",
+          "wa06",
+          "wa07",
+          "wa08",
+          "wa09",
+          "wa10",
+          "cu01",
+          "cu02",
+          "cu03",
+          "cu04",
+          "cu05",
+          "cu06",
+          "cu07",
+          "cu08",
+          "cu09",
+          "cu10",
+          "sw01",
+          "sw02",
+          "sw03",
+          "sw04",
+          "sw05",
+          "sw06",
+          "sw07",
+          "sw08",
+          "sw09",
+          "sw10",
+          "pe01",
+          "pe02",
+          "pe03",
+          "pe04",
+          "pe05",
+          "pe06",
+          "pe07",
+          "pe08",
+          "pe09",
+          "pe10"
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "id": "symbol",
+      "title": "數字與象徵",
+      "short": "現代教學與圖像觀察",
+      "body": [
+       "這一區大多是 20 世紀以後的現代讀法，或直接從牌面觀察得來，不是古典傳統。它們好用，但要知道來歷，所以都標成「現代詮釋」或「牌面觀察」。"
+      ],
+      "origin": {
+       "school": "心理與現代詮釋",
+       "school_id": "sc_psych",
+       "source": [
+        "modern_numerology",
+        "reference_doc"
+       ],
+       "confidence": "modern"
+      },
+      "children": [
+       {
+        "id": "nu_same",
+        "title": "大小牌同數字",
+        "short": "魔術師和四張王牌",
+        "body": [
+         "把大牌 1 到 10 和同數字的小牌放在一起看，例如魔術師（1）和四張王牌。這是現代教學的常用作法。"
+        ],
+        "origin": {
+         "school": "心理與現代詮釋",
+         "school_id": "sc_psych",
+         "source": [
+          "modern_numerology"
+         ],
+         "confidence": "modern"
+        },
+        "enter": {
+         "mode": "grid",
+         "label": "看同數字的牌",
+         "see": "每一欄是同一個數字，最上面是大牌。",
+         "rows": [
+          {
+           "label": "大牌",
+           "ids": [
+            "ar01",
+            "ar02",
+            "ar03",
+            "ar04",
+            "ar05",
+            "ar06",
+            "ar07",
+            "ar08",
+            "ar09",
+            "ar10"
+           ]
+          },
+          {
+           "label": "權杖",
+           "ids": [
+            "wa01",
+            "wa02",
+            "wa03",
+            "wa04",
+            "wa05",
+            "wa06",
+            "wa07",
+            "wa08",
+            "wa09",
+            "wa10"
+           ]
+          },
+          {
+           "label": "聖杯",
+           "ids": [
+            "cu01",
+            "cu02",
+            "cu03",
+            "cu04",
+            "cu05",
+            "cu06",
+            "cu07",
+            "cu08",
+            "cu09",
+            "cu10"
+           ]
+          },
+          {
+           "label": "寶劍",
+           "ids": [
+            "sw01",
+            "sw02",
+            "sw03",
+            "sw04",
+            "sw05",
+            "sw06",
+            "sw07",
+            "sw08",
+            "sw09",
+            "sw10"
+           ]
+          },
+          {
+           "label": "錢幣",
+           "ids": [
+            "pe01",
+            "pe02",
+            "pe03",
+            "pe04",
+            "pe05",
+            "pe06",
+            "pe07",
+            "pe08",
+            "pe09",
+            "pe10"
+           ]
+          }
+         ],
+         "ids": [
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar10",
+          "wa01",
+          "wa02",
+          "wa03",
+          "wa04",
+          "wa05",
+          "wa06",
+          "wa07",
+          "wa08",
+          "wa09",
+          "wa10",
+          "cu01",
+          "cu02",
+          "cu03",
+          "cu04",
+          "cu05",
+          "cu06",
+          "cu07",
+          "cu08",
+          "cu09",
+          "cu10",
+          "sw01",
+          "sw02",
+          "sw03",
+          "sw04",
+          "sw05",
+          "sw06",
+          "sw07",
+          "sw08",
+          "sw09",
+          "sw10",
+          "pe01",
+          "pe02",
+          "pe03",
+          "pe04",
+          "pe05",
+          "pe06",
+          "pe07",
+          "pe08",
+          "pe09",
+          "pe10"
+         ]
+        }
+       },
+       {
+        "id": "nu_reduce",
+        "title": "數字化約",
+        "short": "把二位數加起來",
+        "body": [
+         "把大牌的二位數相加，直到剩一位數。例如死神是 13，1＋3＝4，所以和皇帝同一家。太陽是 19，1＋9＝10，1＋0＝1，回到魔術師。這是現代數字學的讀法。"
+        ],
+        "origin": {
+         "school": "心理與現代詮釋",
+         "school_id": "sc_psych",
+         "source": [
+          "modern_numerology"
+         ],
+         "confidence": "modern",
+         "note": "第一版還沒有指定代表著作。"
+        },
+        "enter": {
+         "mode": "grid",
+         "label": "看數字家族",
+         "see": "同一欄是同一個數字家族，例如第一欄是 1、10、19。",
+         "rows": [
+          {
+           "label": "1–9",
+           "ids": [
+            "ar01",
+            "ar02",
+            "ar03",
+            "ar04",
+            "ar05",
+            "ar06",
+            "ar07",
+            "ar08",
+            "ar09"
+           ]
+          },
+          {
+           "label": "10–18",
+           "ids": [
+            "ar10",
+            "ar11",
+            "ar12",
+            "ar13",
+            "ar14",
+            "ar15",
+            "ar16",
+            "ar17",
+            "ar18"
+           ]
+          },
+          {
+           "label": "19–21",
+           "ids": [
+            "ar19",
+            "ar20",
+            "ar21"
+           ]
+          }
+         ],
+         "ids": [
+          "ar01",
+          "ar02",
+          "ar03",
+          "ar04",
+          "ar05",
+          "ar06",
+          "ar07",
+          "ar08",
+          "ar09",
+          "ar10",
+          "ar11",
+          "ar12",
+          "ar13",
+          "ar14",
+          "ar15",
+          "ar16",
+          "ar17",
+          "ar18",
+          "ar19",
+          "ar20",
+          "ar21"
+         ]
+        }
+       },
+       {
+        "id": "nu_swap",
+        "title": "力量與正義 8／11",
+        "short": "流派差異的經典例子",
+        "body": [
+         "馬賽牌是正義 8、力量 11。黃金黎明把兩張互換，讓力量（獅子座）和正義（天秤座）符合星座順序，偉特牌也跟著這樣排。同一張牌的編號會因流派而不同，這就是最好的例子。"
+        ],
+        "origin": {
+         "school": "黃金黎明",
+         "school_id": "sc_gd",
+         "source": [
+          "wiki_major",
+          "reference_doc"
+         ],
+         "confidence": "consensus"
+        },
+        "links": [
+         "sc_gd",
+         "sc_marseille",
+         "as_sign"
+        ],
+        "enter": {
+         "mode": "grid",
+         "label": "看這兩張牌",
+         "see": "力量和正義，以及它們互換的原因。",
+         "rows": [
+          {
+           "label": "偉特牌編號",
+           "ids": [
+            "ar08",
+            "ar11"
+           ]
+          }
+         ],
+         "ids": [
+          "ar08",
+          "ar11"
+         ]
+        }
+       },
+       {
+        "id": "sy_polar",
+        "title": "對偶互補",
+        "short": "太陽與月亮",
+        "body": [
+         "把意思相對或互補的牌配成一對，例如太陽與月亮、皇帝與皇后。這是現代教學常用的讀法，不是古典對應。"
+        ],
+        "origin": {
+         "school": "心理與現代詮釋",
+         "school_id": "sc_psych",
+         "source": [
+          "reference_doc"
+         ],
+         "confidence": "modern"
+        },
+        "enter": {
+         "mode": "grid",
+         "label": "看四組對偶",
+         "see": "每一列是一組對偶。",
+         "rows": [
+          {
+           "label": "日與夜",
+           "ids": [
+            "ar19",
+            "ar18"
+           ]
+          },
+          {
+           "label": "父與母",
+           "ids": [
+            "ar04",
+            "ar03"
+           ]
+          },
+          {
+           "label": "外與內",
+           "ids": [
+            "ar01",
+            "ar02"
+           ]
+          },
+          {
+           "label": "雙柱",
+           "ids": [
+            "ar05",
+            "ar02"
+           ]
+          }
+         ],
+         "ids": [
+          "ar19",
+          "ar18",
+          "ar04",
+          "ar03",
+          "ar01",
+          "ar02",
+          "ar05"
+         ]
+        }
+       },
+       {
+        "id": "sy_image",
+        "title": "圖像符號",
+        "short": "牌面上共用的符號",
+        "body": [
+         "直接看 1909 原版牌面，記錄哪些牌共用同一個符號，例如雙柱、無限符號。這不是任何流派的教義，只是牌面上看得到的事實，第一版先收 4 組當樣本。"
+        ],
+        "origin": {
+         "who": "直接觀察 1909 原版牌面",
+         "source": [
+          "rws1909",
+          "reference_doc"
+         ],
+         "confidence": "author"
+        },
+        "enter": {
+         "mode": "grid",
+         "label": "看 4 組符號",
+         "see": "每一列是一個符號和出現它的牌。",
+         "rows": [
+          {
+           "label": "雙柱",
+           "ids": [
+            "ar02",
+            "ar05",
+            "ar11"
+           ]
+          },
+          {
+           "label": "無限符號",
+           "ids": [
+            "ar01",
+            "ar08",
+            "pe02"
+           ]
+          },
+          {
+           "label": "獅子",
+           "ids": [
+            "ar08",
+            "ar10",
+            "waqu"
+           ]
+          },
+          {
+           "label": "石榴",
+           "ids": [
+            "ar02",
+            "ar03"
+           ]
+          }
+         ],
+         "ids": [
+          "ar02",
+          "ar05",
+          "ar11",
+          "ar01",
+          "ar08",
+          "pe02",
+          "ar10",
+          "waqu",
+          "ar03"
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "enter": {
+   "mode": "panorama",
+   "label": "宇宙全景",
+   "see": "以塔羅宇宙為中心：左半球是思想星系的人物與史料，越上面越早；右半球是牌卡星系的 78 張牌，大牌在上、四個花色依序往下。拖曳可以轉動，點任何一點就走進它所在的那一頁。"
+  }
+ }
+}

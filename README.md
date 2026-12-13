@@ -1,4 +1,4 @@
-# 阿爾卡納 Arcana Sky
+# 歡迎來到角爸塔羅遊戲網站（arcana.jbtarot.com）
 
 塔羅異世界的瀏覽器小遊戲。不用註冊、不用安裝，打開就能玩。
 
@@ -12,6 +12,14 @@
 - 進度、暱稱、問題和心得只存在你自己的瀏覽器裡，不會傳到任何伺服器。
 - 為了改進遊戲，遊戲會匿名記錄你怎麼玩：一個隨機的玩家編號、按了哪些按鈕、看到哪一頁、在哪裡離開，傳到作者自己的 Google 試算表。紀錄裡沒有名字、聯絡方式，也沒有你打的暱稱或問題。不想被記錄，可以在遊戲的「隱私說明」按「不要傳送我的遊玩紀錄」。
 - 字型和程式都放在這個網站裡；只有上面的遊玩紀錄和回饋表單會連到 Google。
+
+## 角爸塔羅的工具與課程（2026-12-13 從 jbtarot.com 併進來）
+
+jbtarot.com 已改成整站轉址到這裡（路徑照舊，例如 jbtarot.com/universe/ → arcana.jbtarot.com/universe/）。
+
+- 首頁三款遊戲下方：塔羅工具、塔羅課程、文章、聯絡方式——文字和連結在 `index.html` 的 `TAROT` 設定。
+- `universe/`（塔羅宇宙）、`liunian/`（流年查詢）、`handout/`（互動講義）：直接放在這裡的靜態網頁。
+- `course/`、`posts/`、`about/`、`community/`、`privacy/`、`terms/`、`_astro/`、`images/`、`js/`：由 edchriswu/chingtarot 的 Astro 原始碼產生。要改這些頁的文字，改 chingtarot 的 `src/`，執行 `npx astro build --config astro.static.mjs`，再把 `dist/` 裡這幾個資料夾複製過來。
 
 ## 檔案結構
 

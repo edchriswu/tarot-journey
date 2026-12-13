@@ -1,0 +1,699 @@
+[
+ {
+  "id": "w_marziano",
+  "title_zh": "十六神化英雄牌與說明書",
+  "title_orig": "",
+  "authors": [
+   "marziano"
+  ],
+  "year": "約 1420 年代",
+  "type": "原典",
+  "level": "L1",
+  "license_note": "原文 L1；現代英譯本 L3"
+ },
+ {
+  "id": "w_visconti",
+  "title_zh": "Visconti-Sforza 手繪塔羅",
+  "title_orig": "Visconti-Sforza",
+  "authors": [],
+  "region": "義大利",
+  "sort": 1450,
+  "year": "15 世紀中",
+  "type": "牌組",
+  "level": "L1",
+  "license_note": "牌本身 L1；博物館掃描圖依各館授權（L2）",
+  "summary": "現存最早的塔羅實物，分藏美國摩根圖書館、耶魯大學等處。"
+ },
+ {
+  "id": "w_piscina",
+  "title_zh": "塔羅牌圖像順序論",
+  "title_orig": "Discorso sopra l'ordine delle figure dei Tarocchi",
+  "authors": [
+   "piscina"
+  ],
+  "year": "1565",
+  "type": "原典",
+  "level": "L1",
+  "license_note": "原文 L1；2010 英譯注本 L3"
+ },
+ {
+  "id": "w_anon",
+  "title_zh": "匿名論",
+  "title_orig": "Anonymous Discorso",
+  "authors": [],
+  "region": "義大利",
+  "sort": 1570,
+  "year": "約與 Piscina 同期",
+  "type": "原典",
+  "level": "L1",
+  "license_note": "原文 L1",
+  "summary": "只以手稿流傳，未署名、未出版。與 Piscina 合譯為 Explaining the Tarot（2010）。"
+ },
+ {
+  "id": "w_mitelli",
+  "title_zh": "波隆那 Tarocchino 與 Mitelli 牌",
+  "title_orig": "Tarocchino di Mitelli",
+  "authors": [],
+  "region": "義大利",
+  "sort": 1660,
+  "year": "約 1660",
+  "type": "牌組",
+  "level": "L1",
+  "license_note": "牌 L1；復刻版 L3",
+  "summary": "62 張的縮減版塔羅（小牌 2–5 抽掉），女教皇、女皇被換成第二位皇帝與教皇，後來又改成「四摩爾人」。"
+ },
+ {
+  "id": "w_bologna",
+  "title_zh": "波隆那占卜牌義單",
+  "title_orig": "",
+  "authors": [],
+  "region": "義大利",
+  "sort": 1735,
+  "year": "有爭議：館方 1730–40 年代；Pratesi 1650–1750；另說 1760–1783",
+  "type": "原典",
+  "level": "L1",
+  "license_note": "原文 L1",
+  "summary": "一張紙記載 35 張波隆那塔羅的占卜關鍵詞，顯示義大利可能獨立發展出塔羅占卜。年代爭議本身值得標註。"
+ },
+ {
+  "id": "w_dodal",
+  "title_zh": "Dodal 馬賽塔羅",
+  "title_orig": "Jean Dodal",
+  "authors": [
+   "dodal"
+  ],
+  "year": "1701",
+  "type": "牌組",
+  "level": "L1"
+ },
+ {
+  "id": "w_conver",
+  "title_zh": "Conver 馬賽塔羅",
+  "title_orig": "Nicolas Conver",
+  "authors": [
+   "conver"
+  ],
+  "year": "1760",
+  "type": "牌組",
+  "level": "L1"
+ },
+ {
+  "id": "w_gebelin",
+  "title_zh": "原始世界 第 8 卷",
+  "title_orig": "Le Monde primitif",
+  "authors": [
+   "gebelin"
+  ],
+  "year": "1781",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_mellet",
+  "title_zh": "de Mellet 的塔羅論文",
+  "title_orig": "收於 Le Monde primitif 第 8 卷",
+  "authors": [
+   "mellet"
+  ],
+  "year": "1781",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_etteilla",
+  "title_zh": "Etteilla 紙牌與塔羅占卜著作",
+  "title_orig": "",
+  "authors": [
+   "etteilla"
+  ],
+  "year": "1770；1780 年代",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_levi",
+  "title_zh": "高等魔法的教義與儀式",
+  "title_orig": "Dogme et Rituel de la Haute Magie",
+  "authors": [
+   "levi"
+  ],
+  "year": "1854–1856",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_christian",
+  "title_zh": "魔法史",
+  "title_orig": "Histoire de la magie",
+  "authors": [
+   "christian"
+  ],
+  "year": "1870",
+  "type": "原典",
+  "level": "L1",
+  "license_note": "版本待查"
+ },
+ {
+  "id": "w_wirth89",
+  "title_zh": "22 張卡巴拉塔羅秘儀",
+  "title_orig": "與 Stanislas de Guaita 合作",
+  "authors": [
+   "wirth"
+  ],
+  "year": "1889",
+  "type": "牌組",
+  "level": "L1"
+ },
+ {
+  "id": "w_wirth27",
+  "title_zh": "中世紀圖像師的塔羅",
+  "title_orig": "Le Tarot des imagiers du Moyen Âge",
+  "authors": [
+   "wirth"
+  ],
+  "year": "1927",
+  "type": "教學書",
+  "level": "L1",
+  "license_note": "法文原著 L1；英譯本 L3"
+ },
+ {
+  "id": "w_papus",
+  "title_zh": "波希米亞人的塔羅",
+  "title_orig": "Le Tarot des Bohémiens",
+  "authors": [
+   "papus"
+  ],
+  "year": "1889（英譯 1896）",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_papus2",
+  "title_zh": "占卜塔羅",
+  "title_orig": "Le Tarot divinatoire",
+  "authors": [
+   "papus"
+  ],
+  "year": "1909",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_marteau",
+  "title_zh": "馬賽塔羅（Grimaud 版牌與解說）",
+  "title_orig": "Le Tarot de Marseille",
+  "authors": [
+   "marteau"
+  ],
+  "year": "牌 1930；書 1949",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_tomberg",
+  "title_zh": "塔羅 22 大秘儀冥想",
+  "title_orig": "Meditations on the Tarot",
+  "authors": [
+   "tomberg"
+  ],
+  "year": "1967 完稿；1985 英譯",
+  "type": "評論",
+  "level": "L3"
+ },
+ {
+  "id": "w_jodo1",
+  "title_zh": "馬賽牌「重建」版",
+  "title_orig": "與 Philippe Camoin 合作",
+  "authors": [
+   "jodorowsky"
+  ],
+  "year": "1997",
+  "type": "牌組",
+  "level": "L3"
+ },
+ {
+  "id": "w_jodo2",
+  "title_zh": "塔羅之道",
+  "title_orig": "La Voie du Tarot（與 Marianne Costa 合著）",
+  "authors": [
+   "jodorowsky"
+  ],
+  "year": "2004",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_mathers",
+  "title_zh": "塔羅",
+  "title_orig": "The Tarot: Its Occult Signification",
+  "authors": [
+   "mathers"
+  ],
+  "year": "1888",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_bookt",
+  "title_zh": "Book T",
+  "title_orig": "Book T: The Tarot",
+  "authors": [
+   "mathers"
+  ],
+  "year": "約 1888",
+  "type": "原典",
+  "level": "L1",
+  "license_note": "原文 L1；後世編輯本 L3",
+  "url": "https://benebellwen.com/wp-content/uploads/2013/02/mathers-and-felkin-golden-dawn-book-t-the-tarot-1888.pdf"
+ },
+ {
+  "id": "w_key",
+  "title_zh": "塔羅之鑰",
+  "title_orig": "The Key to the Tarot",
+  "authors": [
+   "waite"
+  ],
+  "year": "1909",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_pkt",
+  "title_zh": "塔羅圖解之鑰",
+  "title_orig": "The Pictorial Key to the Tarot",
+  "authors": [
+   "waite",
+   "smith"
+  ],
+  "year": "1910–1911",
+  "type": "原典",
+  "level": "L1",
+  "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot"
+ },
+ {
+  "id": "w_rws",
+  "title_zh": "偉特牌 1909 原版",
+  "title_orig": "Rider–Waite–Smith",
+  "authors": [
+   "smith",
+   "waite"
+  ],
+  "year": "1909",
+  "type": "牌組",
+  "level": "L1",
+  "license_note": "1971 年重新上色版仍受保護，不使用"
+ },
+ {
+  "id": "w_777",
+  "title_zh": "777",
+  "title_orig": "Liber 777",
+  "authors": [
+   "crowley"
+  ],
+  "year": "1909",
+  "type": "原典",
+  "level": "L1",
+  "license_note": "僅 1909 初版；1955 修訂版新增內容避開",
+  "url": "https://open777.netlify.app/"
+ },
+ {
+  "id": "w_equinox",
+  "title_zh": "《Equinox》黃金黎明塔羅內容",
+  "title_orig": "The Equinox",
+  "authors": [
+   "crowley"
+  ],
+  "year": "1912",
+  "type": "原典",
+  "level": "L1"
+ },
+ {
+  "id": "w_thoth",
+  "title_zh": "托特之書與托特牌",
+  "title_orig": "The Book of Thoth（Frieda Harris 繪）",
+  "authors": [
+   "crowley"
+  ],
+  "year": "1944",
+  "type": "教學書",
+  "level": "L3",
+  "license_note": "圖像不使用"
+ },
+ {
+  "id": "w_regardie",
+  "title_zh": "黃金黎明",
+  "title_orig": "The Golden Dawn",
+  "authors": [
+   "regardie"
+  ],
+  "year": "1937–1940",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_gameoftarot",
+  "title_zh": "塔羅遊戲",
+  "title_orig": "The Game of Tarot（與 Sylvia Mann）",
+  "authors": [
+   "dummett"
+  ],
+  "year": "1980",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_wicked",
+  "title_zh": "邪惡的一副牌",
+  "title_orig": "A Wicked Pack of Cards（Decker、Depaulis、Dummett）",
+  "authors": [
+   "dummett",
+   "depaulis"
+  ],
+  "year": "1996",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_occulthist",
+  "title_zh": "神祕學塔羅史",
+  "title_orig": "A History of the Occult Tarot（Decker、Dummett）",
+  "authors": [
+   "dummett"
+  ],
+  "year": "2002",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_shephard",
+  "title_zh": "塔羅大牌：微型宇宙",
+  "title_orig": "The Tarot Trumps: Cosmos in Miniature",
+  "authors": [
+   "shephard"
+  ],
+  "year": "1980",
+  "type": "評論",
+  "level": "L3"
+ },
+ {
+  "id": "w_mythic",
+  "title_zh": "神話塔羅",
+  "title_orig": "The Mythic Tarot（與 Juliet Sharman-Burke）",
+  "authors": [
+   "greene"
+  ],
+  "year": "1986",
+  "type": "牌組",
+  "level": "L3"
+ },
+ {
+  "id": "w_case20",
+  "title_zh": "塔羅研究導論",
+  "title_orig": "An Introduction to the Study of the Tarot",
+  "authors": [
+   "case"
+  ],
+  "year": "1920",
+  "type": "教學書",
+  "level": "L1"
+ },
+ {
+  "id": "w_case47",
+  "title_zh": "塔羅：歷代智慧之鑰",
+  "title_orig": "The Tarot: A Key to the Wisdom of the Ages",
+  "authors": [
+   "case"
+  ],
+  "year": "1947",
+  "type": "教學書",
+  "level": "L2",
+  "license_note": "台灣、歐盟已過保護期，美國狀態待查"
+ },
+ {
+  "id": "w_gray",
+  "title_zh": "塔羅完全指南",
+  "title_orig": "A Complete Guide to the Tarot",
+  "authors": [
+   "gray"
+  ],
+  "year": "1970",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_kaplan",
+  "title_zh": "塔羅百科 I–III",
+  "title_orig": "The Encyclopedia of Tarot",
+  "authors": [
+   "kaplan"
+  ],
+  "year": "1978、1986、1990",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_pollack",
+  "title_zh": "78 度的智慧",
+  "title_orig": "Seventy-Eight Degrees of Wisdom",
+  "authors": [
+   "pollack"
+  ],
+  "year": "1980、1983",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_greer",
+  "title_zh": "為自己讀塔羅",
+  "title_orig": "Tarot for Your Self",
+  "authors": [
+   "greer"
+  ],
+  "year": "1984",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_arrien",
+  "title_zh": "塔羅手冊",
+  "title_orig": "The Tarot Handbook",
+  "authors": [
+   "arrien"
+  ],
+  "year": "1987",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_duquette",
+  "title_zh": "理解克勞利的托特塔羅",
+  "title_orig": "Understanding Aleister Crowley's Thoth Tarot",
+  "authors": [
+   "duquette"
+  ],
+  "year": "2003",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_huson",
+  "title_zh": "神祕的塔羅起源",
+  "title_orig": "Mystical Origins of the Tarot",
+  "authors": [
+   "huson"
+  ],
+  "year": "2004",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_wen",
+  "title_zh": "全人塔羅",
+  "title_orig": "Holistic Tarot",
+  "authors": [
+   "wen"
+  ],
+  "year": "2015",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_chang",
+  "title_zh": "36 個秘密",
+  "title_orig": "36 Secrets",
+  "authors": [
+   "chang"
+  ],
+  "year": "2020",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_revak",
+  "title_zh": "Etteilla 及其學派對 Mathers 與 Waite 的影響",
+  "title_orig": "The Influence of Etteilla and His School on Mathers and Waite",
+  "authors": [
+   "revak"
+  ],
+  "year": "2000",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_coppock",
+  "title_zh": "36 Faces",
+  "title_orig": "36 Faces",
+  "authors": [
+   "coppock"
+  ],
+  "year": "年代待查",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_banzhaf",
+  "title_zh": "塔羅書、塔羅工作手冊等",
+  "title_orig": "",
+  "authors": [
+   "banzhaf"
+  ],
+  "year": "年代待查",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_ziegler",
+  "title_zh": "塔羅：靈魂之鏡",
+  "title_orig": "Mirror of the Soul",
+  "authors": [
+   "ziegler"
+  ],
+  "year": "1985／86",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_ouspensky",
+  "title_zh": "塔羅的象徵",
+  "title_orig": "The Symbolism of the Tarot（中譯《讀塔羅牌學英語》）",
+  "authors": [
+   "ouspensky"
+  ],
+  "year": "1913",
+  "type": "評論",
+  "level": "L1",
+  "license_note": "原著 L1；中譯本另有著作權"
+ },
+ {
+  "id": "w_shmakov",
+  "title_zh": "塔羅大秘儀",
+  "title_orig": "",
+  "authors": [
+   "shmakov"
+  ],
+  "year": "20 世紀初，待查",
+  "type": "評論",
+  "level": "待查"
+ },
+ {
+  "id": "w_cbd",
+  "title_zh": "CBD 馬賽塔羅",
+  "title_orig": "CBD Tarot de Marseille",
+  "authors": [
+   "bendov"
+  ],
+  "year": "2008–2010",
+  "type": "牌組",
+  "level": "L2",
+  "license_note": "CC BY-NC-SA 3.0：非商業、標示出處、相同授權",
+  "url": "https://www.cbdtarot.com/"
+ },
+ {
+  "id": "w_bendov",
+  "title_zh": "塔羅：開放的閱讀",
+  "title_orig": "Tarot: The Open Reading",
+  "authors": [
+   "bendov"
+  ],
+  "year": "2013",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_elias",
+  "title_zh": "Read Like the Devil 系列",
+  "title_orig": "Read Like the Devil",
+  "authors": [
+   "elias"
+  ],
+  "year": "年代待查",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_kagami",
+  "title_zh": "タロットの秘密；タロットの美術史",
+  "title_orig": "",
+  "authors": [
+   "kagami"
+  ],
+  "year": "2024 等",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_izumi",
+  "title_zh": "タロット大全：歴史から図像まで",
+  "title_orig": "",
+  "authors": [
+   "izumi"
+  ],
+  "year": "2004",
+  "type": "歷史研究",
+  "level": "L3"
+ },
+ {
+  "id": "w_xingxiu",
+  "title_zh": "塔羅解密；塔羅解密全書",
+  "title_orig": "",
+  "authors": [
+   "xingxiu"
+  ],
+  "year": "待查",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_meng",
+  "title_zh": "塔羅事典",
+  "title_orig": "",
+  "authors": [
+   "meng"
+  ],
+  "year": "2019",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_wang",
+  "title_zh": "敘事塔羅；塔羅小祕牌的故事煉金術",
+  "title_orig": "",
+  "authors": [
+   "wang"
+  ],
+  "year": "待查",
+  "type": "教學書",
+  "level": "L3"
+ },
+ {
+  "id": "w_sunflower",
+  "title_zh": "塔羅入門書（增訂版）",
+  "title_orig": "",
+  "authors": [
+   "sunflower"
+  ],
+  "year": "2016",
+  "type": "教學書",
+  "level": "L3"
+ }
+]

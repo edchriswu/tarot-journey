@@ -1,0 +1,434 @@
+{
+ "built": "2026-11-06",
+ "relation_types": [
+  {
+   "key": "decan_sign",
+   "zh": "旬・星座",
+   "from": "來自黃金黎明",
+   "guide": "as_decan",
+   "color": "#e8a24a",
+   "on": true,
+   "plain": "數字牌落在哪個星座，就連到那個星座的大牌。"
+  },
+  {
+   "key": "decan_planet",
+   "zh": "旬・行星",
+   "from": "來自黃金黎明",
+   "guide": "as_decan",
+   "color": "#f2d06b",
+   "on": true,
+   "plain": "數字牌由哪顆行星主管，就連到那顆行星的大牌。"
+  },
+  {
+   "key": "tree_path",
+   "zh": "生命之樹路徑",
+   "from": "來自黃金黎明",
+   "guide": "ka_path",
+   "color": "#b392f0",
+   "on": true,
+   "plain": "每張大牌是一條路徑，連接樹上兩個質點。"
+  },
+  {
+   "key": "numbering_variant",
+   "zh": "流派編號互換",
+   "from": "來自黃金黎明",
+   "guide": "nu_swap",
+   "color": "#ef8fa8",
+   "on": true,
+   "plain": "力量與正義的 8／11，馬賽牌和黃金黎明相反。"
+  },
+  {
+   "key": "same_number",
+   "zh": "同數字跨花色",
+   "from": "牌組本身的結構",
+   "guide": "st_minor",
+   "color": "#6ab0de",
+   "on": true,
+   "plain": "同一個數字在四個花色的樣子。"
+  },
+  {
+   "key": "same_rank",
+   "zh": "同階級跨花色",
+   "from": "牌組本身的結構",
+   "guide": "st_court",
+   "color": "#6ab0de",
+   "on": true,
+   "plain": "四張侍者、騎士、皇后或國王。"
+  },
+  {
+   "key": "same_suit",
+   "zh": "同花色相鄰",
+   "from": "牌組本身的結構",
+   "guide": "st_suit",
+   "color": "#8e9bb5",
+   "on": false,
+   "plain": "同一花色裡前後相鄰的兩張。"
+  },
+  {
+   "key": "major_sequence",
+   "zh": "大牌序列",
+   "from": "牌組本身的結構",
+   "guide": "st_major",
+   "color": "#8e9bb5",
+   "on": false,
+   "plain": "大牌 0 到 21 的前一站和後一站。"
+  },
+  {
+   "key": "major_number",
+   "zh": "大小牌同數字",
+   "from": "現代教學",
+   "guide": "nu_same",
+   "color": "#7fc7a6",
+   "on": true,
+   "plain": "大牌 1–10 和同數字的四張小牌。"
+  },
+  {
+   "key": "numerology",
+   "zh": "數字化約",
+   "from": "現代教學",
+   "guide": "nu_reduce",
+   "color": "#7fc7a6",
+   "on": false,
+   "plain": "二位數相加，歸到同一個數字家族。"
+  },
+  {
+   "key": "polarity",
+   "zh": "對偶互補",
+   "from": "現代教學",
+   "guide": "sy_polar",
+   "color": "#ef8fa8",
+   "on": true,
+   "plain": "意思相對或互補的一對牌。"
+  },
+  {
+   "key": "symbol",
+   "zh": "圖像符號共現",
+   "from": "1909 牌面觀察",
+   "guide": "sy_image",
+   "color": "#f08d6e",
+   "on": true,
+   "plain": "牌面上出現同一個符號，例如雙柱。"
+  }
+ ],
+ "lineage_legend": [
+  [
+   "實線",
+   "有根據的關係：原典有寫、普遍說法或現代研究。",
+   "solid"
+  ],
+  [
+   "虛線",
+   "還沒查證的關係，不代表定論。",
+   "dash"
+  ],
+  [
+   "金色箭頭",
+   "你正在看的那條線，箭頭指向受影響的一方。",
+   "gold"
+  ],
+  [
+   "圓角框",
+   "人物。",
+   "person"
+  ],
+  [
+   "虛線框",
+   "沒有作者的史料或牌組。",
+   "doc"
+  ]
+ ],
+ "schools": {
+  "rws": "偉特牌結構",
+  "golden_dawn": "黃金黎明",
+  "modern": "現代",
+  "marseille": "馬賽",
+  "author": "牌面觀察"
+ },
+ "confidences": {
+  "primary": {
+   "zh": "原典有寫",
+   "tone": "solid",
+   "about": "原始文獻裡白紙黑字寫著。"
+  },
+  "consensus": {
+   "zh": "普遍說法",
+   "tone": "solid",
+   "about": "研究者或塔羅圈普遍接受的說法。"
+  },
+  "modern": {
+   "zh": "現代讀法",
+   "tone": "soft",
+   "about": "現代才出現的讀法或估算，不是古典傳統。"
+  },
+  "author": {
+   "zh": "看牌面得出",
+   "tone": "soft",
+   "about": "直接看 1909 牌面記錄到的現象。"
+  },
+  "derived": {
+   "zh": "程式計算",
+   "tone": "soft",
+   "about": "由程式計算得來。"
+  },
+  "to_verify": {
+   "zh": "還沒查證",
+   "tone": "warn",
+   "about": "還沒回原始資料確認，不代表定論。"
+  },
+  "publisher": {
+   "zh": "出版社介紹",
+   "tone": "soft",
+   "about": "出版社自己的文案，沒有獨立查證。"
+  }
+ },
+ "levels": {
+  "L1": "公有領域，可引原文",
+  "L2": "開放授權或狀態待確認",
+  "L3": "有著作權，只做介紹",
+  "待查": "著作權狀態待查"
+ },
+ "notes": {
+  "waite_meaning": "這是偉特 1910–11 年《塔羅圖解之鑰》寫的占卜牌義，用詞比較古老，和今天入門書常見的讀法不一定相同。",
+  "waite_meaning_link": "ln_meaning",
+  "court_no_relation": "宮廷牌對應元素與星座的方式各家不一，所以目前先不接進占星，也還沒有關聯牌。"
+ },
+ "regions": [
+  "義大利",
+  "法國",
+  "英國",
+  "美國",
+  "德語圈",
+  "其他",
+  "日本",
+  "台灣"
+ ],
+ "sephiroth": [
+  {
+   "id": "se01",
+   "n": 1,
+   "zh": "王冠",
+   "en": "Kether"
+  },
+  {
+   "id": "se02",
+   "n": 2,
+   "zh": "智慧",
+   "en": "Chokmah"
+  },
+  {
+   "id": "se03",
+   "n": 3,
+   "zh": "理解",
+   "en": "Binah"
+  },
+  {
+   "id": "se04",
+   "n": 4,
+   "zh": "慈悲",
+   "en": "Chesed"
+  },
+  {
+   "id": "se05",
+   "n": 5,
+   "zh": "嚴厲",
+   "en": "Geburah"
+  },
+  {
+   "id": "se06",
+   "n": 6,
+   "zh": "美",
+   "en": "Tiphareth"
+  },
+  {
+   "id": "se07",
+   "n": 7,
+   "zh": "勝利",
+   "en": "Netzach"
+  },
+  {
+   "id": "se08",
+   "n": 8,
+   "zh": "榮耀",
+   "en": "Hod"
+  },
+  {
+   "id": "se09",
+   "n": 9,
+   "zh": "基礎",
+   "en": "Yesod"
+  },
+  {
+   "id": "se10",
+   "n": 10,
+   "zh": "王國",
+   "en": "Malkuth"
+  }
+ ],
+ "signs": [
+  {
+   "key": "aries",
+   "zh": "牡羊座",
+   "glyph": "♈",
+   "major": "ar04",
+   "element": "fire"
+  },
+  {
+   "key": "taurus",
+   "zh": "金牛座",
+   "glyph": "♉",
+   "major": "ar05",
+   "element": "earth"
+  },
+  {
+   "key": "gemini",
+   "zh": "雙子座",
+   "glyph": "♊",
+   "major": "ar06",
+   "element": "air"
+  },
+  {
+   "key": "cancer",
+   "zh": "巨蟹座",
+   "glyph": "♋",
+   "major": "ar07",
+   "element": "water"
+  },
+  {
+   "key": "leo",
+   "zh": "獅子座",
+   "glyph": "♌",
+   "major": "ar08",
+   "element": "fire"
+  },
+  {
+   "key": "virgo",
+   "zh": "處女座",
+   "glyph": "♍",
+   "major": "ar09",
+   "element": "earth"
+  },
+  {
+   "key": "libra",
+   "zh": "天秤座",
+   "glyph": "♎",
+   "major": "ar11",
+   "element": "air"
+  },
+  {
+   "key": "scorpio",
+   "zh": "天蠍座",
+   "glyph": "♏",
+   "major": "ar13",
+   "element": "water"
+  },
+  {
+   "key": "sagittarius",
+   "zh": "射手座",
+   "glyph": "♐",
+   "major": "ar14",
+   "element": "fire"
+  },
+  {
+   "key": "capricorn",
+   "zh": "摩羯座",
+   "glyph": "♑",
+   "major": "ar15",
+   "element": "earth"
+  },
+  {
+   "key": "aquarius",
+   "zh": "水瓶座",
+   "glyph": "♒",
+   "major": "ar17",
+   "element": "air"
+  },
+  {
+   "key": "pisces",
+   "zh": "雙魚座",
+   "glyph": "♓",
+   "major": "ar18",
+   "element": "water"
+  }
+ ],
+ "planets": {
+  "mercury": {
+   "zh": "水星",
+   "glyph": "☿",
+   "major": "ar01"
+  },
+  "moon": {
+   "zh": "月亮",
+   "glyph": "☽",
+   "major": "ar02"
+  },
+  "venus": {
+   "zh": "金星",
+   "glyph": "♀",
+   "major": "ar03"
+  },
+  "jupiter": {
+   "zh": "木星",
+   "glyph": "♃",
+   "major": "ar10"
+  },
+  "mars": {
+   "zh": "火星",
+   "glyph": "♂",
+   "major": "ar16"
+  },
+  "sun": {
+   "zh": "太陽",
+   "glyph": "☉",
+   "major": "ar19"
+  },
+  "saturn": {
+   "zh": "土星",
+   "glyph": "♄",
+   "major": "ar21"
+  }
+ },
+ "suits": [
+  {
+   "key": "wa",
+   "suit": "wands",
+   "zh": "權杖",
+   "short": "杖",
+   "en": "Wands",
+   "element": "fire",
+   "world": "原型界 Atziluth"
+  },
+  {
+   "key": "cu",
+   "suit": "cups",
+   "zh": "聖杯",
+   "short": "杯",
+   "en": "Cups",
+   "element": "water",
+   "world": "創造界 Briah"
+  },
+  {
+   "key": "sw",
+   "suit": "swords",
+   "zh": "寶劍",
+   "short": "劍",
+   "en": "Swords",
+   "element": "air",
+   "world": "形成界 Yetzirah"
+  },
+  {
+   "key": "pe",
+   "suit": "pentacles",
+   "zh": "錢幣",
+   "short": "五角",
+   "en": "Pentacles",
+   "element": "earth",
+   "world": "物質界 Assiah"
+  }
+ ],
+ "elements": {
+  "fire": "火",
+  "water": "水",
+  "air": "風",
+  "earth": "土"
+ }
+}

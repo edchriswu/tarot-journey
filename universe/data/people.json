@@ -1,0 +1,703 @@
+[
+ {
+  "id": "marziano",
+  "zh": "馬爾齊亞諾",
+  "orig": "Marziano da Tortona",
+  "region": "義大利",
+  "year": 1420,
+  "year_label": "約 1420 年代",
+  "role": "米蘭公爵秘書",
+  "summary": "受米蘭公爵委託設計「十六神化英雄」紙牌，四花色 1–10 加一組圖像牌，結構與後來的塔羅相同。",
+  "works": [
+   "w_marziano"
+  ]
+ },
+ {
+  "id": "piscina",
+  "zh": "皮希納",
+  "orig": "Francesco Piscina",
+  "region": "義大利",
+  "year": 1565,
+  "year_label": "1565",
+  "role": "法律系學生",
+  "summary": "皮埃蒙特的年輕法律系學生，寫出被視為第一本印刷出版的塔羅專論，從道德寓意解讀大牌順序。",
+  "works": [
+   "w_piscina"
+  ]
+ },
+ {
+  "id": "pratesi",
+  "zh": "普拉特西",
+  "orig": "Franco Pratesi",
+  "region": "義大利",
+  "year": 1986,
+  "year_label": "1986–2013",
+  "role": "紙牌史研究者",
+  "summary": "長年在佛羅倫斯、波隆那檔案館挖掘史料，發現 Piscina 與匿名論、波隆那占卜單、Marziano 原書等關鍵文獻。",
+  "works": []
+ },
+ {
+  "id": "vitali",
+  "zh": "維塔利",
+  "orig": "Andrea Vitali",
+  "region": "義大利",
+  "year": 1986,
+  "year_label": "1986 起",
+  "role": "圖像學研究者",
+  "summary": "Le Tarot 文化協會（法恩札）的主事者，從中世紀與文藝復興藝術逐張考證大牌的原始意義。",
+  "works": []
+ },
+ {
+  "id": "berti",
+  "zh": "貝爾蒂",
+  "orig": "Giordano Berti",
+  "region": "義大利",
+  "year": 1995,
+  "year_label": "1995",
+  "role": "出版與研究",
+  "summary": "義大利塔羅史的出版推手，1995 年重印 Piscina 並作序，也出版 Mitelli 牌復刻。",
+  "works": []
+ },
+ {
+  "id": "dodal",
+  "zh": "多達爾",
+  "orig": "Jean Dodal",
+  "region": "法國",
+  "year": 1701,
+  "year_label": "1701",
+  "role": "牌匠（里昂）",
+  "summary": "製作最完整的早期馬賽式牌組之一，常用於比對版本差異。",
+  "works": [
+   "w_dodal"
+  ]
+ },
+ {
+  "id": "conver",
+  "zh": "孔韋爾",
+  "orig": "Nicolas Conver",
+  "region": "法國",
+  "year": 1760,
+  "year_label": "1760",
+  "role": "牌匠（馬賽）",
+  "summary": "1760 年的版本成為馬賽牌的標準樣式，後世大多數馬賽復刻都以它為底本。",
+  "works": [
+   "w_conver"
+  ]
+ },
+ {
+  "id": "etteilla",
+  "zh": "埃特拉",
+  "orig": "Etteilla（Jean-Baptiste Alliette）",
+  "region": "法國",
+  "year": 1770,
+  "year_label": "1770 起",
+  "role": "占卜師",
+  "summary": "第一位以占卜為業的塔羅師，最早系統化結合塔羅與占星，並推出占卜專用塔羅。",
+  "works": [
+   "w_etteilla"
+  ]
+ },
+ {
+  "id": "gebelin",
+  "zh": "庫爾・德・熱伯蘭",
+  "orig": "Antoine Court de Gébelin",
+  "region": "法國",
+  "year": 1781,
+  "year_label": "1781",
+  "role": "學者",
+  "summary": "在《原始世界》第 8 卷宣稱大牌是埃及象形文字。這個說法沒有史料證據，卻開啟了整個神祕學塔羅傳統。",
+  "works": [
+   "w_gebelin"
+  ]
+ },
+ {
+  "id": "mellet",
+  "zh": "德・梅萊伯爵",
+  "orig": "Comte de Mellet",
+  "region": "法國",
+  "year": 1781,
+  "year_label": "1781",
+  "role": "論文作者",
+  "summary": "第一次把 22 張大牌對應 22 個希伯來字母，並稱塔羅為「透特之書」；文中也有最早公開的塔羅牌陣。",
+  "works": [
+   "w_mellet"
+  ]
+ },
+ {
+  "id": "levi",
+  "zh": "埃利法斯・萊維",
+  "orig": "Éliphas Lévi",
+  "region": "法國",
+  "year": 1854,
+  "year_label": "1854–1856",
+  "role": "魔法學作家",
+  "summary": "把塔羅與卡巴拉、魔法正式綁在一起，影響黃金黎明與法國神祕學派。",
+  "works": [
+   "w_levi"
+  ]
+ },
+ {
+  "id": "christian",
+  "zh": "保羅・克里斯蒂安",
+  "orig": "Paul Christian",
+  "region": "法國",
+  "year": 1870,
+  "year_label": "1870",
+  "role": "作家",
+  "summary": "以「秘儀」（arcana）稱呼塔羅，是埃及式塔羅敘事的重要推手。",
+  "todo": "L1 判定的版本待查",
+  "works": [
+   "w_christian"
+  ]
+ },
+ {
+  "id": "wirth",
+  "zh": "奧斯瓦爾德・維爾特",
+  "orig": "Oswald Wirth",
+  "region": "法國",
+  "year": 1889,
+  "year_label": "1889（1943 卒）",
+  "role": "畫家、神祕學者",
+  "summary": "瑞士人。與 de Guaita 做出只有 22 張大牌的神祕學塔羅；1927 年的著作總結一生研究，融合煉金術、共濟會、玫瑰十字與埃及傳統。",
+  "works": [
+   "w_wirth89",
+   "w_wirth27"
+  ]
+ },
+ {
+  "id": "papus",
+  "zh": "帕普斯",
+  "orig": "Papus（Gérard Encausse）",
+  "region": "法國",
+  "year": 1889,
+  "year_label": "1889（1916 卒）",
+  "role": "神祕學作家",
+  "summary": "《波希米亞人的塔羅》建立法國神祕學派的卡巴拉與數字體系，書中附 Wirth 牌圖。",
+  "works": [
+   "w_papus",
+   "w_papus2"
+  ]
+ },
+ {
+  "id": "marteau",
+  "zh": "馬爾托",
+  "orig": "Paul Marteau",
+  "region": "法國",
+  "year": 1930,
+  "year_label": "牌 1930；書 1949",
+  "role": "出版商",
+  "summary": "Grimaud 版馬賽牌長期被當成「標準馬賽牌」，著作強調顏色、手勢、數字的象徵。底本來源有爭議。",
+  "works": [
+   "w_marteau"
+  ]
+ },
+ {
+  "id": "tomberg",
+  "zh": "湯伯格",
+  "orig": "Valentin Tomberg",
+  "region": "法國",
+  "year": 1967,
+  "year_label": "1967 完稿",
+  "role": "基督教神祕主義者",
+  "summary": "俄裔作者，以法文匿名寫下《塔羅 22 大秘儀冥想》，以馬賽牌大牌為冥想入口，談基督教赫密士主義。",
+  "works": [
+   "w_tomberg"
+  ]
+ },
+ {
+  "id": "depaulis",
+  "zh": "德波利",
+  "orig": "Thierry Depaulis",
+  "region": "法國",
+  "year": 1996,
+  "year_label": "1996 等",
+  "role": "紙牌史學者",
+  "summary": "法國紙牌史學者，Dummett 學術圈的核心成員。",
+  "works": [
+   "w_wicked"
+  ]
+ },
+ {
+  "id": "jodorowsky",
+  "zh": "尤杜洛斯基",
+  "orig": "Alejandro Jodorowsky",
+  "region": "法國",
+  "year": 1997,
+  "year_label": "1997",
+  "role": "導演、作家",
+  "summary": "與 Philippe Camoin 用電腦比對古版「重建」馬賽牌，掀起 1990 年代馬賽牌復興；「還原原貌」的說法受到歷史研究者質疑。",
+  "works": [
+   "w_jodo1",
+   "w_jodo2"
+  ]
+ },
+ {
+  "id": "mathers",
+  "zh": "馬瑟斯",
+  "orig": "S. L. MacGregor Mathers",
+  "region": "英國",
+  "year": 1888,
+  "year_label": "1888（1918 卒）",
+  "role": "黃金黎明創始人",
+  "summary": "黃金黎明創始人之一。1888 年的占卜小冊牌義多承自 Etteilla 一系；Book T 是現代塔羅對應體系的源頭。",
+  "works": [
+   "w_mathers",
+   "w_bookt"
+  ]
+ },
+ {
+  "id": "waite",
+  "zh": "偉特",
+  "orig": "A. E. Waite",
+  "region": "英國",
+  "year": 1909,
+  "year_label": "1909–1911（1942 卒）",
+  "role": "神祕學作家",
+  "summary": "指導偉特牌的繪製，並寫下官方解說《塔羅之鑰》與《塔羅圖解之鑰》。",
+  "works": [
+   "w_key",
+   "w_pkt",
+   "w_rws"
+  ]
+ },
+ {
+  "id": "smith",
+  "zh": "史密斯",
+  "orig": "Pamela Colman Smith",
+  "region": "英國",
+  "year": 1909,
+  "year_label": "1909（1951 卒）",
+  "role": "畫家",
+  "summary": "繪製偉特牌全 78 張牌面。本資料庫的牌圖都使用 1909 原版。",
+  "works": [
+   "w_pkt",
+   "w_rws"
+  ]
+ },
+ {
+  "id": "crowley",
+  "zh": "克勞利",
+  "orig": "Aleister Crowley",
+  "region": "英國",
+  "year": 1909,
+  "year_label": "1909（1947 卒）",
+  "role": "神祕學作家",
+  "summary": "《777》整理卡巴拉對照總表；1912 年在《Equinox》公開黃金黎明塔羅內容；後與 Frieda Harris 完成托特牌。",
+  "works": [
+   "w_777",
+   "w_equinox",
+   "w_thoth"
+  ]
+ },
+ {
+  "id": "regardie",
+  "zh": "雷加迪",
+  "orig": "Israel Regardie",
+  "region": "英國",
+  "year": 1937,
+  "year_label": "1937–1940",
+  "role": "神祕學作家",
+  "summary": "把黃金黎明教材公開出版，其中包含 Book T 內容。",
+  "works": [
+   "w_regardie"
+  ]
+ },
+ {
+  "id": "dummett",
+  "zh": "達米特",
+  "orig": "Michael Dummett",
+  "region": "英國",
+  "year": 1980,
+  "year_label": "1980",
+  "role": "牛津邏輯學教授",
+  "summary": "《塔羅遊戲》是學術塔羅史的奠基作，以檔案證明塔羅當了三百多年的紙牌遊戲，才被神祕學挪用。",
+  "works": [
+   "w_gameoftarot",
+   "w_wicked",
+   "w_occulthist"
+  ]
+ },
+ {
+  "id": "shephard",
+  "zh": "謝帕德",
+  "orig": "John Shephard",
+  "region": "英國",
+  "year": 1980,
+  "year_label": "1980",
+  "role": "作家",
+  "summary": "分析 22 張大牌的結構與象徵。",
+  "works": [
+   "w_shephard"
+  ]
+ },
+ {
+  "id": "greene",
+  "zh": "葛林",
+  "orig": "Liz Greene",
+  "region": "英國",
+  "year": 1986,
+  "year_label": "1986",
+  "role": "占星與心理學作家",
+  "summary": "與 Juliet Sharman-Burke 以希臘神話重新詮釋整副牌，並結合榮格心理學。",
+  "works": [
+   "w_mythic"
+  ]
+ },
+ {
+  "id": "revak",
+  "zh": "雷瓦克",
+  "orig": "James W. Revak",
+  "region": "美國",
+  "year": 2000,
+  "year_label": "2000",
+  "role": "研究者",
+  "summary": "逐條比對 Etteilla、Mathers、Waite 的牌義；另有 Etteilla 占星整合研究（2003，與 Elizabeth Hazel 合著）。",
+  "works": [
+   "w_revak"
+  ]
+ },
+ {
+  "id": "case",
+  "zh": "凱斯",
+  "orig": "Paul Foster Case",
+  "region": "美國",
+  "year": 1916,
+  "year_label": "1916（1954 卒）",
+  "role": "BOTA 創辦人",
+  "summary": "1922 年創立函授神祕學校 BOTA，強調塔羅是冥想工具；公開黃金黎明的希伯來字母對應，並提出「空間立方體」模型。",
+  "works": [
+   "w_case20",
+   "w_case47"
+  ]
+ },
+ {
+  "id": "gray",
+  "zh": "伊登・葛雷",
+  "orig": "Eden Gray",
+  "region": "美國",
+  "year": 1970,
+  "year_label": "1970",
+  "role": "作家",
+  "summary": "1960–70 年代普及偉特牌的推手。",
+  "works": [
+   "w_gray"
+  ]
+ },
+ {
+  "id": "kaplan",
+  "zh": "卡普蘭",
+  "orig": "Stuart R. Kaplan",
+  "region": "美國",
+  "year": 1972,
+  "year_label": "1972 起",
+  "role": "U.S. Games 創辦人",
+  "summary": "《塔羅百科》收錄大量歷史牌組圖像，是研究牌組演變的工具書。",
+  "works": [
+   "w_kaplan"
+  ]
+ },
+ {
+  "id": "pollack",
+  "zh": "瑞秋・波拉克",
+  "orig": "Rachel Pollack",
+  "region": "美國",
+  "year": 1980,
+  "year_label": "1980（1945–2023）",
+  "role": "作家",
+  "summary": "《78 度的智慧》推動 1980 年代塔羅復興，結合神話與神祕學傳統逐張深入象徵，是心理學派的代表。",
+  "works": [
+   "w_pollack"
+  ]
+ },
+ {
+  "id": "greer",
+  "zh": "瑪莉・葛瑞爾",
+  "orig": "Mary K. Greer",
+  "region": "美國",
+  "year": 1984,
+  "year_label": "1984",
+  "role": "作家",
+  "summary": "《為自己讀塔羅》以練習簿形式主張塔羅是個人轉化與自我覺察的工具；亦著有《黃金黎明的女性們》。",
+  "works": [
+   "w_greer"
+  ]
+ },
+ {
+  "id": "arrien",
+  "zh": "阿瑞恩",
+  "orig": "Angeles Arrien",
+  "region": "美國",
+  "year": 1987,
+  "year_label": "1987",
+  "role": "人類學家",
+  "summary": "以跨文化原型解讀托特牌，把塔羅視為視覺象徵地圖。",
+  "works": [
+   "w_arrien"
+  ]
+ },
+ {
+  "id": "duquette",
+  "zh": "杜奎特",
+  "orig": "Lon Milo DuQuette",
+  "region": "美國",
+  "year": 2003,
+  "year_label": "2003",
+  "role": "作家",
+  "summary": "用淺白幽默的方式解說托特牌與卡巴拉，是托特入門書（有中譯本）。",
+  "works": [
+   "w_duquette"
+  ]
+ },
+ {
+  "id": "huson",
+  "zh": "赫森",
+  "orig": "Paul Huson",
+  "region": "美國",
+  "year": 2004,
+  "year_label": "2004",
+  "role": "作家",
+  "summary": "《神祕的塔羅起源》逐張追溯牌圖與牌義的歷史源頭。",
+  "works": [
+   "w_huson"
+  ]
+ },
+ {
+  "id": "place",
+  "zh": "普雷斯",
+  "orig": "Robert M. Place",
+  "region": "美國",
+  "year": 2005,
+  "year_label": "年代待查",
+  "role": "藝術家、研究者",
+  "summary": "兼具藝術家與歷史研究者身分；據 de Mellet 論文設計「第一副神祕學塔羅」，也重建 Marziano 牌。",
+  "todo": "代表作年代待查",
+  "works": []
+ },
+ {
+  "id": "bunning",
+  "zh": "邦寧",
+  "orig": "Joan Bunning",
+  "region": "美國",
+  "year": 1995,
+  "year_label": "年代待查",
+  "role": "線上教學",
+  "summary": "「Learning the Tarot」是最早期的免費線上塔羅課程之一。",
+  "todo": "課程年代待查",
+  "works": []
+ },
+ {
+  "id": "enriquez",
+  "zh": "恩里克斯",
+  "orig": "Enrique Enriquez",
+  "region": "美國",
+  "year": 2011,
+  "year_label": "年代待查",
+  "role": "作家",
+  "summary": "馬賽牌「視覺押韻」讀牌法，把牌當詩與圖像語言來讀。",
+  "todo": "《Tarology》年代待查",
+  "works": []
+ },
+ {
+  "id": "wen",
+  "zh": "班內貝爾・溫",
+  "orig": "Benebell Wen",
+  "region": "美國",
+  "year": 2015,
+  "year_label": "2015",
+  "role": "作家",
+  "summary": "《全人塔羅》是近 900 頁的綜合教本，以心理學與理性角度看待塔羅。",
+  "works": [
+   "w_wen"
+  ]
+ },
+ {
+  "id": "chang",
+  "zh": "蘇珊・張",
+  "orig": "T. Susan Chang",
+  "region": "美國",
+  "year": 2020,
+  "year_label": "2020",
+  "role": "作家",
+  "summary": "《36 個秘密》專論小牌與 36 旬，《Tarot Correspondences》整理四大對應系統。",
+  "works": [
+   "w_chang"
+  ]
+ },
+ {
+  "id": "coppock",
+  "zh": "柯波克",
+  "orig": "Austin Coppock",
+  "region": "美國",
+  "year": 2014,
+  "year_label": "年代待查",
+  "role": "占星師",
+  "summary": "《36 Faces》談旬的歷史、占星與魔法，附大量對照表。",
+  "todo": "出版年待查",
+  "works": [
+   "w_coppock"
+  ]
+ },
+ {
+  "id": "banzhaf",
+  "zh": "班茲哈夫",
+  "orig": "Hajo Banzhaf",
+  "region": "德語圈",
+  "year": 1990,
+  "year_label": "1949–2009；代表作年代待查",
+  "role": "作家",
+  "summary": "共 17 本占星與塔羅書，以表格化、易上手的偉特牌教學著稱。",
+  "todo": "代表作年代待查",
+  "works": [
+   "w_banzhaf"
+  ]
+ },
+ {
+  "id": "ziegler",
+  "zh": "齊格勒",
+  "orig": "Gerd B. Ziegler",
+  "region": "德語圈",
+  "year": 1985,
+  "year_label": "1985／86",
+  "role": "作家",
+  "summary": "《塔羅：靈魂之鏡》被稱為第一本克勞利托特牌手冊，心理與靈性取向。",
+  "works": [
+   "w_ziegler"
+  ]
+ },
+ {
+  "id": "ouspensky",
+  "zh": "鄔斯賓斯基",
+  "orig": "P. D. Ouspensky",
+  "region": "其他",
+  "year": 1913,
+  "year_label": "1913",
+  "role": "哲學家（俄國）",
+  "summary": "《塔羅的象徵》以冥想散文詩的方式描寫大牌，已有中英對照譯本。",
+  "works": [
+   "w_ouspensky"
+  ]
+ },
+ {
+  "id": "shmakov",
+  "zh": "什馬科夫",
+  "orig": "Vladimir Shmakov",
+  "region": "其他",
+  "year": 1916,
+  "year_label": "20 世紀初，年代待查",
+  "role": "作家（俄國）",
+  "summary": "著有《塔羅大秘儀》。據研究，Tomberg 的寫法受其影響。",
+  "todo": "出版年與著作權狀態待查",
+  "works": [
+   "w_shmakov"
+  ]
+ },
+ {
+  "id": "bendov",
+  "zh": "班多夫",
+  "orig": "Yoav Ben-Dov",
+  "region": "其他",
+  "year": 2008,
+  "year_label": "2008–2010（2016 卒）",
+  "role": "物理學博士（以色列）",
+  "summary": "師從 Jodorowsky，依 1760 Conver 版重繪 CBD 馬賽塔羅，並以 CC BY-NC-SA 3.0 釋出，寫了第一本希伯來文塔羅書。",
+  "works": [
+   "w_cbd",
+   "w_bendov"
+  ]
+ },
+ {
+  "id": "elias",
+  "zh": "伊利亞斯",
+  "orig": "Camelia Elias",
+  "region": "其他",
+  "year": 2014,
+  "year_label": "年代待查",
+  "role": "作家（丹麥）",
+  "summary": "「Read Like the Devil」系列，民間紙牌占卜取向，讀牌直接、犀利。",
+  "todo": "系列年代待查",
+  "works": [
+   "w_elias"
+  ]
+ },
+ {
+  "id": "kagami",
+  "zh": "鏡龍司",
+  "orig": "鏡リュウジ",
+  "region": "日本",
+  "year": 2000,
+  "year_label": "1968 生；2024 美術史雙書",
+  "role": "心理占星研究家、翻譯家",
+  "summary": "融合最新歷史研究、圖像文化背景與榮格心理學，是日本塔羅的代表人物。",
+  "todo": "最早塔羅著作年代待查",
+  "works": [
+   "w_kagami"
+  ]
+ },
+ {
+  "id": "izumi",
+  "zh": "伊泉龍一",
+  "orig": "伊泉龍一",
+  "region": "日本",
+  "year": 2004,
+  "year_label": "2004",
+  "role": "作家、監修",
+  "summary": "《タロット大全》是日文世界少見、從歷史與圖像學系統整理塔羅的大部頭著作。",
+  "works": [
+   "w_izumi"
+  ]
+ },
+ {
+  "id": "xingxiu",
+  "zh": "星宿老師（林樂卿）",
+  "orig": "",
+  "region": "台灣",
+  "year": 2003,
+  "year_label": "年代待查",
+  "role": "作者（出版社介紹）",
+  "summary": "《塔羅解密》、《塔羅解密全書》。出版社介紹：台灣早期推廣塔羅教學的先驅，以偉特牌逐張解析符號與占卜應用。",
+  "todo": "出版年待查",
+  "works": [
+   "w_xingxiu"
+  ]
+ },
+ {
+  "id": "sunflower",
+  "zh": "向日葵老師",
+  "orig": "",
+  "region": "台灣",
+  "year": 2016,
+  "year_label": "2016 增訂版",
+  "role": "作者（出版社介紹）",
+  "summary": "塔羅入門書。出版社介紹：台灣最暢銷的塔羅入門書。",
+  "works": [
+   "w_sunflower"
+  ]
+ },
+ {
+  "id": "meng",
+  "zh": "孟小靖",
+  "orig": "",
+  "region": "台灣",
+  "year": 2019,
+  "year_label": "2019",
+  "role": "作者（出版社介紹）",
+  "summary": "《塔羅事典》（商周）。出版社介紹：收藏近千副塔羅牌，強調圖像元素與自創的擴大想像解牌法。",
+  "works": [
+   "w_meng"
+  ]
+ },
+ {
+  "id": "wang",
+  "zh": "王乙甯",
+  "orig": "",
+  "region": "台灣",
+  "year": 2021,
+  "year_label": "年代待查",
+  "role": "作者（出版社介紹）",
+  "summary": "《敘事塔羅》、《塔羅小祕牌的故事煉金術》。出版社介紹：以構圖分析解讀 40 張數字小牌，主打看圖說故事的自我覺察。",
+  "todo": "出版年待查",
+  "works": [
+   "w_wang"
+  ]
+ }
+]

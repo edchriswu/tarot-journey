@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>塔羅流年查詢</title>
+<meta name="claude:search" content="塔羅流年查詢工具：輸入國曆生日，算出某一年的流年大牌、這一年的課題與建議，並排出一生的個人流年表。深紫夜空色調，牌卡式結果，附 22 張大牌流年解說與愚人之旅對照。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Iansui&display=swap" rel="stylesheet">
+<style>
+/* VOICE 溫柔、像一位老師在占卜桌邊替你翻牌
+   IDEA  夜空下的占卜桌：查詢結果就是翻開的那一張大牌
+   PICTURE 大張牌面＋算式，一生流年畫成一道階梯
+   COLOUR 深紫夜空為主、桌布紫為輔、燭光金點綴
+   TYPE  芫荽體 Iansui；LAYOUT 單欄手機優先，寬螢幕牌面與解說並排 */
+:root{color-scheme:dark;--bg:#17122b;--bg2:#221a3d;--cloth:#2d2150;--ink:#efe9fb;--mute:#b9aed6;--gold:#f2c46b;--line:#3d3163;--warm:#ff9e7a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Iansui","PingFang TC","Noto Sans TC",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,5vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:radial-gradient(1200px 500px at 70% -10%,#3b2a6e 0%,transparent 60%),linear-gradient(#120d24,var(--bg2));padding-bottom:20px;position:relative}
+.stars{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff8 50%,transparent),radial-gradient(1px 1px at 33% 12%,#fff6 50%,transparent),radial-gradient(1.5px 1.5px at 58% 30%,#fff7 50%,transparent),radial-gradient(1px 1px at 81% 18%,#fff8 50%,transparent),radial-gradient(1px 1px at 92% 40%,#fff5 50%,transparent),radial-gradient(1px 1px at 22% 48%,#fff4 50%,transparent)}
+.top h1{font-size:clamp(34px,6vw,52px);color:#fff}
+.top .lead{color:var(--mute);margin:.5em 0 1.2em;max-width:36em}
+.form{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:flex-end;background:#ffffff0d;border:1px solid var(--line);border-radius:18px;padding:16px;position:relative}
+.form label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--mute)}
+.form select{min-height:46px;font-size:17px;background:var(--cloth);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.yr{display:flex;align-items:center;gap:6px}
+.yr button{width:44px;height:46px;border-radius:10px;border:1px solid var(--line);background:var(--cloth);cursor:pointer;font-size:20px}
+.yr output{min-width:4.2em;text-align:center;font-size:22px;color:var(--gold)}
+.go{min-height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--gold);color:#2a1d05;font-size:18px;cursor:pointer}
+.err{color:var(--warm);font-size:15px;width:100%;margin:0}
+</style>
+<header class="top band">
+  <div class="stars"></div>
+  <div class="wrap" style="position:relative">
+    <h1>我的塔羅流年</h1>
+    <p class="lead">輸入國曆生日，看看某一年你走到愚人之旅的哪一站，這一年的課題是哪一張大牌。</p>
+    <form class="form" id="f">
+      <label>出生年<select id="by"></select></label>
+      <label>月<select id="bm"></select></label>
+      <label>日<select id="bd"></select></label>
+      <div><span style="font-size:14px;color:var(--mute)">查詢年份</span>
+        <div class="yr"><button type="button" id="ym" aria-label="前一年">−</button><output id="yo">2027</output><button type="button" id="yp" aria-label="後一年">＋</button></div></div>
+      <button class="go" type="submit">翻開流年牌</button>
+      <p class="err" id="err" hidden></p>
+    </form>
+  </div>
+</header>
+
+<style>
+.res{background:var(--bg2)}
+.res .grid{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.cardbox{position:relative;text-align:center}
+.cardbox img{width:100%;max-width:300px;border-radius:14px;box-shadow:0 0 0 1px #ffffff22,0 20px 60px #000a,0 0 80px #f2c46b33;background:#fff}
+.cardbox img.flip{animation:flip .6s ease}
+@keyframes flip{from{transform:rotateY(90deg);opacity:.2}to{transform:none;opacity:1}}
+.calc{margin-top:14px;font-size:15px;color:var(--mute);line-height:1.9}
+.calc b{color:var(--gold);font-weight:400}
+.yrtag{font-size:16px;color:var(--gold)}
+.res h2{font-size:clamp(36px,6vw,52px);margin:.1em 0 .15em;color:#fff}
+.kw{font-size:20px;color:var(--gold)}
+.journey{margin:14px 0 22px;padding:12px 16px;border-left:3px solid var(--gold);background:#ffffff08;border-radius:0 12px 12px 0;color:var(--mute);font-size:16px}
+.sec{margin:0 0 18px}
+.sec h3{font-size:17px;color:var(--gold);margin-bottom:2px}
+.sec p{margin:0}
+.ask{margin-top:20px;padding:16px 18px;border-radius:14px;background:var(--cloth);font-size:18px}
+.ask small{display:block;color:var(--mute);font-size:14px}
+.empty{color:var(--mute);text-align:center;padding:40px 0}
+.cyc{font-size:15px;color:var(--mute);margin-top:4px}
+.nb{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.nb button{flex:1 1 200px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:#ffffff0a;cursor:pointer;padding:8px 14px;text-align:left;font-size:16px}
+.nb button[aria-pressed=true]{border-color:var(--gold);background:#f2c46b1a}
+.nb button b{font-weight:400;color:var(--gold)}
+.pv{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;margin-top:12px;padding:14px;border-radius:14px;background:var(--cloth);align-items:start}
+.pv img{width:76px;border-radius:7px;background:#fff}
+.pv h4{margin:0 0 4px;font-weight:400;font-size:17px;color:var(--gold)}
+.pv p{margin:0 0 6px;font-size:16px}
+.pv .go2{border:0;background:none;color:var(--mute);text-decoration:underline;cursor:pointer;padding:0;font-size:14px}
+@media(max-width:700px){.res .grid{grid-template-columns:minmax(0,1fr)}.cardbox img{max-width:220px}}
+</style>
+<section class="res band" id="res">
+  <div class="wrap" id="out"><p class="empty">選好生日，按「翻開流年牌」。</p></div>
+</section>
+
+<style>
+.life{background:var(--bg)}
+.life h2{font-size:clamp(28px,4vw,38px)}
+.life .lead{color:var(--mute);margin:.4em 0 1em;max-width:42em}
+.stair{display:flex;align-items:flex-end;gap:3px;height:230px;overflow-x:auto;padding:8px 2px 30px;border-bottom:1px solid var(--line);scroll-snap-type:x proximity}
+.bar{flex:0 0 18px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;cursor:pointer;border:0;background:none;padding:0}
+.bar i{display:block;width:100%;border-radius:5px 5px 0 0;background:linear-gradient(#8f78d6,#4d3b8c)}
+.bar span{position:absolute;bottom:-24px;font-size:13px;color:var(--mute);white-space:nowrap}
+.bar em{font-style:normal;font-size:13px;color:var(--mute);margin-bottom:2px}
+.bar.now i{background:linear-gradient(var(--gold),#b4842d)}
+.bar.now em{color:var(--gold)}
+.bar.sel i{outline:2px solid #fff}
+.legend{font-size:14px;color:var(--mute);margin:10px 0 22px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--mute);font-weight:400;font-size:14px}
+td.n{text-align:right;white-space:nowrap}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#ffffff0a}
+tr.now{background:#f2c46b1f}
+tr.cyc td{border-top:2px solid #6b56b0}
+.tbl{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:14px}
+thead th{position:sticky;top:0;background:var(--bg)}
+.muted{color:var(--mute)}
+</style>
+<section class="life band" id="life" hidden>
+  <div class="wrap">
+    <h2>一生流年表</h2>
+    <p class="lead">每年加一號，走到某一年會突然往下掉，再重新往上爬。每一段「往上爬」就是一個屬於你自己的循環，起點每個人都不一樣。點任何一年，上面就換成那一年的牌。</p>
+    <div class="stair" id="stair"></div>
+    <p class="legend">柱子高度＝流年牌號碼（愚人算 22）。金色是查詢年份。</p>
+    <div class="tbl"><table class="stack"><thead><tr><th>年份</th><th>當年歲數</th><th>流年牌</th><th>愚人之旅（歲數對應）</th></tr></thead><tbody id="tb"></tbody></table></div>
+    <p class="legend">紫線＝新循環開始。「愚人之旅」欄是用歲數直接對應牌號的象徵旅程，只列 0–21 歲；流年牌才是當年的實際課題，兩者常常不同。</p>
+  </div>
+</section>
+
+<style>
+.all{background:var(--bg2)}
+.all summary{cursor:pointer;font-size:clamp(24px,3.5vw,32px);list-style:none}
+.all summary::after{content:"　展開";font-size:15px;color:var(--gold)}
+.all details[open] summary::after{content:"　收合"}
+.rows{display:grid;gap:14px;margin-top:18px}
+.rowt{color:var(--mute);font-size:15px;margin:10px 0 0}
+.deck{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.mini{border:0;background:none;padding:0;cursor:pointer;color:var(--ink);font-size:14px;text-align:center}
+.mini img{width:100%;border-radius:7px;display:block;margin-bottom:4px;background:#fff}
+@media(max-width:600px){.deck{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section class="all band">
+  <div class="wrap">
+    <details><summary>22 張大牌流年一覽</summary>
+      <div class="rows" id="deck"></div>
+    </details>
+  </div>
+</section>
+
+<style>
+.note{background:var(--bg);font-size:16px;color:var(--mute)}
+.note h2{font-size:24px;color:var(--ink);margin-bottom:8px}
+.note ul{padding-left:1.2em;margin:0;max-width:46em}
+.cta{background:linear-gradient(var(--cloth),#1c1436);text-align:center}
+.cta h2{font-size:clamp(26px,4vw,36px);color:#fff}
+.cta p{color:var(--mute);max-width:34em;margin:.6em auto 1.2em}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btns a{min-height:46px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;text-decoration:none;font-size:17px}
+.line{background:#06c755;color:#fff}
+.site{border:1px solid var(--gold);color:var(--gold)}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:22px}
+</style>
+<section class="note band">
+  <div class="wrap">
+    <h2>怎麼算的</h2>
+    <ul>
+      <li>流年數字＝查詢的西元年＋國曆出生月＋出生日，把得到的四位數每一位相加；還大於 22 就再加一次，直到 22 以下。</li>
+      <li>得到 22 就是 0 號愚人。</li>
+      <li>用國曆生日，不用農曆。這裡以西元 1 月 1 日換年。</li>
+      <li>流年牌是這一年的主題與功課，不是好壞吉凶的判決；同一張牌，正面走與卡住走，樣子差很多。</li>
+    </ul>
+  </div>
+</section>
+<section class="cta band">
+  <h2>想自己看懂這 22 張牌？</h2>
+  <p>角爸塔羅 2027 小班實體課程，從大牌的故事開始，一路學到用塔羅看性格與靈魂。</p>
+  <div class="btns"><a class="line" href="https://line.me/R/ti/p/@ozp1008k">LINE 詢問課程</a><a class="site" href="/course">實體課程介紹</a></div>
+</section>
+<footer><a href="/" style="color:var(--gold)">回到角爸塔羅首頁</a>　© 2026 角爸塔羅</footer>
+
+<script>
+{
+const C=[
+["愚人","歸零・重新出發","0 歲的新生兒，背著小包袱走向懸崖邊，對世界一無所知，從零出發。","這一年像拿到一張新地圖：想放下過去的包袱從頭開始。可能是換工作、搬家、開始新關係，也可能只是心態上想砍掉重練。外在條件不一定準備好，心已經想出發。","包袱太重，怎樣都出發不了；或天真過頭，明知前面是懸崖還硬衝。","輕裝上路，也聽聽身邊那隻「狗」的提醒——家人朋友的警告值得一聽。","我最想放下的包袱是什麼？"],
+["魔術師","自己來・開創","1 歲只知道「我」：桌上擺好四種工具，一手指天一手指地，什麼都想自己來。","資源在手、事情多半要靠自己一手打點的一年。適合發起計畫、開創新局、展現能力；也可能覺得什麼都得自己扛，忙得像八爪章魚。","不是沒能力，而是不相信自己；或看起來很獨立，其實是孤單。","把桌上的工具都拿起來用，別等別人準備好才開始。","我手上已經有、卻還沒用的資源是什麼？"],
+["女祭司","沉靜・觀察","2 歲開始分辨黑白是非；她安靜坐在神殿裡，冷靜地看著世界。","適合安靜下來觀察、學習、累積判斷力的一年。少說多看，不急著表態。人際上可能比較保持距離，偶爾會被覺得冷淡。","情緒蓋過理性、判斷模糊；或把自己封起來，不願溝通。","先冷靜看清楚再決定；知識之外，練習跳出非黑即白的智慧。","有什麼事我其實早就知道答案，只是還沒說出口？"],
+["皇后","豐盛・滋養","3 歲認識媽媽：大地之母坐在麥田裡，豐收、滋養、愛與包容。","舒適、豐收、照顧的一年。生活感受與物質面被放大，適合經營家、身體、創作與人際的溫度。也容易偏安逸、懶得動。","坐立不安、心裡空空的；或過度享受，該做的事沒做好。","先把自己顧好，再照顧別人；享受生活，但別縮在舒適圈裡。","今年我想讓什麼長大、結果？"],
+["皇帝","掌控・建立秩序","4 歲認識爸爸：嚴肅、有規矩，背後是有稜角的山，盔甲下藏著不安全感。","責任與權力的一年。要做決定、訂規則、扛起主導權——當主管、創業、當家都很典型。背後常有一份「怕失去掌控」的不安。","局面失控、權力失衡；越抓越緊，誰都不信。","自己決定、自己負責；同時練習鬆手，把一部分主導權交出去。","我想守住的領域是什麼？我為什麼那麼怕失去它？"],
+["教皇","學習・傳統・歸屬","5 歲遇到老師：父母之外第一個影響我們的人，開始理解傳統與道理。","在既有道路上精進的一年：進修、拜師、考證照、加入團體，或面對家庭觀念與原生家庭的議題。重點是理解規則，並在規則裡成長。","想照傳統走，世界卻變了；或叛逆、價值觀動搖，找不到中心。","找一位老師或一個團體；也檢視哪些「應該」是真心認同，哪些只是習慣。","今年我想向誰學？想學什麼？"],
+["戀人","關係・選擇","6 歲有了同學同儕：兩個人坦誠相對、保持剛好的距離，在天使的祝福下互相尊重。","人與人的一年：新關係、新同事、新圈子，也包括感情。核心是互動與選擇——關係要出於自願，在適當的距離裡互相尊重。","關係變得不對等，太黏或太散；或不想再投入任何一段關係。","坦誠相對，選擇出於自願；看清楚這段關係是健康的「戀人」，還是綁住人的「惡魔」。","今年哪一段關係最值得我好好經營？"],
+["戰車","目標・前進","7 歲上小學有了明確目標，靠自己的意志力駕馭兩頭方向不同的獸往前走。","有明確目標、靠意志力往前衝的一年。適合拚考試、拚業績、搬遷遠行。速度快，也容易急躁、容易衝動。","提不起勁、不知道往哪裡走；或衝過頭，情緒起伏大，很怕失敗。","先定好方向再踩油門；不順的時候，按兵不動也是一種掌控。","今年我最想抵達的終點是什麼？"],
+["力量","耐心・以柔克剛","8 歲在學校遇到挫折，開始鍛鍊看不見的心理肌肉；少女溫柔地安撫獅子。","考驗耐挫力的一年：要撐住的事比較多，但關關難過關關過。重點不是打敗世界，而是安頓自己的情緒、照顧好內心的野性。","明明有力量，卻被恐懼卡住；硬撐、生氣、對外衝撞，反而把力氣耗掉。","溫柔而堅定；跟自己的恐懼和脾氣做朋友，不要鞭打它。","今年最需要我耐心以對的，是哪一件事、哪一個人？"],
+["隱士","內省・獨處","9 歲開始需要自己的時間：老人獨自爬上山頂，提著星光的燈往內看。","往內看的一年。需要一個人的時間和空間，想清楚方向；可能減少社交、閉關進修，或替過去做個總結。孤獨，但不孤單。","心靜不下來，被瑣事追著跑；或害怕一個人，不敢面對自己。","主動替自己留白；想太多時，給自己設一個停損點。","如果有一盞燈，我最想照亮自己的哪個問題？"],
+["命運之輪","時機・大環境","10 歲感受到大環境在轉動：輪子一直轉，螳臂擋不了車。","大環境轉動的一年，局勢推著人走：產業變動、公司改組、時代浪潮。順勢而為比逆勢硬拚有效，該來的會來。","時機未到、延遲、錯過良機；或被未來的不確定綁住。","看清楚浪往哪裡打，順著走；個人扭轉不了時代，但能選擇怎麼衝浪。","現在外面的風往哪裡吹？我是順風還是逆風？"],
+["正義","因果・平衡","11 歲有了自己的判斷：一手持劍一手拿秤，盡力公平，但仍是人的角度。","種瓜得瓜的一年：過去的努力或疏忽，今年會看到相對應的結果。也常遇到要做判斷、講道理、處理契約與文件的事。","覺得付出與回報不對等；或變成自以為是的正義，咄咄逼人。","先看看自己種下了什麼；下判斷前多聽一方說法，你的正義也可能只是你的角度。","今年收成的，是我哪一年種下的種子？"],
+["吊人","暫停・換角度","判斷撞上現實後，主動停下來倒吊著看世界，表情平靜，頭上發著光。","行動受限、要停下來的一年：計畫卡住、等待、為某人某事付出或犧牲。換個角度看，常會得到之前想不到的答案。","停不下來、慣性亂衝；或怕與眾不同，乾脆隨波逐流。","把停下來當成沉澱，不是失敗；試著倒過來看同一件事。","如果把現在的困境倒過來看，會看到什麼？"],
+["死神","結束・轉變","13 歲青春期的轉變：舊模式被剃除，痛得像死過一次，而太陽在遠方升起。","舊東西被拆掉的一年：很多舊習慣、固有的看法受到挑戰，會覺得這一年很彆扭、阻礙很多。痛是因為正在轉變，黎明就在死神背後。","抗拒改變，寧可背對太陽留在舊痛裡；越不想遇到的，越會遇到。","承認某些東西已經結束，好好告別；分清楚留下的是念舊，還是習慣。","今年我最該放手的一件事是什麼？"],
+["節制","調和・動態平衡","死神之後學會調整：天使把水在兩個杯子之間來回倒，平衡是一直在動的。","調整與平衡的一年。工作與生活、理想與現實、自己與他人之間持續微調。整體比較平穩，適合規律作息、修復身體與關係。","作息混亂、身體拉警報；或想衝又不衝，卡在中間不上不下。","平衡不是靜止，是一直調整；好好吃飯、好好睡覺就是今年的功課。","我生活裡哪兩杯水最需要重新調配？"],
+["惡魔","慾望・束縛","慾望登場：鎖鏈其實是鬆的，人是心甘情願留下來，因為惡魔給了他想要的。","慾望與執著被放大的一年：金錢、權力、感情，或某種糾纏的關係。鎖鏈是鬆的——是自己捨不得離開，因為它給了你想要的東西。","越陷越深，糾纏的時間被拉長；要脫離就得下很大的決心。","誠實看見自己真正想要什麼、又為它付出了什麼；慾望不是錯，被它掌控才是。","今年什麼東西讓我欲罷不能？我為它付出了什麼？"],
+["高塔","突變・打掉重練","一道雷劈中高塔：一磚一瓦蓋起來的價值觀，一瞬間被打碎。","突如其來的事件讓原本的信念或結構被打碎：意外、大吵、大出包、計畫全部重來。不一定是壞事，它逼你回頭看這座塔當初為何而蓋。","衝擊變小了，但拖得很久；情緒還沒過，心裡還有點不爽。","無法掌握的就放下，把力氣用在重建；也學著掌握自己的情緒。","哪一座「塔」是我一直不敢承認已經裂開的？"],
+["星星","希望・方向","大洪水之後的希望之光：雖然還沒到岸，但看見北極星，知道往哪裡去。","找到方向的一年。像災後重建的第一道光，雖然還沒到岸，但知道往哪裡走；允許自己做自己，對「我是誰」有了直覺的肯定。","迷惘、自我懷疑；卡在迎合社會與忠於自己之間。","跟著心裡那顆北極星走；光想得不到答案，要下場去體驗。","如果不在乎別人眼光，我想往哪裡走？"],
+["月亮","不安・潛意識","潛意識浮上來：月光下的小路看不到盡頭，直覺最強，也最容易胡思亂想。","情緒與直覺特別敏感的一年，像一段還看不到終點的過渡期：對未來模糊、容易焦慮、會先想最壞的情況，但直覺也最準。","低劑量、長時間的悶，走不出來，什麼都不太相信。（若已經影響到生活，請找專業協助。）","想最壞是用來做準備，不是用來做決定；不去做就永遠不知道，只是被自己嚇到。","我擔心的事，有多少已經發生，有多少只是想像？"],
+["太陽","樂觀・活力","比愚人成熟的孩子：帶著經驗，仍保有單純的信任，不穿護具就騎上馬。","78 張牌裡正向能量最強的一年。帶著經驗仍保有單純的信任，敢嘗試、不怕失敗；適合曝光、創作、讓人看見你。","不是太陽下山，只是沒那麼亮；或天真樂觀過了頭。","放心去做，試錯的階段不用怕錯；把力氣集中在對的時候衝。","今年我想勇敢讓人看見的是什麼？"],
+["審判","覺醒・重生","號角響起：總結過去之後內心覺醒，聽見召喚，決定轉變。","內心被喚醒、決定轉變的一年：聽到一句話、遇到一件事，突然發現過去的路要改。轉職、結束一段關係、價值觀大翻轉——一生一兩次的那種轉念。","本性難移，立志要改，過幾天又回老樣子；想斷斷不掉，拖很久。","自省不是丟臉，是前進的力量；回應那個一直在叫你的聲音。","有什麼聲音一直在叫我，我卻還沒回應？"],
+["世界","圓滿・階段完成","21 歲走完第一輪：在花圈中自在舞動，真我與社會角色能自然切換。","一個階段告一段落的一年：畢業、完成大案子、走完一個循環，有成就感也有知足。圓滿不是完美，是好壞都能接受。","卡在尾聲收不了尾，像拼圖少最後一塊；盯著二十分的遺憾，看不見八十分。","好好收尾、好好慶祝，然後拓展自己的世界，讓新的人事物進來。","今年我想為哪一段旅程畫下句點？"]
+];
+const BA=[["去年可能有一次歸零或出發，丟下了一些舊包袱；今年是在那個新起點上繼續走。", "明年可能想砍掉重練、重新出發；今年先想清楚哪些包袱要帶、哪些可以放。"], ["去年很多事是自己一手打點，練出了能力；今年可以拿這些能力去做下一步。", "明年要靠自己開局；今年先把手上的資源與工具整理好。"], ["去年比較安靜，在觀察與學習；今年可以把當時看懂的事拿出來用。", "明年需要沉住氣、少說多看；今年先練習不急著表態。"], ["去年過得相對舒適豐盛，也可能有點安逸；今年要從舒適圈裡站起來。", "明年是收成與滋養的一年；今年先播下想讓它長大的種子。"], ["去年扛了責任、建立了秩序或掌控權；今年要練習不只靠抓緊來前進。", "明年會被推上主導的位置；今年先想好自己的規則與底線。"], ["去年在學習、規範或團體裡打底；今年考驗的是能不能把學到的活用出來。", "明年要進修、拜師，或面對傳統與家庭的議題；今年先想好想跟誰學。"], ["去年的重點在人際與選擇，認識了新的人或做了關係上的決定；今年會看見那些選擇的延續。", "明年人際與關係會成為主題；今年先釐清自己想要什麼樣的關係。"], ["去年在衝、在拚一個目標；今年要看看衝出來的成果，也照顧衝太快留下的情緒。", "明年需要意志力往目標衝；今年先把方向定好。"], ["去年撐過不少考驗，練出了耐力；今年可以帶著這份韌性面對新的課題。", "明年會考驗耐心與情緒；今年先替自己找好安頓情緒的方法。"], ["去年比較往內看、需要獨處；今年要把想通的事帶回人群裡。", "明年會需要一段獨處與內省；今年先替自己留出時間與空間。"], ["去年被大環境推著走，很多事由不得自己；今年要在新的局勢裡站穩。", "明年大環境會轉動；今年先觀察風向，別把全部押在舊局勢上。"], ["去年收成了過去種下的因，也做了一些取捨與判斷；今年是承擔這些結果之後的下一步。", "明年會收到過去的結果；今年種下的，就是明年要收的。"], ["去年被迫停下或在等待，也許換了角度看事情；今年是把當時的新視角付諸行動。", "明年可能需要暫停或等待；今年別把行程排太滿，留一點彈性。"], ["去年結束了一些舊東西，過程不太舒服；今年是在空出來的地方重新整理、重新生長。", "明年會有舊習慣、舊看法被挑戰；今年可以先主動檢視哪些東西已經不適合了。"], ["去年在調整、在找平衡；今年可以在穩定的節奏上做更多。", "明年要學會調整與平衡；今年先把作息和節奏顧好。"], ["去年被某些慾望或糾纏牽著走；今年要看清楚哪些鎖鏈其實可以放下。", "明年慾望與執著會被放大；今年先誠實看看自己最放不下的是什麼。"], ["去年經歷了突如其來的變動，原本的結構被打碎；今年是重建的一年。", "明年可能有打亂計畫的變動；今年先檢查哪裡已經有裂縫。"], ["去年找到了方向；今年要讓那個方向落地，真正走出去。", "明年會找到方向與希望；今年就算迷惘，也先別放棄摸索。"], ["去年情緒與不安比較多；今年霧慢慢散開，可以重新相信自己的判斷。", "明年容易焦慮、看不清楚；今年先建立能安定自己的支持系統。"], ["去年能量正旺、敢於嘗試；今年要把那份熱情化成持續的累積。", "明年是適合被看見的一年；今年先把想展現的作品或能力準備好。"], ["去年有了覺醒或重大的決定；今年是照著那個決定重新生活。", "明年可能面臨一生一兩次的轉念；今年先留意心裡一直在叫你的聲音。"], ["去年完成了一個階段；今年是新旅程的開頭。", "明年會有一段旅程畫下句點；今年把該收的尾慢慢收好。"]];
+const img=n=>`/liunian/cards/M${String(n).padStart(2,'0')}.jpg`;
+const ds=n=>String(n).split('').reduce((a,c)=>a+ +c,0);
+function liunian(Y,m,d){
+  const t=Y+m+d;let s=ds(t);const st=[`${Y} + ${m} + ${d} = ${t}`,`${String(t).split('').join(' + ')} = ${s}`];
+  while(s>22){const p=s;s=ds(s);st.push(`${String(p).split('').join(' + ')} = ${s}`)}
+  return{num:s,card:s===22?0:s,st};
+}
+const $=id=>document.getElementById(id);
+const by=$('by'),bm=$('bm'),bd=$('bd');
+const thisY=new Date().getFullYear();
+by.innerHTML='<option value="">—</option>'+Array.from({length:thisY-1919},(_,i)=>thisY-i).map(y=>`<option>${y}</option>`).join('');
+bm.innerHTML='<option value="">—</option>'+Array.from({length:12},(_,i)=>`<option>${i+1}</option>`).join('');
+bd.innerHTML='<option value="">—</option>'+Array.from({length:31},(_,i)=>`<option>${i+1}</option>`).join('');
+let Q=2027,B=null;
+const yo=$('yo');
+const setQ=y=>{Q=y;yo.textContent=y;if(B)render(Q,true)};
+$('ym').onclick=()=>setQ(Q-1);$('yp').onclick=()=>setQ(Q+1);
+try{const s=JSON.parse(localStorage.getItem('ln-birth')||'null');if(s){by.value=s[0];bm.value=s[1];bd.value=s[2]}}catch(e){}
+
+function show(n,year,res){
+  const c=C[n];
+  $('out').innerHTML=`<div class="grid">
+   <div class="cardbox"><img class="flip" src="${img(n)}" alt="${c[0]}">
+    ${res?`<div class="calc">${res.st.map(x=>`<div>${x}</div>`).join('')}<div>→ <b>${n} ${c[0]}</b>${res.num===22?'（22 即愚人）':''}</div></div>`:''}</div>
+   <div>${year?`<div class="yrtag">${year} 年${B?`・這一年滿 ${year-B[0]} 歲`:''}</div>`:''}
+    <h2>${n}　${c[0]}</h2><div class="kw">${c[1]}</div>
+    <div class="journey">愚人之旅的這一站：${c[2]}</div>
+    <div class="sec"><h3>這一年可能的樣子</h3><p>${c[3]}</p></div>
+    <div class="sec"><h3>卡住的時候會像</h3><p>${c[4]}</p></div>
+    <div class="sec"><h3>這一年的功課</h3><p>${c[5]}</p></div>
+    <div class="ask"><small>問問自己</small>${c[6]}</div>
+    ${year&&B?nbHtml(year):''}</div></div>`;
+}
+function nbHtml(year){
+  const[ ,m,d]=B;const t=year+m+d,k=t%10+1;
+  const s=liunian(t-t%10-m-d,m,d),e=liunian(t-t%10+9-m-d,m,d);
+  const p=liunian(year-1,m,d),n=liunian(year+1,m,d);
+  return `<div class="cyc">今年是你這一輪十年循環的第 ${k} 年（${s.card} ${C[s.card][0]} → ${e.card} ${C[e.card][0]}）</div>
+  <div class="nb"><button type="button" data-off="-1" aria-pressed="false">◀ 回顧去年 ${year-1}<br><b>${p.card} ${C[p.card][0]}</b></button><button type="button" data-off="1" aria-pressed="false">前瞻明年 ${year+1} ▶<br><b>${n.card} ${C[n.card][0]}</b></button></div><div id="pv"></div>`;
+}
+function preview(off){
+  const[ ,m,d]=B;const y=Q+off,r=liunian(y,m,d),cur=liunian(Q,m,d),c=C[r.card];
+  let link='';
+  if(off<0&&cur.num<r.num)link='今年剛跨進新的十年循環：去年是上一輪的最後一站。';
+  if(off>0&&r.num<cur.num)link='明年會跨進新的十年循環：今年是這一輪的最後一站，適合收尾。';
+  $('pv').innerHTML=`<div class="pv"><img src="${img(r.card)}" alt="${c[0]}"><div>
+   <h4>${off<0?'回顧去年':'前瞻明年'}・${y} 年 ${r.card} ${c[0]}（${c[1]}）</h4>
+   <p>${off<0?BA[r.card][0]:BA[r.card][1]}</p>${link?`<p>${link}</p>`:''}
+   <p style="color:var(--mute);font-size:15px">${off<0?'卡住的時候會像':'這一年的考驗'}：${c[4]}</p>
+   <button class="go2" type="button" data-y="${y}">把 ${y} 年當成主角來看</button></div></div>`;
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.nb button');
+  if(b){const on=b.getAttribute('aria-pressed')!=='true';document.querySelectorAll('.nb button').forEach(x=>x.setAttribute('aria-pressed','false'));if(on){b.setAttribute('aria-pressed','true');preview(+b.dataset.off)}else $('pv').innerHTML='';return}
+  const g=e.target.closest('.go2');if(g){setQ(+g.dataset.y);$('res').scrollIntoView({behavior:'smooth'})}
+});
+function render(year,keepScroll){
+  const[Y,m,d]=B;const r=liunian(year,m,d);show(r.card,year,r);
+  const rows=[];for(let a=0;a<=90;a++){const y=Y+a;const x=liunian(y,m,d);rows.push({y,a,n:x.card,v:x.num})}
+  $('stair').innerHTML=rows.map((r,i)=>`<button class="bar${r.y===Q?' now':''}" data-y="${r.y}" aria-label="${r.y} 年 ${C[r.n][0]}"><em>${r.n}</em><i style="height:${r.v/22*82}%"></i>${r.a%10===0?`<span>${r.a}歲</span>`:''}</button>`).join('');
+  $('tb').innerHTML=rows.map((r,i)=>`<tr data-y="${r.y}" class="${r.y===Q?'now':''}${i>0&&r.v<rows[i-1].v?' cyc':''}"><td class="n">${r.y}</td><td class="n">${r.a}</td><td>${r.n} ${C[r.n][0]}</td><td class="muted">${r.a<=21?`${r.a} ${C[r.a][0]}`:''}</td></tr>`).join('');
+  $('life').hidden=false;
+  const cur=$('stair').querySelector('.now');if(cur)cur.scrollIntoView({block:'nearest',inline:'center'});
+  if(!keepScroll)$('res').scrollIntoView({behavior:'smooth'});
+}
+function pick(e){const t=e.target.closest('[data-y]');if(!t)return;setQ(+t.dataset.y);$('res').scrollIntoView({behavior:'smooth'})}
+$('stair').onclick=pick;$('tb').onclick=pick;
+$('f').onsubmit=e=>{
+  e.preventDefault();const err=$('err');
+  const Y=+by.value,m=+bm.value,d=+bd.value;
+  const dt=new Date(Y,m-1,d);
+  if(!Y||!m||!d||dt.getMonth()!==m-1){err.textContent='這個日期不存在，請再確認一次國曆生日。';err.hidden=false;return}
+  err.hidden=true;B=[Y,m,d];
+  try{localStorage.setItem('ln-birth',JSON.stringify(B))}catch(e){}
+  render(Q,false);
+};
+const groups=[[0,0,'旅程的起點'],[1,7,'身・1–7 認識外在世界'],[8,14,'心・8–14 往內認識自己'],[15,21,'靈・15–21 面對更大的課題']];
+$('deck').innerHTML=groups.map(([a,b,t])=>`<p class="rowt">${t}</p><div class="deck">${Array.from({length:b-a+1},(_,i)=>a+i).map(n=>`<button class="mini" data-n="${n}"><img loading="lazy" src="${img(n)}" alt="">${n} ${C[n][0]}</button>`).join('')}</div>`).join('');
+$('deck').onclick=e=>{const t=e.target.closest('[data-n]');if(!t)return;show(+t.dataset.n,null,null);$('res').scrollIntoView({behavior:'smooth'})};
+}
+</script>
+</body>
+</html>

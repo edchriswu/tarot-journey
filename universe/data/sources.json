@@ -1,0 +1,142 @@
+[
+ {
+  "id": "book_t",
+  "title": "Book T: The Tarot",
+  "author": "S. L. MacGregor Mathers（黃金黎明內部文件）",
+  "year": "約 1888",
+  "status": "public_domain",
+  "level": "L1",
+  "url": "https://benebellwen.com/wp-content/uploads/2013/02/mathers-and-felkin-golden-dawn-book-t-the-tarot-1888.pdf",
+  "note": "第一版已用程式比對 36 旬與 22 張大牌的字母和占星對應，比對的是這份 PDF 的數位文字。"
+ },
+ {
+  "id": "pkt1911",
+  "title": "The Pictorial Key to the Tarot",
+  "author": "A. E. Waite，插圖 Pamela Colman Smith",
+  "year": "1910／1911",
+  "status": "public_domain",
+  "level": "L1",
+  "url": "https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3",
+  "note": "原文取自 Wikisource Part III。中文為 AI 初譯，待審。"
+ },
+ {
+  "id": "liber777",
+  "title": "Liber 777",
+  "author": "Aleister Crowley",
+  "year": "1909",
+  "status": "public_domain",
+  "level": "L1",
+  "url": "https://open777.netlify.app/",
+  "note": "路徑編號與質點對應；用 Open 777（MIT）的轉錄做交叉比對。"
+ },
+ {
+  "id": "rws1909",
+  "title": "Rider–Waite–Smith 1909 原版牌面",
+  "author": "Pamela Colman Smith 繪，A. E. Waite 指導",
+  "year": "1909",
+  "status": "public_domain",
+  "level": "L1",
+  "url": "https://commons.wikimedia.org/wiki/Category:Rider-Waite_tarot_deck",
+  "note": "牌圖取自互動教室專案匯入的 Wikimedia Commons 檔案，縮為 400px 寬。"
+ },
+ {
+  "id": "structure",
+  "title": "牌組結構",
+  "author": "—",
+  "year": "—",
+  "status": "fact",
+  "level": "L1",
+  "url": null,
+  "note": "花色、數字、階級、大牌序列等結構事實，由程式從牌組結構產生。"
+ },
+ {
+  "id": "wiki_major",
+  "title": "Major Arcana（維基百科）",
+  "author": "維基百科編者",
+  "year": "—",
+  "status": "open_license",
+  "level": "L2",
+  "url": "https://en.wikipedia.org/wiki/Major_arcana",
+  "note": "CC BY-SA；只收錄各家編號的對應事實。"
+ },
+ {
+  "id": "modern_numerology",
+  "title": "現代數字學化約法",
+  "author": "現代教學通行作法",
+  "year": "20 世紀",
+  "status": "convention",
+  "level": "L3",
+  "url": null,
+  "note": "只記作法本身，第一版還沒指定代表著作。"
+ },
+ {
+  "id": "reference_doc",
+  "title": "塔羅宇宙參考文件",
+  "author": "專案內部文件",
+  "year": "2026",
+  "status": "internal",
+  "level": "—",
+  "url": null,
+  "note": "對偶關係和圖像符號的示範清單；符號已對照 1909 牌面確認。"
+ },
+ {
+  "id": "wiki_decan",
+  "title": "Decan（維基百科）",
+  "author": "維基百科編者",
+  "year": "—",
+  "status": "open_license",
+  "level": "L2",
+  "url": "https://en.wikipedia.org/wiki/Decan",
+  "note": "旬的埃及源頭與併入希臘化占星；一般性參考，尚未回到專著核對。"
+ },
+ {
+  "id": "wiki_trionfi",
+  "title": "Trionfi (cards)（維基百科）",
+  "author": "維基百科編者",
+  "year": "—",
+  "status": "open_license",
+  "level": "L2",
+  "url": "https://en.wikipedia.org/wiki/Trionfi_(cards)",
+  "note": "1440、1442 的最早紀錄與 tarocchi 名稱；一般性參考。"
+ },
+ {
+  "id": "wiki_tree",
+  "title": "Tree of life (Kabbalah)（維基百科）",
+  "author": "維基百科編者",
+  "year": "—",
+  "status": "open_license",
+  "level": "L2",
+  "url": "https://en.wikipedia.org/wiki/Tree_of_life_(Kabbalah)",
+  "note": "黃金黎明沿用 Kircher 1652–54 的生命之樹；一般性參考。"
+ },
+ {
+  "id": "wiki_atziluth",
+  "title": "Atziluth（維基百科）",
+  "author": "維基百科編者",
+  "year": "—",
+  "status": "open_license",
+  "level": "L2",
+  "url": "https://en.wikipedia.org/wiki/Atziluth",
+  "note": "四世界之名首見於 Masseket Azilut；一般性參考。"
+ },
+ {
+  "id": "tarot_heritage",
+  "title": "Tarot History Chronology（Tarot Heritage）",
+  "author": "Sherryl Smith",
+  "year": "—",
+  "status": "cite_only",
+  "level": "L3",
+  "url": "https://tarot-heritage.com/history-4/tarot-history-chronology/",
+  "note": "塔羅史年表；只引事實並附連結。"
+ },
+ {
+  "id": "bibliography_v1",
+  "title": "塔羅著作與人物索引 v1",
+  "author": "專案內部文件",
+  "year": "2026",
+  "status": "internal",
+  "level": "—",
+  "url": null,
+  "note": "第二星系的人物、著作與傳承主幹。內容是第一版清單，尚未逐條核對。"
+ }
+]

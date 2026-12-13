@@ -3,10 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>歡迎來到阿爾卡納</title>
-<meta name="description" content="塔羅異世界 Arcana Sky：視覺小說遊戲《我來異世界可不想再成為塔羅師》與大眾占卜《來異世界找塔羅師》。">
-<meta property="og:title" content="歡迎來到阿爾卡納">
-<meta property="og:description" content="塔羅異世界 Arcana Sky">
+<title>歡迎來到角爸塔羅遊戲網站</title>
+<meta name="description" content="角爸塔羅的塔羅遊戲、工具與課程：《我來異世界可不想再成為塔羅師》《來異世界找塔羅師》《占卜師模擬》，還有塔羅宇宙、線上抽牌、流年查詢與互動講義。">
+<meta property="og:title" content="歡迎來到角爸塔羅遊戲網站">
+<meta property="og:description" content="塔羅遊戲、工具與課程，都在這裡">
+<meta property="og:image" content="https://arcana.jbtarot.com/images/og.png">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arcana.jbtarot.com/">
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -231,6 +234,28 @@ body[data-theme="portal"] .doors{margin-top:auto;grid-template-columns:repeat(3,
 .door:hover .d-sim{transform:rotate(1deg) translateY(-3px)}
 @media (max-width:720px){body[data-theme="portal"] .doors{grid-template-columns:1fr;gap:16px;padding-top:28px}}
 body[data-theme="portal"] .portal-foot{margin-top:56px}
+.portal-head h1 span{display:inline-block}
+body[data-theme="portal"] .portal-hero{min-height:calc(100svh - clamp(36px,9vh,100px) - 90px);display:flex;flex-direction:column}
+.pzone{margin-top:72px;scroll-margin-top:70px}
+.pz-head{text-align:center;margin-bottom:22px}
+.pz-head h2{font-family:var(--hand);font-weight:400;font-size:clamp(26px,4vw,34px);letter-spacing:.12em;margin:4px 0 0;color:#fff8ec}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.tile{display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:16px;text-decoration:none;color:#fff8ec;background:rgba(6,10,26,.72);
+  border:1px solid rgba(232,194,122,.35);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);transition:transform .25s,border-color .25s}
+.tile:hover,.tile:focus-visible{transform:translateY(-2px);border-color:#e8c27a;outline:none}
+.t-ic{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid #e8c27a;color:#e8c27a;display:flex;align-items:center;justify-content:center;font-size:20px}
+.t-txt{display:flex;flex-direction:column;gap:4px;min-width:0}
+.t-title{font-size:18px;font-weight:700}
+.t-title small{font-size:11px;font-weight:400;color:#8f9bb6;margin-left:8px;letter-spacing:.1em}
+.t-sub{font-size:14px;line-height:1.6;color:#b9c4da}
+.pz-more{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 14px;margin-top:20px}
+.pz-more a{color:#e8c27a;text-decoration:none;border:1px solid rgba(232,194,122,.5);border-radius:999px;padding:6px 18px;font-size:14px;background:rgba(6,10,26,.6)}
+.pz-more a:hover{background:rgba(232,194,122,.15)}
+.plist{list-style:none;margin:0 auto;padding:0;max-width:640px;display:flex;flex-direction:column;gap:10px}
+.plist a{display:block;padding:14px 18px;border-radius:12px;background:rgba(6,10,26,.72);border:1px solid rgba(232,194,122,.25);color:#fff8ec;text-decoration:none}
+.plist a:hover{border-color:#e8c27a}
+.pz-contact{margin-top:56px}
+@media (max-width:720px){.pzone{margin-top:52px}}
 @media (max-width:720px){body[data-theme="portal"] .portal-foot{margin-top:28px}}
 #privacy{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:18px}
 #privacy[hidden]{display:none}
@@ -372,14 +397,14 @@ body[data-theme="mystic"] .pill[aria-pressed="true"]{background:rgba(184,145,63,
 // 「故事前傳」連到的遊戲主頁（GitHub 鏡像：https://edchriswu.github.io/tarot-journey/story/）
 const STORY_URL = "https://arcana.jbtarot.com/story/";
 const SIM_URL = "https://sim.jbtarot.com/";   // 占卜師模擬（Cloudflare）
-// 「認識作者」連到的個人網站（買好網域後換掉）
-const AUTHOR_URL = "https://jbtarot.com/";
+// 「認識作者」連到的個人網站
+const AUTHOR_URL = "https://me.jbtarot.com/";
 // 紀念卡上的 QR 與網址（這個占卜頁自己的連結；之後放到 GitHub 時換掉）
 const FORTUNE_URL = "https://arcana.jbtarot.com/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
 // 版本號：每次修正把小數點後的數字加一
-const VERSION = "v1.6";
+const VERSION = "v1.7";
 // ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
 // 回饋表單（和異塔共用同一份；玩家編號自動帶入）
@@ -437,12 +462,31 @@ window.addEventListener("pagehide", () => Track.flush());
 Track.log("進站", document.referrer ? "來源 " + (document.referrer.split("/")[2] || "") : "");
 const feedbackUrl = () => FEEDBACK_PAGE + (FEEDBACK_ID_ENTRY ? `?usp=pp_url&${FEEDBACK_ID_ENTRY}=${encodeURIComponent(Track.id)}` : "");
 const PORTAL = {
-  title: "歡迎來到阿爾卡納",
+  title: "歡迎來到<br>角爸塔羅遊戲網站",   // 可含 <br>
   en: "Arcana Sky",
   lead: "塔羅異世界",
   story: { kick: "視覺小說遊戲", title: "我來異世界<br>可不想再成為塔羅師", sub: "跟著綾走一趟愚人之旅<br>約 30 分鐘，可以分次走完" },
   fortune: { kick: "大眾占卜", title: "來異世界找塔羅師", sub: "帶一個問題來<br>讓綾為你抽三張牌" },   // title/sub 可含 <br>
   sim: { kick: "經營模擬", title: "占卜師模擬", sub: "接手師父的占卜屋<br>一天一天看客人、解牌" }
+};
+// 角爸塔羅的工具、課程、文章、聯絡方式（原本 jbtarot.com 的內容，2026-12-13 併進來）
+const TAROT = {
+  tools: [
+    { icon: "✶", title: "塔羅宇宙", sub: "78 張牌與六百年塔羅史，排成一片可以轉動的 3D 宇宙", url: "/universe/", tip: "建議用電腦" },
+    { icon: "✦", title: "線上抽牌", sub: "帶著問題抽一張，或照牌陣擺牌；登入可記下每天的牌", url: "https://draw.jbtarot.com/" },
+    { icon: "⌘", title: "牌陣編輯器", sub: "自己設計牌陣，寫下每個位置的意思", url: "https://spread.jbtarot.com/" },
+    { icon: "☉", title: "塔羅流年查詢", sub: "輸入生日，看今年走到愚人之旅的哪一站", url: "/liunian/" }
+  ],
+  course: [
+    { icon: "✎", title: "塔羅互動講義", sub: "實體課的講義做成網頁，開放第一階第 1 堂試讀", url: "/handout/" },
+    { icon: "☾", title: "2027 實體小班課", sub: "三階 × 8 堂，從大牌圖像一路走到真實案例", url: "/course" }
+  ],
+  posts: [
+    { title: "為什麼同一張牌，每次的意思都不一樣？", url: "/posts/why-cards-change" },
+    { title: "角爸塔羅的新家開張了", url: "/posts/hello" }
+  ],
+  fb: "https://www.facebook.com/profile.php?id=100069401889860",
+  line: "https://line.me/R/ti/p/@ozp1008k"
 };
 const LAND = {
   chiyuan:  { theme: "fire",  cover: "chiyuan",   lead: "常年吹著熱風的紅色草原" },
@@ -495,7 +539,8 @@ const ARC_STREAK = `<svg class="arc-streak" viewBox="0 0 400 120" preserveAspect
 function showPortal(){
   S = null; theme("portal"); $("#hud").hidden = true; $("#main").classList.add("wide");
   const s = stage();
-  s.appendChild(el("div", "portal-head", `<h1>${esc(PORTAL.title)}</h1><div class="arc-wrap"><div class="arc-en" lang="en"><span class="arc-a">${esc(PORTAL.en.slice(0,1))}</span>${esc(PORTAL.en.slice(1))}</div>${ARC_STREAK}</div><p>${esc(PORTAL.lead)}</p>`));
+  const hero = el("div", "portal-hero"); s.appendChild(hero);
+  hero.appendChild(el("div", "portal-head", `<h1>${PORTAL.title.split("<br>").map(t => `<span>${esc(t)}</span>`).join("")}</h1><div class="arc-wrap"><div class="arc-en" lang="en"><span class="arc-a">${esc(PORTAL.en.slice(0,1))}</span>${esc(PORTAL.en.slice(1))}</div>${ARC_STREAK}</div><p>${esc(PORTAL.lead)}</p>`));
   const g = el("div", "doors");
   const P1 = PORTAL.story, P2 = PORTAL.fortune;
   const a = el("a", "door", `<span class="d-art"><span class="d-fool"><img src="img/cards/M00.jpg" alt="愚人牌"></span></span><span class="d-txt"><span class="d-kick">${P1.kick}</span><span class="d-title">${P1.title}</span><span class="d-sub">${P1.sub}</span></span>`);
@@ -505,14 +550,32 @@ function showPortal(){
   const P3 = PORTAL.sim;
   const c = el("a", "door", `<span class="d-art d-sim"><img src="img/sim_cover.png" alt="綾在占卜桌前抽三張牌"></span><span class="d-txt"><span class="d-kick">${P3.kick}</span><span class="d-title">${P3.title}</span><span class="d-sub">${P3.sub}</span></span>`);
   c.href = SIM_URL; c.target = "_blank"; c.rel = "noopener";
-  g.appendChild(a); g.appendChild(b); g.appendChild(c); s.appendChild(g);
+  g.appendChild(a); g.appendChild(b); g.appendChild(c); hero.appendChild(g);
+  // 塔羅工具、塔羅課程（原本角爸塔羅網站的內容）
+  const tile = t => { const x = el("a", "tile", `<span class="t-ic" aria-hidden="true">${t.icon}</span><span class="t-txt"><span class="t-title">${esc(t.title)}${t.tip ? `<small>${esc(t.tip)}</small>` : ""}</span><span class="t-sub">${esc(t.sub)}</span></span>`);
+    x.href = t.url; if (/^https?:/.test(t.url)) { x.target = "_blank"; x.rel = "noopener"; } return x; };
+  const zone = (id, kick, title, list, extra) => { const z = el("section", "pzone"); z.id = id;
+    z.appendChild(el("div", "pz-head", `<span class="d-kick">${kick}</span><h2>${title}</h2>`));
+    const gg = el("div", "tiles"); list.forEach(t => gg.appendChild(tile(t))); z.appendChild(gg); if (extra) z.appendChild(extra); s.appendChild(z); };
+  zone("tools", "TOOLS", "塔羅工具", TAROT.tools);
+  const cx = el("div", "pz-more"); cx.innerHTML = `<a href="/course">看課程內容</a><a href="${TAROT.line}" target="_blank" rel="noopener">LINE 詢問報名</a>`;
+  zone("course", "COURSE", "塔羅課程", TAROT.course, cx);
+  const ps = el("section", "pzone"); ps.id = "posts";
+  ps.appendChild(el("div", "pz-head", `<span class="d-kick">NOTES</span><h2>塔羅文章</h2>`));
+  const ul = el("ul", "plist"); TAROT.posts.forEach(p => { const li = el("li"); const x = el("a", "", esc(p.title)); x.href = p.url; li.appendChild(x); ul.appendChild(li); });
+  ps.appendChild(ul); ps.appendChild(el("div", "pz-more", `<a href="/posts">全部文章</a>`)); s.appendChild(ps);
+  const ct = el("section", "pzone pz-contact"); ct.id = "contact";
+  ct.innerHTML = `<div class="pz-more"><a href="${TAROT.fb}" target="_blank" rel="noopener">FB 粉專</a><a href="${TAROT.line}" target="_blank" rel="noopener">LINE 官方帳號</a><a href="/community">社群</a><a href="/about">關於角爸</a></div>`;
+  s.appendChild(ct);
   const f = el("div", "portal-foot");
   const pv = el("button", "", "隱私說明"); pv.type = "button"; pv.onclick = showPortalPrivacy;
   const fb = el("a", "", "回饋與問題"); fb.href = feedbackUrl(); fb.target = "_blank"; fb.rel = "noopener";
-  const au = el("a", "", "認識作者：角爸塔羅"); au.href = AUTHOR_URL + "?from=arcana"; au.target = "_blank"; au.rel = "noopener";
+  const au = el("a", "", "認識作者"); au.href = AUTHOR_URL + "?from=arcana"; au.target = "_blank"; au.rel = "noopener";
   f.appendChild(au); f.appendChild(document.createTextNode("　·　"));
   f.appendChild(fb); f.appendChild(document.createTextNode("　·　")); f.appendChild(pv);
-  f.appendChild(el("div", "", `<span style="color:#5d6884;font-size:12px">${VERSION}</span>`)); s.appendChild(f);
+  f.appendChild(el("div", "", `<span style="color:#5d6884;font-size:12px">© 2026 角爸塔羅　${VERSION}</span>`)); s.appendChild(f);
+  const h = location.hash.slice(1), tg = h && document.getElementById(h);
+  if (tg) requestAnimationFrame(() => tg.scrollIntoView({ block: "start" }));
 }
 function showPortalPrivacy(){
   let d = $("#privacy");

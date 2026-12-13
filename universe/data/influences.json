@@ -1,0 +1,429 @@
+[
+ {
+  "from": "marziano",
+  "to": "w_visconti",
+  "kind": "傳承",
+  "note": "「牌＋圖像牌」的結構先於最早的塔羅",
+  "confidence": "consensus"
+ },
+ {
+  "from": "w_visconti",
+  "to": "piscina",
+  "kind": "傳承",
+  "note": "從遊戲牌到第一本專論",
+  "confidence": "consensus"
+ },
+ {
+  "from": "piscina",
+  "to": "w_anon",
+  "kind": "同期",
+  "note": "同期文獻，2010 年合譯出版",
+  "confidence": "consensus"
+ },
+ {
+  "from": "piscina",
+  "to": "dodal",
+  "kind": "傳承",
+  "note": "Piscina 使用的大牌順序是後來馬賽牌的前身",
+  "confidence": "consensus"
+ },
+ {
+  "from": "piscina",
+  "to": "conver",
+  "kind": "傳承",
+  "note": "Piscina 使用的大牌順序是後來馬賽牌的前身",
+  "confidence": "consensus"
+ },
+ {
+  "from": "dodal",
+  "to": "conver",
+  "kind": "同系",
+  "note": "同屬馬賽式牌組，常放在一起比對版本",
+  "confidence": "consensus"
+ },
+ {
+  "from": "w_visconti",
+  "to": "w_mitelli",
+  "kind": "同系",
+  "note": "義大利牌系的地方變體",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "conver",
+  "to": "gebelin",
+  "kind": "傳承",
+  "note": "遊戲用牌被神祕學挪用的轉折點",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "gebelin",
+  "to": "mellet",
+  "kind": "同期",
+  "note": "de Mellet 的論文收在《原始世界》同卷",
+  "confidence": "primary"
+ },
+ {
+  "from": "gebelin",
+  "to": "etteilla",
+  "kind": "傳承",
+  "note": "索引主幹：Gébelin／de Mellet → Etteilla",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "mellet",
+  "to": "etteilla",
+  "kind": "傳承",
+  "note": "索引主幹：Gébelin／de Mellet → Etteilla",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "etteilla",
+  "to": "levi",
+  "kind": "傳承",
+  "note": "索引主幹。實際關係偏向對立與回應，待查證",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "mellet",
+  "to": "levi",
+  "kind": "傳承",
+  "note": "大牌與希伯來字母對應的思路",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "levi",
+  "to": "christian",
+  "kind": "傳承",
+  "note": "索引主幹",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "christian",
+  "to": "papus",
+  "kind": "傳承",
+  "note": "索引主幹：埃及式敘事進入法國神祕學派",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "christian",
+  "to": "wirth",
+  "kind": "傳承",
+  "note": "索引主幹",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "levi",
+  "to": "wirth",
+  "kind": "傳承",
+  "note": "Lévi 影響法國神祕學派",
+  "confidence": "consensus"
+ },
+ {
+  "from": "levi",
+  "to": "papus",
+  "kind": "傳承",
+  "note": "Lévi 影響法國神祕學派",
+  "confidence": "consensus"
+ },
+ {
+  "from": "wirth",
+  "to": "papus",
+  "kind": "合作",
+  "note": "《波希米亞人的塔羅》附 Wirth 牌圖",
+  "confidence": "primary"
+ },
+ {
+  "from": "levi",
+  "to": "mathers",
+  "kind": "傳承",
+  "note": "Lévi 影響黃金黎明",
+  "confidence": "consensus"
+ },
+ {
+  "from": "etteilla",
+  "to": "mathers",
+  "kind": "傳承",
+  "note": "Mathers 1888 小冊的牌義多承自 Etteilla 一系",
+  "confidence": "consensus"
+ },
+ {
+  "from": "mathers",
+  "to": "waite",
+  "kind": "傳承",
+  "note": "牌義傳承線：Etteilla → Mathers → Waite",
+  "confidence": "consensus"
+ },
+ {
+  "from": "etteilla",
+  "to": "waite",
+  "kind": "傳承",
+  "note": "Revak 估算 Waite 的占卜牌義約 49% 源自 Etteilla（Tarot Heritage 引述）",
+  "confidence": "modern"
+ },
+ {
+  "from": "waite",
+  "to": "smith",
+  "kind": "合作",
+  "note": "Waite 指導、Smith 繪製偉特牌",
+  "confidence": "primary"
+ },
+ {
+  "from": "mathers",
+  "to": "crowley",
+  "kind": "傳承",
+  "note": "《Equinox》公開黃金黎明塔羅手稿內容",
+  "confidence": "consensus"
+ },
+ {
+  "from": "mathers",
+  "to": "regardie",
+  "kind": "傳承",
+  "note": "把黃金黎明教材（含 Book T）公開出版",
+  "confidence": "consensus"
+ },
+ {
+  "from": "mathers",
+  "to": "case",
+  "kind": "傳承",
+  "note": "Case 公開黃金黎明的希伯來字母對應",
+  "confidence": "consensus"
+ },
+ {
+  "from": "waite",
+  "to": "gray",
+  "kind": "傳承",
+  "note": "Gray 是普及偉特牌的推手",
+  "confidence": "consensus"
+ },
+ {
+  "from": "waite",
+  "to": "pollack",
+  "kind": "傳承",
+  "note": "《78 度的智慧》以偉特牌為基礎；Tarot Wisdom 比較偉特與更早系統",
+  "confidence": "consensus"
+ },
+ {
+  "from": "case",
+  "to": "pollack",
+  "kind": "傳承",
+  "note": "索引主幹",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "case",
+  "to": "greer",
+  "kind": "傳承",
+  "note": "索引主幹",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "conver",
+  "to": "tomberg",
+  "kind": "取材",
+  "note": "以馬賽牌大牌作為冥想入口",
+  "confidence": "consensus"
+ },
+ {
+  "from": "shmakov",
+  "to": "tomberg",
+  "kind": "傳承",
+  "note": "據研究，Tomberg 的寫法受其影響",
+  "confidence": "modern"
+ },
+ {
+  "from": "conver",
+  "to": "marteau",
+  "kind": "取材",
+  "note": "底本有爭議：Conver 系統後期版本，或貝桑松樣式",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "conver",
+  "to": "jodorowsky",
+  "kind": "取材",
+  "note": "用電腦比對多個古版重建馬賽牌",
+  "confidence": "consensus"
+ },
+ {
+  "from": "jodorowsky",
+  "to": "bendov",
+  "kind": "師承",
+  "note": "Ben-Dov 師從 Jodorowsky",
+  "confidence": "consensus"
+ },
+ {
+  "from": "conver",
+  "to": "bendov",
+  "kind": "取材",
+  "note": "依 1760 Conver 版重繪 CBD 馬賽塔羅",
+  "confidence": "primary"
+ },
+ {
+  "from": "mellet",
+  "to": "place",
+  "kind": "取材",
+  "note": "據 1781 論文設計「第一副神祕學塔羅」",
+  "confidence": "consensus"
+ },
+ {
+  "from": "marziano",
+  "to": "place",
+  "kind": "取材",
+  "note": "Place 重建 Marziano 牌",
+  "confidence": "consensus"
+ },
+ {
+  "from": "crowley",
+  "to": "ziegler",
+  "kind": "解說",
+  "note": "第一本克勞利托特牌手冊",
+  "confidence": "consensus"
+ },
+ {
+  "from": "crowley",
+  "to": "arrien",
+  "kind": "解說",
+  "note": "以跨文化原型解讀托特牌",
+  "confidence": "consensus"
+ },
+ {
+  "from": "crowley",
+  "to": "duquette",
+  "kind": "解說",
+  "note": "托特入門書",
+  "confidence": "consensus"
+ },
+ {
+  "from": "crowley",
+  "to": "banzhaf",
+  "kind": "解說",
+  "note": "與 Akron 合著克勞利塔羅手冊",
+  "confidence": "consensus"
+ },
+ {
+  "from": "waite",
+  "to": "banzhaf",
+  "kind": "解說",
+  "note": "表格化的偉特牌教學",
+  "confidence": "consensus"
+ },
+ {
+  "from": "waite",
+  "to": "xingxiu",
+  "kind": "解說",
+  "note": "以偉特牌逐張解析（出版社介紹）",
+  "confidence": "publisher"
+ },
+ {
+  "from": "etteilla",
+  "to": "revak",
+  "kind": "研究",
+  "note": "逐條比對 Etteilla、Mathers、Waite",
+  "confidence": "consensus"
+ },
+ {
+  "from": "mathers",
+  "to": "revak",
+  "kind": "研究",
+  "note": "逐條比對 Etteilla、Mathers、Waite",
+  "confidence": "consensus"
+ },
+ {
+  "from": "etteilla",
+  "to": "huson",
+  "kind": "研究",
+  "note": "逐張追溯牌義的歷史源頭",
+  "confidence": "consensus"
+ },
+ {
+  "from": "mathers",
+  "to": "chang",
+  "kind": "研究",
+  "note": "小牌與 36 旬的深度專著",
+  "confidence": "consensus"
+ },
+ {
+  "from": "mathers",
+  "to": "coppock",
+  "kind": "研究",
+  "note": "旬的歷史、占星與魔法",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "piscina",
+  "to": "pratesi",
+  "kind": "研究",
+  "note": "發現 Piscina 與匿名論史料",
+  "confidence": "consensus"
+ },
+ {
+  "from": "w_bologna",
+  "to": "pratesi",
+  "kind": "研究",
+  "note": "發現波隆那占卜單，並提出年代推定",
+  "confidence": "consensus"
+ },
+ {
+  "from": "marziano",
+  "to": "pratesi",
+  "kind": "研究",
+  "note": "在巴黎找到 Marziano 原書",
+  "confidence": "consensus"
+ },
+ {
+  "from": "piscina",
+  "to": "berti",
+  "kind": "研究",
+  "note": "1995 年重印 Piscina 並作序",
+  "confidence": "consensus"
+ },
+ {
+  "from": "w_visconti",
+  "to": "vitali",
+  "kind": "研究",
+  "note": "從中世紀與文藝復興藝術考證大牌",
+  "confidence": "to_verify"
+ },
+ {
+  "from": "w_mitelli",
+  "to": "berti",
+  "kind": "研究",
+  "note": "出版 Mitelli 牌復刻",
+  "confidence": "consensus"
+ },
+ {
+  "from": "w_mitelli",
+  "to": "vitali",
+  "kind": "研究",
+  "note": "著有《波隆那的 Tarocchino》",
+  "confidence": "consensus"
+ },
+ {
+  "from": "gebelin",
+  "to": "dummett",
+  "kind": "研究",
+  "note": "檔案證明塔羅先是遊戲，後才被神祕學挪用",
+  "confidence": "consensus"
+ },
+ {
+  "from": "dummett",
+  "to": "depaulis",
+  "kind": "合作",
+  "note": "合著《邪惡的一副牌》",
+  "confidence": "primary"
+ },
+ {
+  "from": "jodorowsky",
+  "to": "izumi",
+  "kind": "翻譯",
+  "note": "監修 Jodorowsky《タロットの宇宙》日譯（2016）",
+  "confidence": "consensus"
+ },
+ {
+  "from": "waite",
+  "to": "kaplan",
+  "kind": "出版",
+  "note": "U.S. Games 出版偉特牌，對 1971 重新上色版主張版權",
+  "confidence": "consensus"
+ }
+]

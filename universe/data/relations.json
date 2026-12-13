@@ -1,0 +1,3402 @@
+[
+ {
+  "id": "rel_0001",
+  "type": "major_sequence",
+  "from": "ar00",
+  "to": "ar01",
+  "label_zh": "大牌序列的相鄰兩站：0→1",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0002",
+  "type": "major_sequence",
+  "from": "ar01",
+  "to": "ar02",
+  "label_zh": "大牌序列的相鄰兩站：1→2",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0003",
+  "type": "major_sequence",
+  "from": "ar02",
+  "to": "ar03",
+  "label_zh": "大牌序列的相鄰兩站：2→3",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0004",
+  "type": "major_sequence",
+  "from": "ar03",
+  "to": "ar04",
+  "label_zh": "大牌序列的相鄰兩站：3→4",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0005",
+  "type": "major_sequence",
+  "from": "ar04",
+  "to": "ar05",
+  "label_zh": "大牌序列的相鄰兩站：4→5",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0006",
+  "type": "major_sequence",
+  "from": "ar05",
+  "to": "ar06",
+  "label_zh": "大牌序列的相鄰兩站：5→6",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0007",
+  "type": "major_sequence",
+  "from": "ar06",
+  "to": "ar07",
+  "label_zh": "大牌序列的相鄰兩站：6→7",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0008",
+  "type": "major_sequence",
+  "from": "ar07",
+  "to": "ar08",
+  "label_zh": "大牌序列的相鄰兩站：7→8",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0009",
+  "type": "major_sequence",
+  "from": "ar08",
+  "to": "ar09",
+  "label_zh": "大牌序列的相鄰兩站：8→9",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0010",
+  "type": "major_sequence",
+  "from": "ar09",
+  "to": "ar10",
+  "label_zh": "大牌序列的相鄰兩站：9→10",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0011",
+  "type": "major_sequence",
+  "from": "ar10",
+  "to": "ar11",
+  "label_zh": "大牌序列的相鄰兩站：10→11",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0012",
+  "type": "major_sequence",
+  "from": "ar11",
+  "to": "ar12",
+  "label_zh": "大牌序列的相鄰兩站：11→12",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0013",
+  "type": "major_sequence",
+  "from": "ar12",
+  "to": "ar13",
+  "label_zh": "大牌序列的相鄰兩站：12→13",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0014",
+  "type": "major_sequence",
+  "from": "ar13",
+  "to": "ar14",
+  "label_zh": "大牌序列的相鄰兩站：13→14",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0015",
+  "type": "major_sequence",
+  "from": "ar14",
+  "to": "ar15",
+  "label_zh": "大牌序列的相鄰兩站：14→15",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0016",
+  "type": "major_sequence",
+  "from": "ar15",
+  "to": "ar16",
+  "label_zh": "大牌序列的相鄰兩站：15→16",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0017",
+  "type": "major_sequence",
+  "from": "ar16",
+  "to": "ar17",
+  "label_zh": "大牌序列的相鄰兩站：16→17",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0018",
+  "type": "major_sequence",
+  "from": "ar17",
+  "to": "ar18",
+  "label_zh": "大牌序列的相鄰兩站：17→18",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0019",
+  "type": "major_sequence",
+  "from": "ar18",
+  "to": "ar19",
+  "label_zh": "大牌序列的相鄰兩站：18→19",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0020",
+  "type": "major_sequence",
+  "from": "ar19",
+  "to": "ar20",
+  "label_zh": "大牌序列的相鄰兩站：19→20",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0021",
+  "type": "major_sequence",
+  "from": "ar20",
+  "to": "ar21",
+  "label_zh": "大牌序列的相鄰兩站：20→21",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0022",
+  "type": "same_suit",
+  "from": "wa01",
+  "to": "wa02",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0023",
+  "type": "same_suit",
+  "from": "wa02",
+  "to": "wa03",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0024",
+  "type": "same_suit",
+  "from": "wa03",
+  "to": "wa04",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0025",
+  "type": "same_suit",
+  "from": "wa04",
+  "to": "wa05",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0026",
+  "type": "same_suit",
+  "from": "wa05",
+  "to": "wa06",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0027",
+  "type": "same_suit",
+  "from": "wa06",
+  "to": "wa07",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0028",
+  "type": "same_suit",
+  "from": "wa07",
+  "to": "wa08",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0029",
+  "type": "same_suit",
+  "from": "wa08",
+  "to": "wa09",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0030",
+  "type": "same_suit",
+  "from": "wa09",
+  "to": "wa10",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0031",
+  "type": "same_suit",
+  "from": "wa10",
+  "to": "wapa",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0032",
+  "type": "same_suit",
+  "from": "wapa",
+  "to": "wakn",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0033",
+  "type": "same_suit",
+  "from": "wakn",
+  "to": "waqu",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0034",
+  "type": "same_suit",
+  "from": "waqu",
+  "to": "waki",
+  "label_zh": "權杖花色（火）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0035",
+  "type": "same_suit",
+  "from": "cu01",
+  "to": "cu02",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0036",
+  "type": "same_suit",
+  "from": "cu02",
+  "to": "cu03",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0037",
+  "type": "same_suit",
+  "from": "cu03",
+  "to": "cu04",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0038",
+  "type": "same_suit",
+  "from": "cu04",
+  "to": "cu05",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0039",
+  "type": "same_suit",
+  "from": "cu05",
+  "to": "cu06",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0040",
+  "type": "same_suit",
+  "from": "cu06",
+  "to": "cu07",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0041",
+  "type": "same_suit",
+  "from": "cu07",
+  "to": "cu08",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0042",
+  "type": "same_suit",
+  "from": "cu08",
+  "to": "cu09",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0043",
+  "type": "same_suit",
+  "from": "cu09",
+  "to": "cu10",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0044",
+  "type": "same_suit",
+  "from": "cu10",
+  "to": "cupa",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0045",
+  "type": "same_suit",
+  "from": "cupa",
+  "to": "cukn",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0046",
+  "type": "same_suit",
+  "from": "cukn",
+  "to": "cuqu",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0047",
+  "type": "same_suit",
+  "from": "cuqu",
+  "to": "cuki",
+  "label_zh": "聖杯花色（水）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0048",
+  "type": "same_suit",
+  "from": "sw01",
+  "to": "sw02",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0049",
+  "type": "same_suit",
+  "from": "sw02",
+  "to": "sw03",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0050",
+  "type": "same_suit",
+  "from": "sw03",
+  "to": "sw04",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0051",
+  "type": "same_suit",
+  "from": "sw04",
+  "to": "sw05",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0052",
+  "type": "same_suit",
+  "from": "sw05",
+  "to": "sw06",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0053",
+  "type": "same_suit",
+  "from": "sw06",
+  "to": "sw07",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0054",
+  "type": "same_suit",
+  "from": "sw07",
+  "to": "sw08",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0055",
+  "type": "same_suit",
+  "from": "sw08",
+  "to": "sw09",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0056",
+  "type": "same_suit",
+  "from": "sw09",
+  "to": "sw10",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0057",
+  "type": "same_suit",
+  "from": "sw10",
+  "to": "swpa",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0058",
+  "type": "same_suit",
+  "from": "swpa",
+  "to": "swkn",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0059",
+  "type": "same_suit",
+  "from": "swkn",
+  "to": "swqu",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0060",
+  "type": "same_suit",
+  "from": "swqu",
+  "to": "swki",
+  "label_zh": "寶劍花色（風）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0061",
+  "type": "same_suit",
+  "from": "pe01",
+  "to": "pe02",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0062",
+  "type": "same_suit",
+  "from": "pe02",
+  "to": "pe03",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0063",
+  "type": "same_suit",
+  "from": "pe03",
+  "to": "pe04",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0064",
+  "type": "same_suit",
+  "from": "pe04",
+  "to": "pe05",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0065",
+  "type": "same_suit",
+  "from": "pe05",
+  "to": "pe06",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0066",
+  "type": "same_suit",
+  "from": "pe06",
+  "to": "pe07",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0067",
+  "type": "same_suit",
+  "from": "pe07",
+  "to": "pe08",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0068",
+  "type": "same_suit",
+  "from": "pe08",
+  "to": "pe09",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0069",
+  "type": "same_suit",
+  "from": "pe09",
+  "to": "pe10",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0070",
+  "type": "same_suit",
+  "from": "pe10",
+  "to": "pepa",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0071",
+  "type": "same_suit",
+  "from": "pepa",
+  "to": "pekn",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0072",
+  "type": "same_suit",
+  "from": "pekn",
+  "to": "pequ",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0073",
+  "type": "same_suit",
+  "from": "pequ",
+  "to": "peki",
+  "label_zh": "錢幣花色（土）中相鄰的兩張",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0074",
+  "type": "same_number",
+  "from": "wa01",
+  "to": "cu01",
+  "label_zh": "同是數字 1，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0075",
+  "type": "same_number",
+  "from": "wa01",
+  "to": "sw01",
+  "label_zh": "同是數字 1，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0076",
+  "type": "same_number",
+  "from": "wa01",
+  "to": "pe01",
+  "label_zh": "同是數字 1，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0077",
+  "type": "same_number",
+  "from": "cu01",
+  "to": "sw01",
+  "label_zh": "同是數字 1，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0078",
+  "type": "same_number",
+  "from": "cu01",
+  "to": "pe01",
+  "label_zh": "同是數字 1，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0079",
+  "type": "same_number",
+  "from": "sw01",
+  "to": "pe01",
+  "label_zh": "同是數字 1，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0080",
+  "type": "same_number",
+  "from": "wa02",
+  "to": "cu02",
+  "label_zh": "同是數字 2，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0081",
+  "type": "same_number",
+  "from": "wa02",
+  "to": "sw02",
+  "label_zh": "同是數字 2，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0082",
+  "type": "same_number",
+  "from": "wa02",
+  "to": "pe02",
+  "label_zh": "同是數字 2，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0083",
+  "type": "same_number",
+  "from": "cu02",
+  "to": "sw02",
+  "label_zh": "同是數字 2，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0084",
+  "type": "same_number",
+  "from": "cu02",
+  "to": "pe02",
+  "label_zh": "同是數字 2，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0085",
+  "type": "same_number",
+  "from": "sw02",
+  "to": "pe02",
+  "label_zh": "同是數字 2，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0086",
+  "type": "same_number",
+  "from": "wa03",
+  "to": "cu03",
+  "label_zh": "同是數字 3，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0087",
+  "type": "same_number",
+  "from": "wa03",
+  "to": "sw03",
+  "label_zh": "同是數字 3，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0088",
+  "type": "same_number",
+  "from": "wa03",
+  "to": "pe03",
+  "label_zh": "同是數字 3，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0089",
+  "type": "same_number",
+  "from": "cu03",
+  "to": "sw03",
+  "label_zh": "同是數字 3，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0090",
+  "type": "same_number",
+  "from": "cu03",
+  "to": "pe03",
+  "label_zh": "同是數字 3，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0091",
+  "type": "same_number",
+  "from": "sw03",
+  "to": "pe03",
+  "label_zh": "同是數字 3，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0092",
+  "type": "same_number",
+  "from": "wa04",
+  "to": "cu04",
+  "label_zh": "同是數字 4，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0093",
+  "type": "same_number",
+  "from": "wa04",
+  "to": "sw04",
+  "label_zh": "同是數字 4，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0094",
+  "type": "same_number",
+  "from": "wa04",
+  "to": "pe04",
+  "label_zh": "同是數字 4，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0095",
+  "type": "same_number",
+  "from": "cu04",
+  "to": "sw04",
+  "label_zh": "同是數字 4，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0096",
+  "type": "same_number",
+  "from": "cu04",
+  "to": "pe04",
+  "label_zh": "同是數字 4，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0097",
+  "type": "same_number",
+  "from": "sw04",
+  "to": "pe04",
+  "label_zh": "同是數字 4，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0098",
+  "type": "same_number",
+  "from": "wa05",
+  "to": "cu05",
+  "label_zh": "同是數字 5，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0099",
+  "type": "same_number",
+  "from": "wa05",
+  "to": "sw05",
+  "label_zh": "同是數字 5，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0100",
+  "type": "same_number",
+  "from": "wa05",
+  "to": "pe05",
+  "label_zh": "同是數字 5，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0101",
+  "type": "same_number",
+  "from": "cu05",
+  "to": "sw05",
+  "label_zh": "同是數字 5，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0102",
+  "type": "same_number",
+  "from": "cu05",
+  "to": "pe05",
+  "label_zh": "同是數字 5，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0103",
+  "type": "same_number",
+  "from": "sw05",
+  "to": "pe05",
+  "label_zh": "同是數字 5，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0104",
+  "type": "same_number",
+  "from": "wa06",
+  "to": "cu06",
+  "label_zh": "同是數字 6，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0105",
+  "type": "same_number",
+  "from": "wa06",
+  "to": "sw06",
+  "label_zh": "同是數字 6，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0106",
+  "type": "same_number",
+  "from": "wa06",
+  "to": "pe06",
+  "label_zh": "同是數字 6，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0107",
+  "type": "same_number",
+  "from": "cu06",
+  "to": "sw06",
+  "label_zh": "同是數字 6，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0108",
+  "type": "same_number",
+  "from": "cu06",
+  "to": "pe06",
+  "label_zh": "同是數字 6，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0109",
+  "type": "same_number",
+  "from": "sw06",
+  "to": "pe06",
+  "label_zh": "同是數字 6，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0110",
+  "type": "same_number",
+  "from": "wa07",
+  "to": "cu07",
+  "label_zh": "同是數字 7，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0111",
+  "type": "same_number",
+  "from": "wa07",
+  "to": "sw07",
+  "label_zh": "同是數字 7，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0112",
+  "type": "same_number",
+  "from": "wa07",
+  "to": "pe07",
+  "label_zh": "同是數字 7，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0113",
+  "type": "same_number",
+  "from": "cu07",
+  "to": "sw07",
+  "label_zh": "同是數字 7，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0114",
+  "type": "same_number",
+  "from": "cu07",
+  "to": "pe07",
+  "label_zh": "同是數字 7，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0115",
+  "type": "same_number",
+  "from": "sw07",
+  "to": "pe07",
+  "label_zh": "同是數字 7，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0116",
+  "type": "same_number",
+  "from": "wa08",
+  "to": "cu08",
+  "label_zh": "同是數字 8，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0117",
+  "type": "same_number",
+  "from": "wa08",
+  "to": "sw08",
+  "label_zh": "同是數字 8，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0118",
+  "type": "same_number",
+  "from": "wa08",
+  "to": "pe08",
+  "label_zh": "同是數字 8，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0119",
+  "type": "same_number",
+  "from": "cu08",
+  "to": "sw08",
+  "label_zh": "同是數字 8，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0120",
+  "type": "same_number",
+  "from": "cu08",
+  "to": "pe08",
+  "label_zh": "同是數字 8，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0121",
+  "type": "same_number",
+  "from": "sw08",
+  "to": "pe08",
+  "label_zh": "同是數字 8，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0122",
+  "type": "same_number",
+  "from": "wa09",
+  "to": "cu09",
+  "label_zh": "同是數字 9，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0123",
+  "type": "same_number",
+  "from": "wa09",
+  "to": "sw09",
+  "label_zh": "同是數字 9，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0124",
+  "type": "same_number",
+  "from": "wa09",
+  "to": "pe09",
+  "label_zh": "同是數字 9，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0125",
+  "type": "same_number",
+  "from": "cu09",
+  "to": "sw09",
+  "label_zh": "同是數字 9，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0126",
+  "type": "same_number",
+  "from": "cu09",
+  "to": "pe09",
+  "label_zh": "同是數字 9，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0127",
+  "type": "same_number",
+  "from": "sw09",
+  "to": "pe09",
+  "label_zh": "同是數字 9，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0128",
+  "type": "same_number",
+  "from": "wa10",
+  "to": "cu10",
+  "label_zh": "同是數字 10，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0129",
+  "type": "same_number",
+  "from": "wa10",
+  "to": "sw10",
+  "label_zh": "同是數字 10，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0130",
+  "type": "same_number",
+  "from": "wa10",
+  "to": "pe10",
+  "label_zh": "同是數字 10，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0131",
+  "type": "same_number",
+  "from": "cu10",
+  "to": "sw10",
+  "label_zh": "同是數字 10，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0132",
+  "type": "same_number",
+  "from": "cu10",
+  "to": "pe10",
+  "label_zh": "同是數字 10，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0133",
+  "type": "same_number",
+  "from": "sw10",
+  "to": "pe10",
+  "label_zh": "同是數字 10，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0134",
+  "type": "same_rank",
+  "from": "wapa",
+  "to": "cupa",
+  "label_zh": "同為侍者，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0135",
+  "type": "same_rank",
+  "from": "wapa",
+  "to": "swpa",
+  "label_zh": "同為侍者，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0136",
+  "type": "same_rank",
+  "from": "wapa",
+  "to": "pepa",
+  "label_zh": "同為侍者，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0137",
+  "type": "same_rank",
+  "from": "cupa",
+  "to": "swpa",
+  "label_zh": "同為侍者，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0138",
+  "type": "same_rank",
+  "from": "cupa",
+  "to": "pepa",
+  "label_zh": "同為侍者，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0139",
+  "type": "same_rank",
+  "from": "swpa",
+  "to": "pepa",
+  "label_zh": "同為侍者，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0140",
+  "type": "same_rank",
+  "from": "wakn",
+  "to": "cukn",
+  "label_zh": "同為騎士，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0141",
+  "type": "same_rank",
+  "from": "wakn",
+  "to": "swkn",
+  "label_zh": "同為騎士，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0142",
+  "type": "same_rank",
+  "from": "wakn",
+  "to": "pekn",
+  "label_zh": "同為騎士，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0143",
+  "type": "same_rank",
+  "from": "cukn",
+  "to": "swkn",
+  "label_zh": "同為騎士，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0144",
+  "type": "same_rank",
+  "from": "cukn",
+  "to": "pekn",
+  "label_zh": "同為騎士，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0145",
+  "type": "same_rank",
+  "from": "swkn",
+  "to": "pekn",
+  "label_zh": "同為騎士，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0146",
+  "type": "same_rank",
+  "from": "waqu",
+  "to": "cuqu",
+  "label_zh": "同為皇后，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0147",
+  "type": "same_rank",
+  "from": "waqu",
+  "to": "swqu",
+  "label_zh": "同為皇后，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0148",
+  "type": "same_rank",
+  "from": "waqu",
+  "to": "pequ",
+  "label_zh": "同為皇后，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0149",
+  "type": "same_rank",
+  "from": "cuqu",
+  "to": "swqu",
+  "label_zh": "同為皇后，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0150",
+  "type": "same_rank",
+  "from": "cuqu",
+  "to": "pequ",
+  "label_zh": "同為皇后，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0151",
+  "type": "same_rank",
+  "from": "swqu",
+  "to": "pequ",
+  "label_zh": "同為皇后，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0152",
+  "type": "same_rank",
+  "from": "waki",
+  "to": "cuki",
+  "label_zh": "同為國王，在火與水中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0153",
+  "type": "same_rank",
+  "from": "waki",
+  "to": "swki",
+  "label_zh": "同為國王，在火與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0154",
+  "type": "same_rank",
+  "from": "waki",
+  "to": "peki",
+  "label_zh": "同為國王，在火與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0155",
+  "type": "same_rank",
+  "from": "cuki",
+  "to": "swki",
+  "label_zh": "同為國王，在水與風中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0156",
+  "type": "same_rank",
+  "from": "cuki",
+  "to": "peki",
+  "label_zh": "同為國王，在水與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0157",
+  "type": "same_rank",
+  "from": "swki",
+  "to": "peki",
+  "label_zh": "同為國王，在風與土中的不同面貌",
+  "school": "rws",
+  "confidence": "primary",
+  "source_id": "structure"
+ },
+ {
+  "id": "rel_0158",
+  "type": "major_number",
+  "from": "ar01",
+  "to": "wa01",
+  "label_zh": "大牌 1 與王牌同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0159",
+  "type": "major_number",
+  "from": "ar01",
+  "to": "cu01",
+  "label_zh": "大牌 1 與王牌同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0160",
+  "type": "major_number",
+  "from": "ar01",
+  "to": "sw01",
+  "label_zh": "大牌 1 與王牌同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0161",
+  "type": "major_number",
+  "from": "ar01",
+  "to": "pe01",
+  "label_zh": "大牌 1 與王牌同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0162",
+  "type": "major_number",
+  "from": "ar02",
+  "to": "wa02",
+  "label_zh": "大牌 2 與小牌 2 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0163",
+  "type": "major_number",
+  "from": "ar02",
+  "to": "cu02",
+  "label_zh": "大牌 2 與小牌 2 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0164",
+  "type": "major_number",
+  "from": "ar02",
+  "to": "sw02",
+  "label_zh": "大牌 2 與小牌 2 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0165",
+  "type": "major_number",
+  "from": "ar02",
+  "to": "pe02",
+  "label_zh": "大牌 2 與小牌 2 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0166",
+  "type": "major_number",
+  "from": "ar03",
+  "to": "wa03",
+  "label_zh": "大牌 3 與小牌 3 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0167",
+  "type": "major_number",
+  "from": "ar03",
+  "to": "cu03",
+  "label_zh": "大牌 3 與小牌 3 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0168",
+  "type": "major_number",
+  "from": "ar03",
+  "to": "sw03",
+  "label_zh": "大牌 3 與小牌 3 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0169",
+  "type": "major_number",
+  "from": "ar03",
+  "to": "pe03",
+  "label_zh": "大牌 3 與小牌 3 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0170",
+  "type": "major_number",
+  "from": "ar04",
+  "to": "wa04",
+  "label_zh": "大牌 4 與小牌 4 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0171",
+  "type": "major_number",
+  "from": "ar04",
+  "to": "cu04",
+  "label_zh": "大牌 4 與小牌 4 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0172",
+  "type": "major_number",
+  "from": "ar04",
+  "to": "sw04",
+  "label_zh": "大牌 4 與小牌 4 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0173",
+  "type": "major_number",
+  "from": "ar04",
+  "to": "pe04",
+  "label_zh": "大牌 4 與小牌 4 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0174",
+  "type": "major_number",
+  "from": "ar05",
+  "to": "wa05",
+  "label_zh": "大牌 5 與小牌 5 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0175",
+  "type": "major_number",
+  "from": "ar05",
+  "to": "cu05",
+  "label_zh": "大牌 5 與小牌 5 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0176",
+  "type": "major_number",
+  "from": "ar05",
+  "to": "sw05",
+  "label_zh": "大牌 5 與小牌 5 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0177",
+  "type": "major_number",
+  "from": "ar05",
+  "to": "pe05",
+  "label_zh": "大牌 5 與小牌 5 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0178",
+  "type": "major_number",
+  "from": "ar06",
+  "to": "wa06",
+  "label_zh": "大牌 6 與小牌 6 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0179",
+  "type": "major_number",
+  "from": "ar06",
+  "to": "cu06",
+  "label_zh": "大牌 6 與小牌 6 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0180",
+  "type": "major_number",
+  "from": "ar06",
+  "to": "sw06",
+  "label_zh": "大牌 6 與小牌 6 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0181",
+  "type": "major_number",
+  "from": "ar06",
+  "to": "pe06",
+  "label_zh": "大牌 6 與小牌 6 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0182",
+  "type": "major_number",
+  "from": "ar07",
+  "to": "wa07",
+  "label_zh": "大牌 7 與小牌 7 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0183",
+  "type": "major_number",
+  "from": "ar07",
+  "to": "cu07",
+  "label_zh": "大牌 7 與小牌 7 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0184",
+  "type": "major_number",
+  "from": "ar07",
+  "to": "sw07",
+  "label_zh": "大牌 7 與小牌 7 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0185",
+  "type": "major_number",
+  "from": "ar07",
+  "to": "pe07",
+  "label_zh": "大牌 7 與小牌 7 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0186",
+  "type": "major_number",
+  "from": "ar08",
+  "to": "wa08",
+  "label_zh": "大牌 8 與小牌 8 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0187",
+  "type": "major_number",
+  "from": "ar08",
+  "to": "cu08",
+  "label_zh": "大牌 8 與小牌 8 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0188",
+  "type": "major_number",
+  "from": "ar08",
+  "to": "sw08",
+  "label_zh": "大牌 8 與小牌 8 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0189",
+  "type": "major_number",
+  "from": "ar08",
+  "to": "pe08",
+  "label_zh": "大牌 8 與小牌 8 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0190",
+  "type": "major_number",
+  "from": "ar09",
+  "to": "wa09",
+  "label_zh": "大牌 9 與小牌 9 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0191",
+  "type": "major_number",
+  "from": "ar09",
+  "to": "cu09",
+  "label_zh": "大牌 9 與小牌 9 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0192",
+  "type": "major_number",
+  "from": "ar09",
+  "to": "sw09",
+  "label_zh": "大牌 9 與小牌 9 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0193",
+  "type": "major_number",
+  "from": "ar09",
+  "to": "pe09",
+  "label_zh": "大牌 9 與小牌 9 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0194",
+  "type": "major_number",
+  "from": "ar10",
+  "to": "wa10",
+  "label_zh": "大牌 10 與小牌 10 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0195",
+  "type": "major_number",
+  "from": "ar10",
+  "to": "cu10",
+  "label_zh": "大牌 10 與小牌 10 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0196",
+  "type": "major_number",
+  "from": "ar10",
+  "to": "sw10",
+  "label_zh": "大牌 10 與小牌 10 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0197",
+  "type": "major_number",
+  "from": "ar10",
+  "to": "pe10",
+  "label_zh": "大牌 10 與小牌 10 同數字",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0198",
+  "type": "numerology",
+  "from": "ar10",
+  "to": "ar01",
+  "label_zh": "數字化約：10 → 1",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0199",
+  "type": "numerology",
+  "from": "ar11",
+  "to": "ar02",
+  "label_zh": "數字化約：11 → 2",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0200",
+  "type": "numerology",
+  "from": "ar12",
+  "to": "ar03",
+  "label_zh": "數字化約：12 → 3",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0201",
+  "type": "numerology",
+  "from": "ar13",
+  "to": "ar04",
+  "label_zh": "數字化約：13 → 4",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0202",
+  "type": "numerology",
+  "from": "ar14",
+  "to": "ar05",
+  "label_zh": "數字化約：14 → 5",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0203",
+  "type": "numerology",
+  "from": "ar15",
+  "to": "ar06",
+  "label_zh": "數字化約：15 → 6",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0204",
+  "type": "numerology",
+  "from": "ar16",
+  "to": "ar07",
+  "label_zh": "數字化約：16 → 7",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0205",
+  "type": "numerology",
+  "from": "ar17",
+  "to": "ar08",
+  "label_zh": "數字化約：17 → 8",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0206",
+  "type": "numerology",
+  "from": "ar18",
+  "to": "ar09",
+  "label_zh": "數字化約：18 → 9",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0207",
+  "type": "numerology",
+  "from": "ar19",
+  "to": "ar01",
+  "label_zh": "數字化約：19 → 10 → 1",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0208",
+  "type": "numerology",
+  "from": "ar20",
+  "to": "ar02",
+  "label_zh": "數字化約：20 → 2",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0209",
+  "type": "numerology",
+  "from": "ar21",
+  "to": "ar03",
+  "label_zh": "數字化約：21 → 3",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "modern_numerology"
+ },
+ {
+  "id": "rel_0210",
+  "type": "numbering_variant",
+  "from": "ar08",
+  "to": "ar11",
+  "label_zh": "力量與正義的 8／11 互換：黃金黎明與偉特把力量放在 8、正義放在 11，以配合獅子座與天秤座的順序；馬賽牌相反",
+  "school": "golden_dawn",
+  "confidence": "consensus",
+  "source_id": "wiki_major"
+ },
+ {
+  "id": "rel_0211",
+  "type": "decan_sign",
+  "from": "wa02",
+  "to": "ar04",
+  "label_zh": "權杖二＝火星在牡羊座第一旬；皇帝對應牡羊座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0212",
+  "type": "decan_planet",
+  "from": "wa02",
+  "to": "ar16",
+  "label_zh": "權杖二＝火星在牡羊座第一旬；高塔對應火星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0213",
+  "type": "decan_sign",
+  "from": "wa03",
+  "to": "ar04",
+  "label_zh": "權杖三＝太陽在牡羊座第二旬；皇帝對應牡羊座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0214",
+  "type": "decan_planet",
+  "from": "wa03",
+  "to": "ar19",
+  "label_zh": "權杖三＝太陽在牡羊座第二旬；太陽對應太陽",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0215",
+  "type": "decan_sign",
+  "from": "wa04",
+  "to": "ar04",
+  "label_zh": "權杖四＝金星在牡羊座第三旬；皇帝對應牡羊座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0216",
+  "type": "decan_planet",
+  "from": "wa04",
+  "to": "ar03",
+  "label_zh": "權杖四＝金星在牡羊座第三旬；皇后對應金星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0217",
+  "type": "decan_sign",
+  "from": "pe05",
+  "to": "ar05",
+  "label_zh": "錢幣五＝水星在金牛座第一旬；教皇對應金牛座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0218",
+  "type": "decan_planet",
+  "from": "pe05",
+  "to": "ar01",
+  "label_zh": "錢幣五＝水星在金牛座第一旬；魔術師對應水星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0219",
+  "type": "decan_sign",
+  "from": "pe06",
+  "to": "ar05",
+  "label_zh": "錢幣六＝月亮在金牛座第二旬；教皇對應金牛座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0220",
+  "type": "decan_planet",
+  "from": "pe06",
+  "to": "ar02",
+  "label_zh": "錢幣六＝月亮在金牛座第二旬；女祭司對應月亮",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0221",
+  "type": "decan_sign",
+  "from": "pe07",
+  "to": "ar05",
+  "label_zh": "錢幣七＝土星在金牛座第三旬；教皇對應金牛座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0222",
+  "type": "decan_planet",
+  "from": "pe07",
+  "to": "ar21",
+  "label_zh": "錢幣七＝土星在金牛座第三旬；世界對應土星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0223",
+  "type": "decan_sign",
+  "from": "sw08",
+  "to": "ar06",
+  "label_zh": "寶劍八＝木星在雙子座第一旬；戀人對應雙子座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0224",
+  "type": "decan_planet",
+  "from": "sw08",
+  "to": "ar10",
+  "label_zh": "寶劍八＝木星在雙子座第一旬；命運之輪對應木星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0225",
+  "type": "decan_sign",
+  "from": "sw09",
+  "to": "ar06",
+  "label_zh": "寶劍九＝火星在雙子座第二旬；戀人對應雙子座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0226",
+  "type": "decan_planet",
+  "from": "sw09",
+  "to": "ar16",
+  "label_zh": "寶劍九＝火星在雙子座第二旬；高塔對應火星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0227",
+  "type": "decan_sign",
+  "from": "sw10",
+  "to": "ar06",
+  "label_zh": "寶劍十＝太陽在雙子座第三旬；戀人對應雙子座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0228",
+  "type": "decan_planet",
+  "from": "sw10",
+  "to": "ar19",
+  "label_zh": "寶劍十＝太陽在雙子座第三旬；太陽對應太陽",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0229",
+  "type": "decan_sign",
+  "from": "cu02",
+  "to": "ar07",
+  "label_zh": "聖杯二＝金星在巨蟹座第一旬；戰車對應巨蟹座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0230",
+  "type": "decan_planet",
+  "from": "cu02",
+  "to": "ar03",
+  "label_zh": "聖杯二＝金星在巨蟹座第一旬；皇后對應金星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0231",
+  "type": "decan_sign",
+  "from": "cu03",
+  "to": "ar07",
+  "label_zh": "聖杯三＝水星在巨蟹座第二旬；戰車對應巨蟹座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0232",
+  "type": "decan_planet",
+  "from": "cu03",
+  "to": "ar01",
+  "label_zh": "聖杯三＝水星在巨蟹座第二旬；魔術師對應水星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0233",
+  "type": "decan_sign",
+  "from": "cu04",
+  "to": "ar07",
+  "label_zh": "聖杯四＝月亮在巨蟹座第三旬；戰車對應巨蟹座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0234",
+  "type": "decan_planet",
+  "from": "cu04",
+  "to": "ar02",
+  "label_zh": "聖杯四＝月亮在巨蟹座第三旬；女祭司對應月亮",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0235",
+  "type": "decan_sign",
+  "from": "wa05",
+  "to": "ar08",
+  "label_zh": "權杖五＝土星在獅子座第一旬；力量對應獅子座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0236",
+  "type": "decan_planet",
+  "from": "wa05",
+  "to": "ar21",
+  "label_zh": "權杖五＝土星在獅子座第一旬；世界對應土星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0237",
+  "type": "decan_sign",
+  "from": "wa06",
+  "to": "ar08",
+  "label_zh": "權杖六＝木星在獅子座第二旬；力量對應獅子座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0238",
+  "type": "decan_planet",
+  "from": "wa06",
+  "to": "ar10",
+  "label_zh": "權杖六＝木星在獅子座第二旬；命運之輪對應木星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0239",
+  "type": "decan_sign",
+  "from": "wa07",
+  "to": "ar08",
+  "label_zh": "權杖七＝火星在獅子座第三旬；力量對應獅子座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0240",
+  "type": "decan_planet",
+  "from": "wa07",
+  "to": "ar16",
+  "label_zh": "權杖七＝火星在獅子座第三旬；高塔對應火星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0241",
+  "type": "decan_sign",
+  "from": "pe08",
+  "to": "ar09",
+  "label_zh": "錢幣八＝太陽在處女座第一旬；隱士對應處女座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0242",
+  "type": "decan_planet",
+  "from": "pe08",
+  "to": "ar19",
+  "label_zh": "錢幣八＝太陽在處女座第一旬；太陽對應太陽",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0243",
+  "type": "decan_sign",
+  "from": "pe09",
+  "to": "ar09",
+  "label_zh": "錢幣九＝金星在處女座第二旬；隱士對應處女座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0244",
+  "type": "decan_planet",
+  "from": "pe09",
+  "to": "ar03",
+  "label_zh": "錢幣九＝金星在處女座第二旬；皇后對應金星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0245",
+  "type": "decan_sign",
+  "from": "pe10",
+  "to": "ar09",
+  "label_zh": "錢幣十＝水星在處女座第三旬；隱士對應處女座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0246",
+  "type": "decan_planet",
+  "from": "pe10",
+  "to": "ar01",
+  "label_zh": "錢幣十＝水星在處女座第三旬；魔術師對應水星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0247",
+  "type": "decan_sign",
+  "from": "sw02",
+  "to": "ar11",
+  "label_zh": "寶劍二＝月亮在天秤座第一旬；正義對應天秤座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0248",
+  "type": "decan_planet",
+  "from": "sw02",
+  "to": "ar02",
+  "label_zh": "寶劍二＝月亮在天秤座第一旬；女祭司對應月亮",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0249",
+  "type": "decan_sign",
+  "from": "sw03",
+  "to": "ar11",
+  "label_zh": "寶劍三＝土星在天秤座第二旬；正義對應天秤座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0250",
+  "type": "decan_planet",
+  "from": "sw03",
+  "to": "ar21",
+  "label_zh": "寶劍三＝土星在天秤座第二旬；世界對應土星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0251",
+  "type": "decan_sign",
+  "from": "sw04",
+  "to": "ar11",
+  "label_zh": "寶劍四＝木星在天秤座第三旬；正義對應天秤座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0252",
+  "type": "decan_planet",
+  "from": "sw04",
+  "to": "ar10",
+  "label_zh": "寶劍四＝木星在天秤座第三旬；命運之輪對應木星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0253",
+  "type": "decan_sign",
+  "from": "cu05",
+  "to": "ar13",
+  "label_zh": "聖杯五＝火星在天蠍座第一旬；死神對應天蠍座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0254",
+  "type": "decan_planet",
+  "from": "cu05",
+  "to": "ar16",
+  "label_zh": "聖杯五＝火星在天蠍座第一旬；高塔對應火星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0255",
+  "type": "decan_sign",
+  "from": "cu06",
+  "to": "ar13",
+  "label_zh": "聖杯六＝太陽在天蠍座第二旬；死神對應天蠍座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0256",
+  "type": "decan_planet",
+  "from": "cu06",
+  "to": "ar19",
+  "label_zh": "聖杯六＝太陽在天蠍座第二旬；太陽對應太陽",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0257",
+  "type": "decan_sign",
+  "from": "cu07",
+  "to": "ar13",
+  "label_zh": "聖杯七＝金星在天蠍座第三旬；死神對應天蠍座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0258",
+  "type": "decan_planet",
+  "from": "cu07",
+  "to": "ar03",
+  "label_zh": "聖杯七＝金星在天蠍座第三旬；皇后對應金星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0259",
+  "type": "decan_sign",
+  "from": "wa08",
+  "to": "ar14",
+  "label_zh": "權杖八＝水星在射手座第一旬；節制對應射手座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0260",
+  "type": "decan_planet",
+  "from": "wa08",
+  "to": "ar01",
+  "label_zh": "權杖八＝水星在射手座第一旬；魔術師對應水星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0261",
+  "type": "decan_sign",
+  "from": "wa09",
+  "to": "ar14",
+  "label_zh": "權杖九＝月亮在射手座第二旬；節制對應射手座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0262",
+  "type": "decan_planet",
+  "from": "wa09",
+  "to": "ar02",
+  "label_zh": "權杖九＝月亮在射手座第二旬；女祭司對應月亮",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0263",
+  "type": "decan_sign",
+  "from": "wa10",
+  "to": "ar14",
+  "label_zh": "權杖十＝土星在射手座第三旬；節制對應射手座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0264",
+  "type": "decan_planet",
+  "from": "wa10",
+  "to": "ar21",
+  "label_zh": "權杖十＝土星在射手座第三旬；世界對應土星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0265",
+  "type": "decan_sign",
+  "from": "pe02",
+  "to": "ar15",
+  "label_zh": "錢幣二＝木星在摩羯座第一旬；惡魔對應摩羯座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0266",
+  "type": "decan_planet",
+  "from": "pe02",
+  "to": "ar10",
+  "label_zh": "錢幣二＝木星在摩羯座第一旬；命運之輪對應木星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0267",
+  "type": "decan_sign",
+  "from": "pe03",
+  "to": "ar15",
+  "label_zh": "錢幣三＝火星在摩羯座第二旬；惡魔對應摩羯座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0268",
+  "type": "decan_planet",
+  "from": "pe03",
+  "to": "ar16",
+  "label_zh": "錢幣三＝火星在摩羯座第二旬；高塔對應火星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0269",
+  "type": "decan_sign",
+  "from": "pe04",
+  "to": "ar15",
+  "label_zh": "錢幣四＝太陽在摩羯座第三旬；惡魔對應摩羯座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0270",
+  "type": "decan_planet",
+  "from": "pe04",
+  "to": "ar19",
+  "label_zh": "錢幣四＝太陽在摩羯座第三旬；太陽對應太陽",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0271",
+  "type": "decan_sign",
+  "from": "sw05",
+  "to": "ar17",
+  "label_zh": "寶劍五＝金星在水瓶座第一旬；星星對應水瓶座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0272",
+  "type": "decan_planet",
+  "from": "sw05",
+  "to": "ar03",
+  "label_zh": "寶劍五＝金星在水瓶座第一旬；皇后對應金星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0273",
+  "type": "decan_sign",
+  "from": "sw06",
+  "to": "ar17",
+  "label_zh": "寶劍六＝水星在水瓶座第二旬；星星對應水瓶座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0274",
+  "type": "decan_planet",
+  "from": "sw06",
+  "to": "ar01",
+  "label_zh": "寶劍六＝水星在水瓶座第二旬；魔術師對應水星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0275",
+  "type": "decan_sign",
+  "from": "sw07",
+  "to": "ar17",
+  "label_zh": "寶劍七＝月亮在水瓶座第三旬；星星對應水瓶座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0276",
+  "type": "decan_planet",
+  "from": "sw07",
+  "to": "ar02",
+  "label_zh": "寶劍七＝月亮在水瓶座第三旬；女祭司對應月亮",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0277",
+  "type": "decan_sign",
+  "from": "cu08",
+  "to": "ar18",
+  "label_zh": "聖杯八＝土星在雙魚座第一旬；月亮對應雙魚座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0278",
+  "type": "decan_planet",
+  "from": "cu08",
+  "to": "ar21",
+  "label_zh": "聖杯八＝土星在雙魚座第一旬；世界對應土星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0279",
+  "type": "decan_sign",
+  "from": "cu09",
+  "to": "ar18",
+  "label_zh": "聖杯九＝木星在雙魚座第二旬；月亮對應雙魚座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0280",
+  "type": "decan_planet",
+  "from": "cu09",
+  "to": "ar10",
+  "label_zh": "聖杯九＝木星在雙魚座第二旬；命運之輪對應木星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0281",
+  "type": "decan_sign",
+  "from": "cu10",
+  "to": "ar18",
+  "label_zh": "聖杯十＝火星在雙魚座第三旬；月亮對應雙魚座",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0282",
+  "type": "decan_planet",
+  "from": "cu10",
+  "to": "ar16",
+  "label_zh": "聖杯十＝火星在雙魚座第三旬；高塔對應火星",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "book_t"
+ },
+ {
+  "id": "rel_0283",
+  "type": "tree_path",
+  "from": "ar00",
+  "to": "se01",
+  "label_zh": "第 11 條路徑，連接王冠與智慧",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0284",
+  "type": "tree_path",
+  "from": "ar00",
+  "to": "se02",
+  "label_zh": "第 11 條路徑，連接王冠與智慧",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0285",
+  "type": "tree_path",
+  "from": "ar01",
+  "to": "se01",
+  "label_zh": "第 12 條路徑，連接王冠與理解",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0286",
+  "type": "tree_path",
+  "from": "ar01",
+  "to": "se03",
+  "label_zh": "第 12 條路徑，連接王冠與理解",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0287",
+  "type": "tree_path",
+  "from": "ar02",
+  "to": "se01",
+  "label_zh": "第 13 條路徑，連接王冠與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0288",
+  "type": "tree_path",
+  "from": "ar02",
+  "to": "se06",
+  "label_zh": "第 13 條路徑，連接王冠與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0289",
+  "type": "tree_path",
+  "from": "ar03",
+  "to": "se02",
+  "label_zh": "第 14 條路徑，連接智慧與理解",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0290",
+  "type": "tree_path",
+  "from": "ar03",
+  "to": "se03",
+  "label_zh": "第 14 條路徑，連接智慧與理解",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0291",
+  "type": "tree_path",
+  "from": "ar04",
+  "to": "se02",
+  "label_zh": "第 15 條路徑，連接智慧與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0292",
+  "type": "tree_path",
+  "from": "ar04",
+  "to": "se06",
+  "label_zh": "第 15 條路徑，連接智慧與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0293",
+  "type": "tree_path",
+  "from": "ar05",
+  "to": "se02",
+  "label_zh": "第 16 條路徑，連接智慧與慈悲",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0294",
+  "type": "tree_path",
+  "from": "ar05",
+  "to": "se04",
+  "label_zh": "第 16 條路徑，連接智慧與慈悲",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0295",
+  "type": "tree_path",
+  "from": "ar06",
+  "to": "se03",
+  "label_zh": "第 17 條路徑，連接理解與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0296",
+  "type": "tree_path",
+  "from": "ar06",
+  "to": "se06",
+  "label_zh": "第 17 條路徑，連接理解與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0297",
+  "type": "tree_path",
+  "from": "ar07",
+  "to": "se03",
+  "label_zh": "第 18 條路徑，連接理解與嚴厲",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0298",
+  "type": "tree_path",
+  "from": "ar07",
+  "to": "se05",
+  "label_zh": "第 18 條路徑，連接理解與嚴厲",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0299",
+  "type": "tree_path",
+  "from": "ar08",
+  "to": "se04",
+  "label_zh": "第 19 條路徑，連接慈悲與嚴厲",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0300",
+  "type": "tree_path",
+  "from": "ar08",
+  "to": "se05",
+  "label_zh": "第 19 條路徑，連接慈悲與嚴厲",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0301",
+  "type": "tree_path",
+  "from": "ar09",
+  "to": "se04",
+  "label_zh": "第 20 條路徑，連接慈悲與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0302",
+  "type": "tree_path",
+  "from": "ar09",
+  "to": "se06",
+  "label_zh": "第 20 條路徑，連接慈悲與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0303",
+  "type": "tree_path",
+  "from": "ar10",
+  "to": "se04",
+  "label_zh": "第 21 條路徑，連接慈悲與勝利",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0304",
+  "type": "tree_path",
+  "from": "ar10",
+  "to": "se07",
+  "label_zh": "第 21 條路徑，連接慈悲與勝利",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0305",
+  "type": "tree_path",
+  "from": "ar11",
+  "to": "se05",
+  "label_zh": "第 22 條路徑，連接嚴厲與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0306",
+  "type": "tree_path",
+  "from": "ar11",
+  "to": "se06",
+  "label_zh": "第 22 條路徑，連接嚴厲與美",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0307",
+  "type": "tree_path",
+  "from": "ar12",
+  "to": "se05",
+  "label_zh": "第 23 條路徑，連接嚴厲與榮耀",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0308",
+  "type": "tree_path",
+  "from": "ar12",
+  "to": "se08",
+  "label_zh": "第 23 條路徑，連接嚴厲與榮耀",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0309",
+  "type": "tree_path",
+  "from": "ar13",
+  "to": "se06",
+  "label_zh": "第 24 條路徑，連接美與勝利",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0310",
+  "type": "tree_path",
+  "from": "ar13",
+  "to": "se07",
+  "label_zh": "第 24 條路徑，連接美與勝利",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0311",
+  "type": "tree_path",
+  "from": "ar14",
+  "to": "se06",
+  "label_zh": "第 25 條路徑，連接美與基礎",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0312",
+  "type": "tree_path",
+  "from": "ar14",
+  "to": "se09",
+  "label_zh": "第 25 條路徑，連接美與基礎",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0313",
+  "type": "tree_path",
+  "from": "ar15",
+  "to": "se06",
+  "label_zh": "第 26 條路徑，連接美與榮耀",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0314",
+  "type": "tree_path",
+  "from": "ar15",
+  "to": "se08",
+  "label_zh": "第 26 條路徑，連接美與榮耀",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0315",
+  "type": "tree_path",
+  "from": "ar16",
+  "to": "se07",
+  "label_zh": "第 27 條路徑，連接勝利與榮耀",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0316",
+  "type": "tree_path",
+  "from": "ar16",
+  "to": "se08",
+  "label_zh": "第 27 條路徑，連接勝利與榮耀",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0317",
+  "type": "tree_path",
+  "from": "ar17",
+  "to": "se07",
+  "label_zh": "第 28 條路徑，連接勝利與基礎",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0318",
+  "type": "tree_path",
+  "from": "ar17",
+  "to": "se09",
+  "label_zh": "第 28 條路徑，連接勝利與基礎",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0319",
+  "type": "tree_path",
+  "from": "ar18",
+  "to": "se07",
+  "label_zh": "第 29 條路徑，連接勝利與王國",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0320",
+  "type": "tree_path",
+  "from": "ar18",
+  "to": "se10",
+  "label_zh": "第 29 條路徑，連接勝利與王國",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0321",
+  "type": "tree_path",
+  "from": "ar19",
+  "to": "se08",
+  "label_zh": "第 30 條路徑，連接榮耀與基礎",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0322",
+  "type": "tree_path",
+  "from": "ar19",
+  "to": "se09",
+  "label_zh": "第 30 條路徑，連接榮耀與基礎",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0323",
+  "type": "tree_path",
+  "from": "ar20",
+  "to": "se08",
+  "label_zh": "第 31 條路徑，連接榮耀與王國",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0324",
+  "type": "tree_path",
+  "from": "ar20",
+  "to": "se10",
+  "label_zh": "第 31 條路徑，連接榮耀與王國",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0325",
+  "type": "tree_path",
+  "from": "ar21",
+  "to": "se09",
+  "label_zh": "第 32 條路徑，連接基礎與王國",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0326",
+  "type": "tree_path",
+  "from": "ar21",
+  "to": "se10",
+  "label_zh": "第 32 條路徑，連接基礎與王國",
+  "school": "golden_dawn",
+  "confidence": "primary",
+  "source_id": "liber777"
+ },
+ {
+  "id": "rel_0327",
+  "type": "polarity",
+  "from": "ar19",
+  "to": "ar18",
+  "label_zh": "太陽與月亮：日與夜、顯與隱",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0328",
+  "type": "polarity",
+  "from": "ar04",
+  "to": "ar03",
+  "label_zh": "皇帝與皇后：父性與母性的統治",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0329",
+  "type": "polarity",
+  "from": "ar01",
+  "to": "ar02",
+  "label_zh": "魔術師與女祭司：向外行動與向內知曉",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0330",
+  "type": "polarity",
+  "from": "ar05",
+  "to": "ar02",
+  "label_zh": "教皇與女祭司：雙柱主題，外顯教義與隱藏智慧",
+  "school": "modern",
+  "confidence": "modern",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0331",
+  "type": "symbol",
+  "from": "ar02",
+  "to": "ar05",
+  "label_zh": "牌面都有「雙柱」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0332",
+  "type": "symbol",
+  "from": "ar02",
+  "to": "ar11",
+  "label_zh": "牌面都有「雙柱」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0333",
+  "type": "symbol",
+  "from": "ar05",
+  "to": "ar11",
+  "label_zh": "牌面都有「雙柱」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0334",
+  "type": "symbol",
+  "from": "ar01",
+  "to": "ar08",
+  "label_zh": "牌面都有「無限符號」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0335",
+  "type": "symbol",
+  "from": "ar01",
+  "to": "pe02",
+  "label_zh": "牌面都有「無限符號」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0336",
+  "type": "symbol",
+  "from": "ar08",
+  "to": "pe02",
+  "label_zh": "牌面都有「無限符號」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0337",
+  "type": "symbol",
+  "from": "ar08",
+  "to": "ar10",
+  "label_zh": "牌面都有「獅子」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0338",
+  "type": "symbol",
+  "from": "ar08",
+  "to": "waqu",
+  "label_zh": "牌面都有「獅子」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0339",
+  "type": "symbol",
+  "from": "ar10",
+  "to": "waqu",
+  "label_zh": "牌面都有「獅子」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ },
+ {
+  "id": "rel_0340",
+  "type": "symbol",
+  "from": "ar02",
+  "to": "ar03",
+  "label_zh": "牌面都有「石榴」",
+  "school": "rws",
+  "confidence": "author",
+  "source_id": "reference_doc"
+ }
+]
