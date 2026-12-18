@@ -398,6 +398,7 @@ body[data-theme="mystic"] .pill[aria-pressed="true"]{background:rgba(184,145,63,
 // 「故事前傳」連到的遊戲主頁（GitHub 鏡像：https://edchriswu.github.io/tarot-journey/story/）
 const STORY_URL = "https://arcana.jbtarot.com/story/";
 const SIM_URL = "https://sim.jbtarot.com/";   // 占卜師模擬（Cloudflare）
+const SIM_ITCH_URL = "https://edchriswu.itch.io/fortune-teller-sim";   // 占卜師模擬英文版（itch.io，2026-12-18）
 // 「認識作者」連到的個人網站
 const AUTHOR_URL = "https://me.jbtarot.com/";
 // 紀念卡上的 QR 與網址（這個占卜頁自己的連結；之後放到 GitHub 時換掉）
@@ -405,7 +406,7 @@ const FORTUNE_URL = "https://arcana.jbtarot.com/";
 // 付費解牌開放後改成 true
 const PAID_OPEN = false;
 // 版本號：每次修正把小數點後的數字加一
-const VERSION = "v1.71";
+const VERSION = "v1.72";
 // ---------- 點擊追蹤（和異塔共用同一份 Google 試算表；網站欄記「找塔」） ----------
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbwH9jAZZhIvMfTpQpHZo5G9hNckomjZyy-z4j8nPm7eMS6fhiNlPE4OC17nU6lMjNQB/exec";
 // 回饋表單（和異塔共用同一份；玩家編號自動帶入）
@@ -552,6 +553,8 @@ function showPortal(){
   const c = el("a", "door", `<span class="d-art d-sim"><img src="img/sim_cover.png" alt="綾在占卜桌前抽三張牌"></span><span class="d-txt"><span class="d-kick">${P3.kick}</span><span class="d-title">${P3.title}</span><span class="d-sub">${P3.sub}</span></span>`);
   c.href = SIM_URL; c.target = "_blank"; c.rel = "noopener";
   g.appendChild(a); g.appendChild(b); g.appendChild(c); hero.appendChild(g);
+  // 2026-12-18：占卜師模擬英文版放在 itch.io（點擊會記進追蹤：「點擊｜🌐 Fortune Teller Sim — English version on itch.io」）
+  const en = el("div", "pz-more", `<a href="${SIM_ITCH_URL}" target="_blank" rel="noopener" lang="en">🌐 Fortune Teller Sim — English version on itch.io</a>`); en.style.marginTop = "14px"; hero.appendChild(en);
   // 塔羅工具、塔羅課程（原本角爸塔羅網站的內容）
   const tile = t => { const x = el("a", "tile", `<span class="t-ic" aria-hidden="true">${t.icon}</span><span class="t-txt"><span class="t-title">${esc(t.title)}${t.tip ? `<small>${esc(t.tip)}</small>` : ""}</span><span class="t-sub">${esc(t.sub)}</span></span>`);
     x.href = t.url; if (/^https?:/.test(t.url)) { x.target = "_blank"; x.rel = "noopener"; } return x; };
